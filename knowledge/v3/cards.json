@@ -1,0 +1,291 @@
+[
+  {
+    "id": "K1",
+    "title": "日常自我照顾",
+    "source": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health",
+    "fetched": "2026-12-13",
+    "sha256": "72d8f2c63f46d2f7694defa8c160849d9cfdf59e96e974ddffb90e3c01e5c491",
+    "notes": [
+      {
+        "tags": "照顾自己 自我关怀 情绪低落 精力",
+        "text": "规律活动、饮食、睡眠和与人保持联系都可作为日常自我照顾的选项。不同人适合的方式不同，可从小事开始。"
+      },
+      {
+        "tags": "求助时机 情绪持续 日常功能",
+        "text": "如果困扰持续、明显影响日常活动或睡眠，可以和合格专业人员讨论。不要根据单项表现给自己下诊断。"
+      }
+    ]
+  },
+  {
+    "id": "K2",
+    "title": "睡眠与日间状态",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/",
+    "fetched": "2026-12-13",
+    "sha256": "82809d659f97a97c6fa35deb98ee499f00b22a1c1932a6728b62159d3d958017",
+    "notes": [
+      {
+        "tags": "睡眠不好 失眠 入睡困难 作息 熬夜",
+        "text": "睡眠质量可以结合白天的精力、困倦和注意力来观察。保持相对稳定的作息、给睡前留出放松时间是可选的日常做法。"
+      },
+      {
+        "tags": "睡不好 白天疲惫 求助",
+        "text": "睡眠问题可能与压力、生活环境等多种因素有关。持续影响日间生活时可寻求专业帮助。"
+      }
+    ]
+  },
+  {
+    "id": "K3",
+    "title": "如何面对反复担忧",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/tackling-your-worries/",
+    "fetched": "2026-12-13",
+    "sha256": "6ee5c35bc3c771e6cb0edf6822f9940e886b8a1d7e3ef5783cfcdcb7c3d23896",
+    "notes": [
+      {
+        "tags": "担心 担忧 反复想 想太多 停不下来",
+        "text": "可以把反复出现的担忧放到一段专门的时间里处理。若记录使负担加重，可以跳过记录，先把注意力带回眼前。"
+      },
+      {
+        "tags": "担忧树 不确定性 控制不了",
+        "text": "区分眼下能处理的实际困难与尚未发生的假设性担心。对前者考虑具体行动，对难以控制的部分练习回到当下。"
+      }
+    ]
+  },
+  {
+    "id": "K4",
+    "title": "有助身心状态的日常活动",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/five-steps-to-mental-wellbeing/",
+    "fetched": "2026-12-13",
+    "sha256": "43521a0f4969af068e254657b36d00b2314ac381b8cd30c6bea28ab1d7a327a1",
+    "notes": [
+      {
+        "tags": "幸福感 社交 联系他人 学习",
+        "text": "有质量的人际联系、学习新技能、适度活动和帮助别人是可探索的方向。可以只挑一件自己愿意做的事。"
+      },
+      {
+        "tags": "关注当下 正念 觉察",
+        "text": "留意当下的感受、身体和周围环境，是了解自己体验的一种方式，不必强求某种感受。"
+      }
+    ]
+  },
+  {
+    "id": "K5",
+    "title": "如何陪伴有困扰的人",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/supporting-others/helping-others/",
+    "fetched": "2026-12-13",
+    "sha256": "923d67b7c14213af796283992534933620b7730db9226ebd2565aa976670f598",
+    "notes": [
+      {
+        "tags": "朋友 同事 家人 支持他人 陪伴 倾听",
+        "text": "表达关心并留出对方愿意说话的空间。可用开放的问题邀请对方表达，不急着评判或强迫其解释。"
+      },
+      {
+        "tags": "朋友求助 不愿开口 支持边界",
+        "text": "可按对方意愿提供日常实际帮助，支持其获得专业帮助。陪伴者也需要照顾自己的状态。"
+      }
+    ]
+  },
+  {
+    "id": "K6",
+    "title": "检视过于绝对的想法",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/",
+    "fetched": "2026-12-13",
+    "sha256": "8104e03eeacfdc89467dd1409dc0f9bc7a53f3230473100e6667e1399d69a629",
+    "notes": [
+      {
+        "tags": "自责 自我批评 没用 消极想法 总是失败",
+        "text": "注意到一个严厉的念头时，可以核对有哪些依据、是否存在其他解释，想想自己会怎样对待有类似遭遇的朋友。"
+      },
+      {
+        "tags": "换个角度 认知 想法 证据",
+        "text": "尝试更平衡的表达不等于强迫自己乐观。暂时难以改变某个想法也不代表失败。"
+      }
+    ]
+  },
+  {
+    "id": "K7",
+    "title": "孤独与重新连接",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/",
+    "fetched": "2026-12-13",
+    "sha256": "5f137898aa1db289e4b49483ab37847475eef11c4de3c7615bdab993bf9e14c8",
+    "notes": [
+      {
+        "tags": "孤单 孤独 寂寞 一个人",
+        "text": "孤独是主观的感受，身边有人也可能孤独。生活变化和关系变化都可能影响连接感。"
+      },
+      {
+        "tags": "交朋友 没朋友 社交 联系",
+        "text": "可以从熟悉的人或共同兴趣开始，尝试一次低压力的联系。选择喜欢的活动也能为认识他人创造机会。"
+      }
+    ]
+  },
+  {
+    "id": "K8",
+    "title": "工作压力与边界",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/lifes-challenges/work-related-stress/",
+    "fetched": "2026-12-13",
+    "sha256": "d9204ebb118cd1dd3b836dcf8e4de3b90a7791c333cdce51e07ff19cc7d78068",
+    "notes": [
+      {
+        "tags": "工作压力 加班 职场 任务 压力大",
+        "text": "识别压力来自哪里，区分自己能影响和暂时不能改变的部分。可以和信任的人讨论，而不把所有负担归结为个人能力。"
+      },
+      {
+        "tags": "边界 下班 工作消息 工作倦怠",
+        "text": "工作与休息之间的边界值得留意。可以在条件允许时明确工作结束时间或调整非工作时段的消息提醒。"
+      }
+    ]
+  },
+  {
+    "id": "K9",
+    "title": "压力与焦虑的区别",
+    "source": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
+    "fetched": "2026-12-13",
+    "sha256": "e5f4c64055c0dc58172e9bd906e350958c1ab2fa647436db8db49443e1fa854b",
+    "notes": [
+      {
+        "tags": "压力 焦虑 区别 原因",
+        "text": "压力常与外部要求有关，焦虑感在没有明显外部威胁时也可能持续。两者有重叠表现，单凭描述无法诊断。"
+      },
+      {
+        "tags": "焦虑 紧张 应对 日常",
+        "text": "关注压力来源、规律睡眠、适度活动和与信任的人联系是可尝试的方向。如果感受持续干扰生活，可寻找专业支持。"
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "title": "把问题拆成可尝试的一步",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/problem-solving/",
+    "fetched": "2026-12-13",
+    "sha256": "3034612cee6adab85d66090b85bd5af52e60392752a05568161012f3185972a6",
+    "notes": [
+      {
+        "tags": "问题解决 选择困难 任务太多 无从下手",
+        "text": "先确定对自己重要且有可能改变的一件事，再考虑具体可行的小步骤。可以先澄清目标，不必马上行动。"
+      },
+      {
+        "tags": "复盘 尝试 反馈 调整",
+        "text": "试过一个做法后可以看看哪些部分有帮助，哪些地方仍困难，再决定是否调整或换一种方法。"
+      }
+    ]
+  }
+,
+  {
+    "id": "K11",
+    "title": "心理治疗的目标与选择",
+    "source": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/topics/psychotherapies",
+    "fetched": "2026-12-13",
+    "sha256": "b10dbc2594de747fc405686b9ee0390396e11d682a6a7ba02a721a72b0019406",
+    "notes": [
+      {
+        "tags": "心理治疗 咨询 目标 日常功能",
+        "text": "心理治疗可围绕减轻困扰、改善日常功能或生活质量设定目标。"
+      },
+      {
+        "tags": "沟通 期待 选择治疗师",
+        "text": "初次沟通可询问治疗方式、相关经验和如何评估进展，了解双方是否适合一起工作。"
+      }
+    ]
+  },
+  {
+    "id": "K12",
+    "title": "焦虑与日常影响",
+    "source": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+    "fetched": "2026-12-13",
+    "sha256": "6134d41086fda74992e836e790db5f652d7158a706fadcd39420eada9fe4367c",
+    "notes": [
+      {
+        "tags": "焦虑 担忧 持续",
+        "text": "偶尔担心学业、工作或家庭很常见。持续而强烈的焦虑可能影响日常活动。"
+      },
+      {
+        "tags": "评估 焦虑 生活影响",
+        "text": "可关注困扰对工作、学习和关系的影响。一段对话不足以完成诊断。"
+      }
+    ]
+  },
+  {
+    "id": "K13",
+    "title": "哀伤与失去",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/",
+    "fetched": "2026-12-13",
+    "sha256": "891bf197fc4ed5d0246e155874fda393ea725f993c87309e3d5e8d1a1eb643e5",
+    "notes": [
+      {
+        "tags": "哀伤 丧亲 失去 悲伤",
+        "text": "经历重要的失去后，难过、麻木、愤怒等感受都可能出现。每个人体验不同，未必有固定阶段或顺序。"
+      },
+      {
+        "tags": "丧亲 陪伴 支持",
+        "text": "愿意时可以向可信任的人或专业人员说说自己的感受。一次只处理一件小事也是一种选择。"
+      }
+    ]
+  },
+  {
+    "id": "K14",
+    "title": "识别愤怒的信号",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anger/",
+    "fetched": "2026-12-13",
+    "sha256": "41a4d592b203284a1a2b4523830582782d9c3f8bf788e1517207312663eb4a87",
+    "notes": [
+      {
+        "tags": "愤怒 生气 身体信号",
+        "text": "愤怒可能伴随心跳变快、肌肉紧张或握拳。留意早期信号有助于在反应前留出时间。"
+      },
+      {
+        "tags": "发火 生气 情绪 暂停",
+        "text": "察觉自己开始生气时，可以暂缓回应，给自己一点缓冲。持续难以应对时可咨询专业人员。"
+      }
+    ]
+  },
+  {
+    "id": "K15",
+    "title": "自尊与自我评价",
+    "source": "NHS",
+    "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/raise-low-self-esteem/",
+    "fetched": "2026-12-13",
+    "sha256": "c39455aed93ab55ef04a1cba232385053eaa2a9d6f8a9cb67527be56d36113b6",
+    "notes": [
+      {
+        "tags": "自尊 自卑 负面评价",
+        "text": "低自尊时容易用苛刻的眼光看自己，也可能回避新尝试。"
+      },
+      {
+        "tags": "自信 优点 证据",
+        "text": "可以寻找不支持负面自我评价的具体事实，或留意别人肯定过自己的哪些地方。"
+      }
+    ]
+  },
+  {
+    "id": "K16",
+    "title": "准备寻求专业帮助",
+    "source": "NIMH",
+    "url": "https://www.nimh.nih.gov/health/find-help",
+    "fetched": "2026-12-13",
+    "sha256": "e29d83e8dd6dab9423b35b3a3d2b2ab3850905e828fd006c1054ca285d3af79a",
+    "notes": [
+      {
+        "tags": "寻求帮助 心理服务 转介",
+        "text": "想了解支持渠道时，可以从日常接触的医疗专业人员处询问评估或转介选择。具体服务以当地机构为准。"
+      },
+      {
+        "tags": "专业帮助 预约 选择",
+        "text": "在联系服务提供者前，可考虑自己需要的帮助和可负担性。这份资料中的美国服务不代表本地可预约渠道。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+# Local vector encoder
+
+The runtime uses [Xenova/bge-small-zh-v1.5](https://huggingface.co/Xenova/bge-small-zh-v1.5/tree/75c43b069aac4d136ba6bc1122f995fedcfd2781) at revision `75c43b069aac4d136ba6bc1122f995fedcfd2781`. The original model is [BAAI/bge-small-zh-v1.5](https://huggingface.co/BAAI/bge-small-zh-v1.5). This local copy contains the quantized ONNX graph from `onnx/model_quantized.onnx` plus `tokenizer.json` and `tokenizer_config.json`. Checksums are enforced by `server/encoder.ts`. Query instruction, 512-dimensional normalized CLS pooling and WASM CPU execution are local. This component is separate from the DeepSeek chat API.

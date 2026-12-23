@@ -1,0 +1,3 @@
+* text=auto eol=lf
+assets/encoder/** -text
+*.onnx binary
