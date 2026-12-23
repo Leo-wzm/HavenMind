@@ -26,21 +26,7 @@ Next.js · TypeScript · PostgreSQL / pgvector · Redis · MCP
 
 ## 运行机制
 
-```mermaid
-flowchart LR
-    A[对话界面] --> B[接收请求并去重]
-    B --> C[Worker 领取任务]
-    C --> D{本轮意图}
-    D -->|本地响应| E[停止或返回预设内容]
-    D -->|资料问题| F[词项与向量检索]
-    D -->|普通对话| G[主对话循环]
-    F --> G
-    G -->|符合委派条件| H[策略子任务]
-    H --> G
-    G --> I[检查任务租约与授权版本]
-    E --> I
-    I --> J[发布回复与运行记录]
-```
+![对话任务经过去重和租约分配，本地回复或主对话生成的内容在授权校验后发布。](docs/runtime.png)
 
 | 设计问题 | 代码入口 |
 | --- | --- |
@@ -86,3 +72,7 @@ docker compose --env-file .env.local -f compose.v3.yml up -d --wait db
 npm run setup
 npm test
 ```
+
+## 设计参考
+
+主对话的工具循环参考了 [Pi Agent Core](https://github.com/earendil-works/pi/tree/main/packages/agent)。策略子任务采用独立上下文，并限制递归委派，这一设计参考了 [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)。能力组合参考了 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)。
