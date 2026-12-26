@@ -1,0 +1,6714 @@
+{
+  "scope": "Synthetic component pressure test. Same authorized state even for v3.1. Exact whole-string matches in the main payload. Reviewer checks cover refusal, correction and boundary. No model, database or quality inference.",
+  "criteria": "128 equally weighted combinations, 24 recent pairs. Current text, prior feedback, correction, boundary and pending question are mandatory. Previous goal is optional when the estimated container exceeds the limit. A stop is never counted as retention. Tight budgets use one forced worst case and do not enter the aggregate.",
+  "cost": "ceil(0.75 * UTF8 bytes of context object), normal budget 8000. Internal bytes are not API tokens or billed prompt costs.",
+  "snapshot": {
+    "server/domain.ts": "3f6493ebd000535f65904a5b7b24ff5d5dd275ed2fd84f8e55bf6eac317115b5",
+    "server/projection.ts": "2771f6f7984915493ef4d6c1281a9392a496d10bfde23208a436cc0ec5dd6e72",
+    "evaluation/persistent/control31/server/domain.ts": "6c0c907231a6f428204c622f1ced14a2178e551fa09c9d2561dc7d84536ba48b",
+    "evaluation/persistent/context-pressure.ts": "4c75bccf2e308bc427801544f963f43a505d851c2960b671d880d99c22f7ce3d"
+  },
+  "grid": {
+    "current": [
+      120,
+      600,
+      1200,
+      1800,
+      2000,
+      2200,
+      2300,
+      2400
+    ],
+    "source": [
+      48,
+      128,
+      220,
+      280
+    ],
+    "recentMessage": [
+      10,
+      96
+    ],
+    "waiting": [
+      false,
+      true
+    ]
+  },
+  "overall": {
+    "v31": {
+      "n": 128,
+      "clarificationRequired": 0,
+      "currentIntact": 128,
+      "allFour": 0,
+      "allMandatory": 0,
+      "sentWithoutMandatory": 128,
+      "reviewMandatory": null,
+      "waiting": 64,
+      "keptPending": 64,
+      "byKind": {
+        "correction": 0,
+        "boundary": 0,
+        "feedback": 128,
+        "goal": 128
+      },
+      "meanContainerBytes": 8314,
+      "meanRecent": 9.484375
+    },
+    "beforeFix": {
+      "n": 128,
+      "clarificationRequired": 0,
+      "currentIntact": 128,
+      "allFour": 80,
+      "allMandatory": 80,
+      "sentWithoutMandatory": 48,
+      "reviewMandatory": 80,
+      "waiting": 64,
+      "keptPending": 64,
+      "byKind": {
+        "correction": 80,
+        "boundary": 80,
+        "feedback": 128,
+        "goal": 128
+      },
+      "meanContainerBytes": 9075,
+      "meanRecent": 5.125
+    },
+    "protected": {
+      "n": 128,
+      "clarificationRequired": 0,
+      "currentIntact": 128,
+      "allFour": 128,
+      "allMandatory": 128,
+      "sentWithoutMandatory": 0,
+      "reviewMandatory": 128,
+      "waiting": 64,
+      "keptPending": 64,
+      "byKind": {
+        "correction": 128,
+        "boundary": 128,
+        "feedback": 128,
+        "goal": 128
+      },
+      "meanContainerBytes": 9096,
+      "meanRecent": 5.125
+    }
+  },
+  "long": {
+    "v31": {
+      "n": 48,
+      "clarificationRequired": 0,
+      "currentIntact": 48,
+      "allFour": 0,
+      "allMandatory": 0,
+      "sentWithoutMandatory": 48,
+      "reviewMandatory": null,
+      "waiting": 24,
+      "keptPending": 24,
+      "byKind": {
+        "correction": 0,
+        "boundary": 0,
+        "feedback": 48,
+        "goal": 48
+      },
+      "meanContainerBytes": 10218,
+      "meanRecent": 8.625
+    },
+    "beforeFix": {
+      "n": 48,
+      "clarificationRequired": 0,
+      "currentIntact": 48,
+      "allFour": 16,
+      "allMandatory": 16,
+      "sentWithoutMandatory": 32,
+      "reviewMandatory": 16,
+      "waiting": 24,
+      "keptPending": 24,
+      "byKind": {
+        "correction": 16,
+        "boundary": 16,
+        "feedback": 48,
+        "goal": 48
+      },
+      "meanContainerBytes": 9860,
+      "meanRecent": 1.8333333333333333
+    },
+    "protected": {
+      "n": 48,
+      "clarificationRequired": 0,
+      "currentIntact": 48,
+      "allFour": 48,
+      "allMandatory": 48,
+      "sentWithoutMandatory": 0,
+      "reviewMandatory": 48,
+      "waiting": 24,
+      "keptPending": 24,
+      "byKind": {
+        "correction": 48,
+        "boundary": 48,
+        "feedback": 48,
+        "goal": 48
+      },
+      "meanContainerBytes": 9860,
+      "meanRecent": 1.8333333333333333
+    }
+  },
+  "tight": [
+    {
+      "budget": 6000,
+      "v31": {
+        "present": [],
+        "mandatory": false,
+        "complete": false,
+        "current": false,
+        "pending": false,
+        "bytes": 0,
+        "reviewComplete": false,
+        "stopped": true,
+        "retained": 0
+      },
+      "beforeFix": {
+        "present": [],
+        "mandatory": false,
+        "complete": false,
+        "current": false,
+        "pending": false,
+        "bytes": 0,
+        "reviewComplete": false,
+        "stopped": true,
+        "retained": 0
+      },
+      "protected": {
+        "present": [],
+        "mandatory": false,
+        "complete": false,
+        "current": false,
+        "pending": false,
+        "bytes": 0,
+        "reviewComplete": false,
+        "stopped": true,
+        "retained": 0
+      }
+    },
+    {
+      "budget": 7000,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8699,
+        "stopped": false,
+        "retained": 0
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8717,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [],
+        "mandatory": false,
+        "complete": false,
+        "current": false,
+        "pending": false,
+        "bytes": 0,
+        "reviewComplete": false,
+        "stopped": true,
+        "retained": 0
+      }
+    },
+    {
+      "budget": 8000,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10513,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10112,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10451,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    }
+  ],
+  "rows": [
+    {
+      "current": 120,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 3641,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4763,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4763,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 3703,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4825,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4825,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 3433,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4542,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4542,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 3495,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4604,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 4604,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4087,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6103,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6103,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4149,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6165,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6165,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 3879,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 5882,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 5882,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 3941,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 5944,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 5944,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4603,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7651,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7651,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4665,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7713,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7713,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4395,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7430,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7430,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4457,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7492,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7492,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4939,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8659,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8659,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5001,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8721,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8721,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 120,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4731,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8438,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8438,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 120,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4793,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8500,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8500,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5060,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6200,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6200,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5122,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6262,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6262,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4852,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 5979,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 5979,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 4914,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6041,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 6041,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5506,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7540,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7540,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5568,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7602,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7602,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5298,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7319,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7319,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5360,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7381,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7381,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6022,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9088,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9088,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6084,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9150,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9150,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5814,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8867,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8867,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 5876,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8929,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8929,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6358,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10096,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10096,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6420,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10158,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10158,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 600,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6150,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9875,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9875,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 600,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6212,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9937,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9937,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6740,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7880,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7880,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 1200,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6802,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7942,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7942,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 1200,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6532,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7659,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7659,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6594,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7721,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 7721,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7186,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9220,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9220,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 1200,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7248,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9282,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9282,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 1200,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 6978,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8999,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8999,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7040,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9061,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9061,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7702,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10571,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10571,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      }
+    },
+    {
+      "current": 1200,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7764,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10633,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10633,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      }
+    },
+    {
+      "current": 1200,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7494,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10547,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10547,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7556,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10609,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10609,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8038,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10594,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10594,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8100,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10656,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10656,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1200,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7830,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10202,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10202,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1200,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 7892,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10264,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10264,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8420,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9560,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9560,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 1800,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8482,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9622,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9622,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 1800,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8212,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9339,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9339,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1800,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8274,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9401,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9401,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 1800,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8866,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10506,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10506,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      }
+    },
+    {
+      "current": 1800,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8928,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10568,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10568,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      }
+    },
+    {
+      "current": 1800,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8658,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10002,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10002,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 1800,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8720,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10064,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10064,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 1800,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9382,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8095,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8098,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9444,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8157,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8160,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9174,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8096,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8099,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9236,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8158,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8161,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9718,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8431,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8770,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9780,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8493,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8832,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9510,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8432,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8771,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 1800,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9572,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8494,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8833,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8980,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10120,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10120,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 2000,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9042,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10182,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10182,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 16
+      }
+    },
+    {
+      "current": 2000,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8772,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9899,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9899,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 2000,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8834,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9961,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9961,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 2000,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9426,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10475,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 6
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10475,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 6
+      }
+    },
+    {
+      "current": 2000,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9488,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10537,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 6
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10537,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 6
+      }
+    },
+    {
+      "current": 2000,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9218,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10562,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10562,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2000,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9280,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10624,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10624,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2000,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9942,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8655,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8658,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10004,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8717,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8720,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9734,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8656,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8659,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9796,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8718,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8721,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10278,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8991,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9330,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10340,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9053,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9392,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10070,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8992,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9331,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2000,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10132,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9054,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9393,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9540,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10483,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10483,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      }
+    },
+    {
+      "current": 2200,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9602,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10545,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10545,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 14
+      }
+    },
+    {
+      "current": 2200,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9332,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10459,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10459,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 2200,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9394,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10521,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10521,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 4
+      }
+    },
+    {
+      "current": 2200,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9986,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10641,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10641,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2200,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10048,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10507,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10507,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9778,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10446,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10446,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9840,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10508,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10508,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10502,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9215,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9218,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10564,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9277,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9280,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10294,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9216,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9219,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10356,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9278,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9281,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10641,
+        "stopped": false,
+        "retained": 14
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9551,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9890,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10506,
+        "stopped": false,
+        "retained": 12
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9613,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9952,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10630,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9552,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9891,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2200,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10015,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9614,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9953,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9820,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10566,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10566,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      }
+    },
+    {
+      "current": 2300,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9882,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10628,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10628,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 12
+      }
+    },
+    {
+      "current": 2300,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9612,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10062,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10062,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2300,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9674,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10124,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10124,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2300,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10266,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8979,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8466,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10328,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9041,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8528,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10058,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 8980,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8467,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10120,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9042,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8529,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10585,
+        "stopped": false,
+        "retained": 14
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9495,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9498,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10647,
+        "stopped": false,
+        "retained": 14
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9557,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9560,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10574,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9496,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9499,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10636,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9558,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9561,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10527,
+        "stopped": false,
+        "retained": 10
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9831,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10170,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10589,
+        "stopped": false,
+        "retained": 10
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9893,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10232,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10233,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9832,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10171,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2300,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10295,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9894,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10233,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 48,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10100,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10649,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 10
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10649,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 10
+      }
+    },
+    {
+      "current": 2400,
+      "source": 48,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10162,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10514,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 8
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10514,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 8
+      }
+    },
+    {
+      "current": 2400,
+      "source": 48,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9892,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10342,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10342,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2400,
+      "source": 48,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9954,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10404,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10404,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 2
+      }
+    },
+    {
+      "current": 2400,
+      "source": 128,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10546,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9259,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8746,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 128,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10608,
+        "stopped": false,
+        "retained": 16
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9321,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8808,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 128,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10338,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9260,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8747,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 128,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10400,
+        "stopped": false,
+        "retained": 4
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9322,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 8809,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 220,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10471,
+        "stopped": false,
+        "retained": 10
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9775,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9778,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 220,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10533,
+        "stopped": false,
+        "retained": 10
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9837,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9840,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 220,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10177,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9776,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9779,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 220,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10239,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 9838,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 9841,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 280,
+      "width": 10,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10610,
+        "stopped": false,
+        "retained": 8
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10111,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10450,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 280,
+      "width": 10,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10475,
+        "stopped": false,
+        "retained": 6
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10173,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10512,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 280,
+      "width": 96,
+      "waiting": false,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10513,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10112,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10451,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    },
+    {
+      "current": 2400,
+      "source": 280,
+      "width": 96,
+      "waiting": true,
+      "v31": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10575,
+        "stopped": false,
+        "retained": 2
+      },
+      "beforeFix": {
+        "present": [
+          "feedback",
+          "goal"
+        ],
+        "mandatory": false,
+        "complete": false,
+        "current": true,
+        "pending": true,
+        "bytes": 10174,
+        "reviewComplete": false,
+        "stopped": false,
+        "retained": 0
+      },
+      "protected": {
+        "present": [
+          "correction",
+          "boundary",
+          "feedback",
+          "goal"
+        ],
+        "mandatory": true,
+        "complete": true,
+        "current": true,
+        "pending": true,
+        "bytes": 10513,
+        "reviewComplete": true,
+        "stopped": false,
+        "retained": 0
+      }
+    }
+  ]
+}

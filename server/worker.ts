@@ -1,6 +1,6 @@
 import { q, db, tx, Failure } from './db'
-import { claim, loadInput, publish, runtimeHooks, renew, event } from './store'
-import { run } from './harness'
+import { claim, hydrateInput, loadInput, publish, runtimeHooks, renew, event } from './store'
+import { executeTurn } from './runtime'
 import { deliver, cleanup } from './actions'
 let running = true
 process.once('SIGTERM', () => (running = false))
@@ -11,9 +11,12 @@ async function step() {
   const ctrl = new AbortController()
   const watch = setInterval(() => renew(r).catch(() => ctrl.abort()), 1500)
   try {
-    if (r.attempts > 3) throw new Failure('LIMIT')
-    const x = await loadInput(r)
-    const result = await run(x, 'multi', runtimeHooks(r, ctrl.signal))
+    if (r.attempts > 3 && !r.terminal) throw new Failure('LIMIT')
+    let x = await loadInput(r, true)
+    const result = await executeTurn(x, 'multi', runtimeHooks(r, ctrl.signal), async () => {
+      x = await hydrateInput(r, x, ctrl.signal)
+      return x
+    })
     await publish(r, x, result)
   } catch (e) {
     await tx(async (c) => {

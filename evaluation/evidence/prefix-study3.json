@@ -1,0 +1,199 @@
+{
+  "signature": "cd4fc32516130647658d65f87a5e581cffd10c2a9fdd1a574d844aea5ba68d28",
+  "model": "deepseek-flash",
+  "files": [
+    "ec802cb9ecfa516b5488f81c97a008401ad8849bf9598adc98aae9efdc855c42",
+    "1924e132d27a45dca255860c7bab3e308f7b80187b66ced3f9f33cf4943d61dc",
+    "cb70a1873d1dd8e39d46202eb84c7325a764aa1739c2c29576f5efb90b38bc2d",
+    "502303b67609fb5792b957eecc954391ab842b4922c059fdad990d5ac5995264"
+  ],
+  "summary": {
+    "currentFirst": {
+      "overall": {
+        "n": 18,
+        "ok": 15,
+        "input": 12051,
+        "output": 785,
+        "hit": 4480,
+        "miss": 7571,
+        "hitRatio": 0.37175338146211934,
+        "p50": 627,
+        "p95": 1187,
+        "meanSharedBytes": 1667.111111111111
+      },
+      "first": {
+        "n": 3,
+        "ok": 2,
+        "input": 2014,
+        "output": 157,
+        "hit": 0,
+        "miss": 2014,
+        "hitRatio": 0,
+        "p50": 491,
+        "p95": 767,
+        "meanSharedBytes": 0
+      },
+      "following": {
+        "n": 15,
+        "ok": 13,
+        "input": 10037,
+        "output": 628,
+        "hit": 4480,
+        "miss": 5557,
+        "hitRatio": 0.4463485105111089,
+        "p50": 645,
+        "p95": 1187,
+        "meanSharedBytes": 2000.5333333333333
+      },
+      "dialogue": {
+        "n": 12,
+        "ok": 12,
+        "input": 9942,
+        "output": 558,
+        "hit": 3840,
+        "miss": 6102,
+        "hitRatio": 0.38624019312009655,
+        "p50": 645,
+        "p95": 945,
+        "meanSharedBytes": 2066.9166666666665
+      },
+      "review": {
+        "n": 6,
+        "ok": 3,
+        "input": 2109,
+        "output": 227,
+        "hit": 640,
+        "miss": 1469,
+        "hitRatio": 0.30346135609293506,
+        "p50": 505,
+        "p95": 1187,
+        "meanSharedBytes": 867.5
+      }
+    },
+    "before": {
+      "overall": {
+        "n": 18,
+        "ok": 18,
+        "input": 12051,
+        "output": 700,
+        "hit": 6400,
+        "miss": 5651,
+        "hitRatio": 0.5310762592315991,
+        "p50": 593,
+        "p95": 1280,
+        "meanSharedBytes": 2252.3888888888887
+      },
+      "first": {
+        "n": 3,
+        "ok": 3,
+        "input": 2014,
+        "output": 124,
+        "hit": 0,
+        "miss": 2014,
+        "hitRatio": 0,
+        "p50": 627,
+        "p95": 649,
+        "meanSharedBytes": 0
+      },
+      "following": {
+        "n": 15,
+        "ok": 15,
+        "input": 10037,
+        "output": 576,
+        "hit": 6400,
+        "miss": 3637,
+        "hitRatio": 0.6376407293015841,
+        "p50": 593,
+        "p95": 1280,
+        "meanSharedBytes": 2702.866666666667
+      },
+      "dialogue": {
+        "n": 12,
+        "ok": 12,
+        "input": 9942,
+        "output": 616,
+        "hit": 6400,
+        "miss": 3542,
+        "hitRatio": 0.6437336552001609,
+        "p50": 640,
+        "p95": 1280,
+        "meanSharedBytes": 3029.4166666666665
+      },
+      "review": {
+        "n": 6,
+        "ok": 6,
+        "input": 2109,
+        "output": 84,
+        "hit": 0,
+        "miss": 2109,
+        "hitRatio": 0,
+        "p50": 383,
+        "p95": 470,
+        "meanSharedBytes": 698.3333333333334
+      }
+    },
+    "stable": {
+      "overall": {
+        "n": 18,
+        "ok": 18,
+        "input": 12051,
+        "output": 702,
+        "hit": 7040,
+        "miss": 5011,
+        "hitRatio": 0.5841838851547589,
+        "p50": 628,
+        "p95": 937,
+        "meanSharedBytes": 2399.6111111111113
+      },
+      "first": {
+        "n": 3,
+        "ok": 3,
+        "input": 2014,
+        "output": 125,
+        "hit": 0,
+        "miss": 2014,
+        "hitRatio": 0,
+        "p50": 552,
+        "p95": 746,
+        "meanSharedBytes": 0
+      },
+      "following": {
+        "n": 15,
+        "ok": 15,
+        "input": 10037,
+        "output": 577,
+        "hit": 7040,
+        "miss": 2997,
+        "hitRatio": 0.7014048022317425,
+        "p50": 637,
+        "p95": 937,
+        "meanSharedBytes": 2879.5333333333333
+      },
+      "dialogue": {
+        "n": 12,
+        "ok": 12,
+        "input": 9942,
+        "output": 618,
+        "hit": 6400,
+        "miss": 3542,
+        "hitRatio": 0.6437336552001609,
+        "p50": 650,
+        "p95": 937,
+        "meanSharedBytes": 3029.4166666666665
+      },
+      "review": {
+        "n": 6,
+        "ok": 6,
+        "input": 2109,
+        "output": 84,
+        "hit": 640,
+        "miss": 1469,
+        "hitRatio": 0.30346135609293506,
+        "p50": 440,
+        "p95": 731,
+        "meanSharedBytes": 1140
+      }
+    }
+  },
+  "scope": "Synthetic, 3 interleaved key orders x 3 scenario blocks x 6 variations. First two exact same past with varied latest message; last one re-reviews variant drafts for the same turn. P50 and P95 based on HTTP response time, cache hit from provider usage. OK checks response form and basic goal only."
+}

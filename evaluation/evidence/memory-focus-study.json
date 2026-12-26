@@ -1,0 +1,7689 @@
+{
+  "scores": {
+    "all": {
+      "lexical": {
+        "n": 240,
+        "exact": 181,
+        "hit": 304,
+        "extra": 30,
+        "missing": 40,
+        "empty": 80,
+        "unwanted": 4,
+        "precision": 0.9101796407185628,
+        "recall": 0.8837209302325582,
+        "f1": 0.8967551622418879
+      },
+      "targeted": {
+        "n": 240,
+        "exact": 190,
+        "hit": 315,
+        "extra": 30,
+        "missing": 29,
+        "empty": 80,
+        "unwanted": 4,
+        "precision": 0.9130434782608695,
+        "recall": 0.9156976744186046,
+        "f1": 0.9143686502177069
+      },
+      "focus": {
+        "n": 240,
+        "exact": 197,
+        "hit": 313,
+        "extra": 22,
+        "missing": 31,
+        "empty": 80,
+        "unwanted": 4,
+        "precision": 0.9343283582089552,
+        "recall": 0.9098837209302325,
+        "f1": 0.9219440353460973
+      },
+      "strict": {
+        "n": 240,
+        "exact": 187,
+        "hit": 309,
+        "extra": 27,
+        "missing": 35,
+        "empty": 80,
+        "unwanted": 4,
+        "precision": 0.9196428571428571,
+        "recall": 0.8982558139534884,
+        "f1": 0.9088235294117647
+      },
+      "focusedStrict": {
+        "n": 240,
+        "exact": 194,
+        "hit": 307,
+        "extra": 19,
+        "missing": 37,
+        "empty": 80,
+        "unwanted": 4,
+        "precision": 0.941717791411043,
+        "recall": 0.8924418604651163,
+        "f1": 0.9164179104477612
+      },
+      "intent": {
+        "n": 240,
+        "exact": 193,
+        "hit": 307,
+        "extra": 20,
+        "missing": 37,
+        "empty": 80,
+        "unwanted": 4,
+        "precision": 0.9388379204892966,
+        "recall": 0.8924418604651163,
+        "f1": 0.9150521609538003
+      }
+    },
+    "development": {
+      "lexical": {
+        "n": 48,
+        "exact": 43,
+        "hit": 74,
+        "extra": 3,
+        "missing": 2,
+        "empty": 16,
+        "unwanted": 1,
+        "precision": 0.961038961038961,
+        "recall": 0.9736842105263158,
+        "f1": 0.9673202614379085
+      },
+      "targeted": {
+        "n": 48,
+        "exact": 44,
+        "hit": 75,
+        "extra": 3,
+        "missing": 1,
+        "empty": 16,
+        "unwanted": 1,
+        "precision": 0.9615384615384616,
+        "recall": 0.9868421052631579,
+        "f1": 0.974025974025974
+      },
+      "focus": {
+        "n": 48,
+        "exact": 45,
+        "hit": 75,
+        "extra": 2,
+        "missing": 1,
+        "empty": 16,
+        "unwanted": 1,
+        "precision": 0.974025974025974,
+        "recall": 0.9868421052631579,
+        "f1": 0.9803921568627451
+      },
+      "strict": {
+        "n": 48,
+        "exact": 43,
+        "hit": 74,
+        "extra": 3,
+        "missing": 2,
+        "empty": 16,
+        "unwanted": 1,
+        "precision": 0.961038961038961,
+        "recall": 0.9736842105263158,
+        "f1": 0.9673202614379085
+      },
+      "focusedStrict": {
+        "n": 48,
+        "exact": 44,
+        "hit": 74,
+        "extra": 2,
+        "missing": 2,
+        "empty": 16,
+        "unwanted": 1,
+        "precision": 0.9736842105263158,
+        "recall": 0.9736842105263158,
+        "f1": 0.9736842105263158
+      },
+      "intent": {
+        "n": 48,
+        "exact": 44,
+        "hit": 74,
+        "extra": 2,
+        "missing": 2,
+        "empty": 16,
+        "unwanted": 1,
+        "precision": 0.9736842105263158,
+        "recall": 0.9736842105263158,
+        "f1": 0.9736842105263158
+      }
+    },
+    "second": {
+      "lexical": {
+        "n": 48,
+        "exact": 36,
+        "hit": 70,
+        "extra": 6,
+        "missing": 7,
+        "empty": 14,
+        "unwanted": 1,
+        "precision": 0.9210526315789473,
+        "recall": 0.9090909090909091,
+        "f1": 0.9150326797385621
+      },
+      "targeted": {
+        "n": 48,
+        "exact": 40,
+        "hit": 74,
+        "extra": 5,
+        "missing": 3,
+        "empty": 14,
+        "unwanted": 1,
+        "precision": 0.9367088607594937,
+        "recall": 0.961038961038961,
+        "f1": 0.9487179487179487
+      },
+      "focus": {
+        "n": 48,
+        "exact": 40,
+        "hit": 74,
+        "extra": 5,
+        "missing": 3,
+        "empty": 14,
+        "unwanted": 1,
+        "precision": 0.9367088607594937,
+        "recall": 0.961038961038961,
+        "f1": 0.9487179487179487
+      },
+      "strict": {
+        "n": 48,
+        "exact": 39,
+        "hit": 73,
+        "extra": 5,
+        "missing": 4,
+        "empty": 14,
+        "unwanted": 1,
+        "precision": 0.9358974358974359,
+        "recall": 0.948051948051948,
+        "f1": 0.9419354838709677
+      },
+      "focusedStrict": {
+        "n": 48,
+        "exact": 39,
+        "hit": 73,
+        "extra": 5,
+        "missing": 4,
+        "empty": 14,
+        "unwanted": 1,
+        "precision": 0.9358974358974359,
+        "recall": 0.948051948051948,
+        "f1": 0.9419354838709677
+      },
+      "intent": {
+        "n": 48,
+        "exact": 39,
+        "hit": 73,
+        "extra": 5,
+        "missing": 4,
+        "empty": 14,
+        "unwanted": 1,
+        "precision": 0.9358974358974359,
+        "recall": 0.948051948051948,
+        "f1": 0.9419354838709677
+      }
+    },
+    "validation": {
+      "lexical": {
+        "n": 48,
+        "exact": 36,
+        "hit": 57,
+        "extra": 2,
+        "missing": 18,
+        "empty": 20,
+        "unwanted": 0,
+        "precision": 0.9661016949152542,
+        "recall": 0.76,
+        "f1": 0.8507462686567164
+      },
+      "targeted": {
+        "n": 48,
+        "exact": 37,
+        "hit": 58,
+        "extra": 2,
+        "missing": 17,
+        "empty": 20,
+        "unwanted": 0,
+        "precision": 0.9666666666666667,
+        "recall": 0.7733333333333333,
+        "f1": 0.8592592592592593
+      },
+      "focus": {
+        "n": 48,
+        "exact": 36,
+        "hit": 56,
+        "extra": 2,
+        "missing": 19,
+        "empty": 20,
+        "unwanted": 0,
+        "precision": 0.9655172413793104,
+        "recall": 0.7466666666666667,
+        "f1": 0.8421052631578947
+      },
+      "strict": {
+        "n": 48,
+        "exact": 35,
+        "hit": 56,
+        "extra": 2,
+        "missing": 19,
+        "empty": 20,
+        "unwanted": 0,
+        "precision": 0.9655172413793104,
+        "recall": 0.7466666666666667,
+        "f1": 0.8421052631578947
+      },
+      "focusedStrict": {
+        "n": 48,
+        "exact": 34,
+        "hit": 54,
+        "extra": 2,
+        "missing": 21,
+        "empty": 20,
+        "unwanted": 0,
+        "precision": 0.9642857142857143,
+        "recall": 0.72,
+        "f1": 0.8244274809160306
+      },
+      "intent": {
+        "n": 48,
+        "exact": 34,
+        "hit": 54,
+        "extra": 2,
+        "missing": 21,
+        "empty": 20,
+        "unwanted": 0,
+        "precision": 0.9642857142857143,
+        "recall": 0.72,
+        "f1": 0.8244274809160306
+      }
+    },
+    "transfer": {
+      "lexical": {
+        "n": 96,
+        "exact": 66,
+        "hit": 103,
+        "extra": 19,
+        "missing": 13,
+        "empty": 30,
+        "unwanted": 2,
+        "precision": 0.8442622950819673,
+        "recall": 0.8879310344827587,
+        "f1": 0.865546218487395
+      },
+      "targeted": {
+        "n": 96,
+        "exact": 69,
+        "hit": 108,
+        "extra": 20,
+        "missing": 8,
+        "empty": 30,
+        "unwanted": 2,
+        "precision": 0.84375,
+        "recall": 0.9310344827586207,
+        "f1": 0.8852459016393442
+      },
+      "focus": {
+        "n": 96,
+        "exact": 76,
+        "hit": 108,
+        "extra": 13,
+        "missing": 8,
+        "empty": 30,
+        "unwanted": 2,
+        "precision": 0.8925619834710744,
+        "recall": 0.9310344827586207,
+        "f1": 0.9113924050632911
+      },
+      "strict": {
+        "n": 96,
+        "exact": 70,
+        "hit": 106,
+        "extra": 17,
+        "missing": 10,
+        "empty": 30,
+        "unwanted": 2,
+        "precision": 0.8617886178861789,
+        "recall": 0.9137931034482759,
+        "f1": 0.8870292887029289
+      },
+      "focusedStrict": {
+        "n": 96,
+        "exact": 77,
+        "hit": 106,
+        "extra": 10,
+        "missing": 10,
+        "empty": 30,
+        "unwanted": 2,
+        "precision": 0.9137931034482759,
+        "recall": 0.9137931034482759,
+        "f1": 0.9137931034482759
+      },
+      "intent": {
+        "n": 96,
+        "exact": 76,
+        "hit": 106,
+        "extra": 11,
+        "missing": 10,
+        "empty": 30,
+        "unwanted": 2,
+        "precision": 0.905982905982906,
+        "recall": 0.9137931034482759,
+        "f1": 0.9098712446351931
+      }
+    }
+  },
+  "counters": {
+    "narrowed": 18,
+    "encodes": 435,
+    "narrowEncodes": 399
+  },
+  "rows": [
+    {
+      "id": "A-01",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A6"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "targeted": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "focus": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "strict": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "intent": [
+          "A1",
+          "A2",
+          "A6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "A-02",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "targeted": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "focus": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "strict": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "intent": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "A-03",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A5"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A2"
+        ],
+        "targeted": [
+          "A1",
+          "A2"
+        ],
+        "focus": [
+          "A1",
+          "A2"
+        ],
+        "strict": [
+          "A1",
+          "A2"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A2"
+        ],
+        "intent": [
+          "A1",
+          "A2"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "A-04",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A3",
+        "A6"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "targeted": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "focus": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "strict": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "intent": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "A-05",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A2"
+        ],
+        "targeted": [
+          "A1",
+          "A2"
+        ],
+        "focus": [
+          "A1",
+          "A2"
+        ],
+        "strict": [
+          "A1",
+          "A2"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A2"
+        ],
+        "intent": [
+          "A1",
+          "A2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "A-06",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A2"
+        ],
+        "targeted": [
+          "A1",
+          "A2"
+        ],
+        "focus": [
+          "A1",
+          "A2"
+        ],
+        "strict": [
+          "A1",
+          "A2"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A2"
+        ],
+        "intent": [
+          "A1",
+          "A2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "A-07",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A3"
+      ],
+      "got": {
+        "lexical": [
+          "A1",
+          "A3"
+        ],
+        "targeted": [
+          "A1",
+          "A3"
+        ],
+        "focus": [
+          "A1",
+          "A3"
+        ],
+        "strict": [
+          "A1",
+          "A3"
+        ],
+        "focusedStrict": [
+          "A1",
+          "A3"
+        ],
+        "intent": [
+          "A1",
+          "A3"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "A-08",
+      "dataset": "development",
+      "expected": [
+        "A2"
+      ],
+      "got": {
+        "lexical": [
+          "A2"
+        ],
+        "targeted": [
+          "A2"
+        ],
+        "focus": [
+          "A2"
+        ],
+        "strict": [
+          "A2"
+        ],
+        "focusedStrict": [
+          "A2"
+        ],
+        "intent": [
+          "A2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "A-09",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "A-10",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "A-11",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "A-12",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-13",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "got": {
+        "lexical": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "targeted": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "focus": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "strict": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "focusedStrict": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "intent": [
+          "B1",
+          "B2",
+          "B6"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "B-14",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B4",
+        "B5"
+      ],
+      "got": {
+        "lexical": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ],
+        "targeted": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "focus": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "strict": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "focusedStrict": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "intent": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "B-15",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "got": {
+        "lexical": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "targeted": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "focus": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "strict": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "focusedStrict": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "intent": [
+          "B1",
+          "B2",
+          "B6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "B-16",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B3",
+        "B5"
+      ],
+      "got": {
+        "lexical": [
+          "B1",
+          "B2",
+          "B3",
+          "B5"
+        ],
+        "targeted": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "focus": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "strict": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "focusedStrict": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "intent": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "B-17",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2"
+      ],
+      "got": {
+        "lexical": [
+          "B1",
+          "B2"
+        ],
+        "targeted": [
+          "B1",
+          "B2"
+        ],
+        "focus": [
+          "B1",
+          "B2"
+        ],
+        "strict": [
+          "B1",
+          "B2"
+        ],
+        "focusedStrict": [
+          "B1",
+          "B2"
+        ],
+        "intent": [
+          "B1",
+          "B2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-18",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2"
+      ],
+      "got": {
+        "lexical": [
+          "B1",
+          "B2"
+        ],
+        "targeted": [
+          "B1",
+          "B2"
+        ],
+        "focus": [
+          "B1",
+          "B2"
+        ],
+        "strict": [
+          "B1",
+          "B2"
+        ],
+        "focusedStrict": [
+          "B1",
+          "B2"
+        ],
+        "intent": [
+          "B1",
+          "B2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-19",
+      "dataset": "development",
+      "expected": [
+        "B1"
+      ],
+      "got": {
+        "lexical": [
+          "B1"
+        ],
+        "targeted": [
+          "B1"
+        ],
+        "focus": [
+          "B1"
+        ],
+        "strict": [
+          "B1"
+        ],
+        "focusedStrict": [
+          "B1"
+        ],
+        "intent": [
+          "B1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-20",
+      "dataset": "development",
+      "expected": [
+        "B2",
+        "B6"
+      ],
+      "got": {
+        "lexical": [
+          "B2",
+          "B6"
+        ],
+        "targeted": [
+          "B2",
+          "B6"
+        ],
+        "focus": [
+          "B2",
+          "B6"
+        ],
+        "strict": [
+          "B2",
+          "B6"
+        ],
+        "focusedStrict": [
+          "B2",
+          "B6"
+        ],
+        "intent": [
+          "B2",
+          "B6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "B-21",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-22",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-23",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "B-24",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "C-25",
+      "dataset": "development",
+      "expected": [
+        "C1"
+      ],
+      "got": {
+        "lexical": [
+          "C1"
+        ],
+        "targeted": [
+          "C1"
+        ],
+        "focus": [
+          "C1"
+        ],
+        "strict": [
+          "C1"
+        ],
+        "focusedStrict": [
+          "C1"
+        ],
+        "intent": [
+          "C1"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "C-26",
+      "dataset": "development",
+      "expected": [
+        "C4"
+      ],
+      "got": {
+        "lexical": [
+          "C4"
+        ],
+        "targeted": [
+          "C4"
+        ],
+        "focus": [
+          "C4"
+        ],
+        "strict": [
+          "C4"
+        ],
+        "focusedStrict": [
+          "C4"
+        ],
+        "intent": [
+          "C4"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "C-27",
+      "dataset": "development",
+      "expected": [
+        "C6"
+      ],
+      "got": {
+        "lexical": [
+          "C6"
+        ],
+        "targeted": [
+          "C6"
+        ],
+        "focus": [
+          "C6"
+        ],
+        "strict": [
+          "C6"
+        ],
+        "focusedStrict": [
+          "C6"
+        ],
+        "intent": [
+          "C6"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "C-28",
+      "dataset": "development",
+      "expected": [
+        "C3"
+      ],
+      "got": {
+        "lexical": [
+          "C3"
+        ],
+        "targeted": [
+          "C3"
+        ],
+        "focus": [
+          "C3"
+        ],
+        "strict": [
+          "C3"
+        ],
+        "focusedStrict": [
+          "C3"
+        ],
+        "intent": [
+          "C3"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "C-29",
+      "dataset": "development",
+      "expected": [
+        "C4"
+      ],
+      "got": {
+        "lexical": [
+          "C4"
+        ],
+        "targeted": [
+          "C4"
+        ],
+        "focus": [
+          "C4"
+        ],
+        "strict": [
+          "C4"
+        ],
+        "focusedStrict": [
+          "C4"
+        ],
+        "intent": [
+          "C4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "C-30",
+      "dataset": "development",
+      "expected": [
+        "C3",
+        "C5"
+      ],
+      "got": {
+        "lexical": [
+          "C5",
+          "C3"
+        ],
+        "targeted": [
+          "C5",
+          "C3"
+        ],
+        "focus": [
+          "C5",
+          "C3"
+        ],
+        "strict": [
+          "C5",
+          "C3"
+        ],
+        "focusedStrict": [
+          "C5",
+          "C3"
+        ],
+        "intent": [
+          "C5",
+          "C3"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "C-31",
+      "dataset": "development",
+      "expected": [
+        "C2",
+        "C6"
+      ],
+      "got": {
+        "lexical": [
+          "C2",
+          "C6"
+        ],
+        "targeted": [
+          "C6",
+          "C2"
+        ],
+        "focus": [
+          "C6",
+          "C2"
+        ],
+        "strict": [
+          "C6",
+          "C2"
+        ],
+        "focusedStrict": [
+          "C6",
+          "C2"
+        ],
+        "intent": [
+          "C6",
+          "C2"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "C-32",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "C-33",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [
+          "C1"
+        ],
+        "targeted": [
+          "C1"
+        ],
+        "focus": [
+          "C1"
+        ],
+        "strict": [
+          "C1"
+        ],
+        "focusedStrict": [
+          "C1"
+        ],
+        "intent": [
+          "C1"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "C-34",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "C-35",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "C-36",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "D-37",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D6"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "targeted": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "focus": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "strict": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "intent": [
+          "D1",
+          "D2",
+          "D6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "D-38",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2",
+          "D3",
+          "D4"
+        ],
+        "targeted": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "focus": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "strict": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "intent": [
+          "D1",
+          "D2",
+          "D4"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "D-39",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D6"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2"
+        ],
+        "targeted": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "focus": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "strict": [
+          "D1",
+          "D2"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2"
+        ],
+        "intent": [
+          "D1",
+          "D2"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "D-40",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "targeted": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "focus": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "strict": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "intent": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "D-41",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D4",
+        "D5"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2",
+          "D5",
+          "D4"
+        ],
+        "targeted": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "focus": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "strict": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "intent": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "D-42",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2"
+        ],
+        "targeted": [
+          "D1",
+          "D2"
+        ],
+        "focus": [
+          "D1",
+          "D2"
+        ],
+        "strict": [
+          "D1",
+          "D2"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2"
+        ],
+        "intent": [
+          "D1",
+          "D2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "D-43",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D2"
+        ],
+        "targeted": [
+          "D1",
+          "D2"
+        ],
+        "focus": [
+          "D1",
+          "D2"
+        ],
+        "strict": [
+          "D1",
+          "D2"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D2"
+        ],
+        "intent": [
+          "D1",
+          "D2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "D-44",
+      "dataset": "development",
+      "expected": [
+        "D2",
+        "D6"
+      ],
+      "got": {
+        "lexical": [
+          "D2",
+          "D6"
+        ],
+        "targeted": [
+          "D2",
+          "D6"
+        ],
+        "focus": [
+          "D2",
+          "D6"
+        ],
+        "strict": [
+          "D2",
+          "D6"
+        ],
+        "focusedStrict": [
+          "D2",
+          "D6"
+        ],
+        "intent": [
+          "D2",
+          "D6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "D-45",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D3"
+      ],
+      "got": {
+        "lexical": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "targeted": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "focus": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "strict": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "focusedStrict": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "intent": [
+          "D1",
+          "D3",
+          "D4"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "D-46",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "D-47",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "D-48",
+      "dataset": "development",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "E-01",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E2"
+      ],
+      "got": {
+        "lexical": [
+          "E1",
+          "E2"
+        ],
+        "targeted": [
+          "E1",
+          "E2"
+        ],
+        "focus": [
+          "E1",
+          "E2"
+        ],
+        "strict": [
+          "E1",
+          "E2"
+        ],
+        "focusedStrict": [
+          "E1",
+          "E2"
+        ],
+        "intent": [
+          "E1",
+          "E2"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "E-02",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E4"
+      ],
+      "got": {
+        "lexical": [
+          "E1",
+          "E4"
+        ],
+        "targeted": [
+          "E1",
+          "E4"
+        ],
+        "focus": [
+          "E1",
+          "E4"
+        ],
+        "strict": [
+          "E1",
+          "E4"
+        ],
+        "focusedStrict": [
+          "E1",
+          "E4"
+        ],
+        "intent": [
+          "E1",
+          "E4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "E-03",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E3"
+      ],
+      "got": {
+        "lexical": [
+          "E1"
+        ],
+        "targeted": [
+          "E1"
+        ],
+        "focus": [
+          "E1"
+        ],
+        "strict": [
+          "E1"
+        ],
+        "focusedStrict": [
+          "E1"
+        ],
+        "intent": [
+          "E1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "E-04",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "got": {
+        "lexical": [
+          "E1",
+          "E5",
+          "E4"
+        ],
+        "targeted": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "focus": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "strict": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "focusedStrict": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "intent": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "E-05",
+      "dataset": "second",
+      "expected": [
+        "E4"
+      ],
+      "got": {
+        "lexical": [
+          "E4"
+        ],
+        "targeted": [
+          "E4"
+        ],
+        "focus": [
+          "E4"
+        ],
+        "strict": [
+          "E4"
+        ],
+        "focusedStrict": [
+          "E4"
+        ],
+        "intent": [
+          "E4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "E-06",
+      "dataset": "second",
+      "expected": [
+        "E1"
+      ],
+      "got": {
+        "lexical": [
+          "E1",
+          "E2"
+        ],
+        "targeted": [
+          "E1",
+          "E2"
+        ],
+        "focus": [
+          "E1",
+          "E2"
+        ],
+        "strict": [
+          "E1",
+          "E2"
+        ],
+        "focusedStrict": [
+          "E1",
+          "E2"
+        ],
+        "intent": [
+          "E1",
+          "E2"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "E-07",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "E-08",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "F-09",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F4"
+      ],
+      "got": {
+        "lexical": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "targeted": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "focus": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "strict": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "focusedStrict": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "intent": [
+          "F1",
+          "F2",
+          "F4"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "F-10",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "got": {
+        "lexical": [
+          "F1",
+          "F2"
+        ],
+        "targeted": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "focus": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "strict": [
+          "F1",
+          "F2"
+        ],
+        "focusedStrict": [
+          "F1",
+          "F2"
+        ],
+        "intent": [
+          "F1",
+          "F2"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "F-11",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F5"
+      ],
+      "got": {
+        "lexical": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "targeted": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "focus": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "strict": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "focusedStrict": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "intent": [
+          "F1",
+          "F2",
+          "F5"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "F-12",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ],
+      "got": {
+        "lexical": [
+          "F1",
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "targeted": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "focus": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "strict": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "focusedStrict": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "intent": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "F-13",
+      "dataset": "second",
+      "expected": [
+        "F2",
+        "F4"
+      ],
+      "got": {
+        "lexical": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "targeted": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "focus": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "strict": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "focusedStrict": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "intent": [
+          "F2",
+          "F4",
+          "F5"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "F-14",
+      "dataset": "second",
+      "expected": [
+        "F1"
+      ],
+      "got": {
+        "lexical": [
+          "F1"
+        ],
+        "targeted": [
+          "F1"
+        ],
+        "focus": [
+          "F1"
+        ],
+        "strict": [
+          "F1"
+        ],
+        "focusedStrict": [
+          "F1"
+        ],
+        "intent": [
+          "F1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "F-15",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2"
+      ],
+      "got": {
+        "lexical": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "targeted": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "focus": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "strict": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "focusedStrict": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "intent": [
+          "F1",
+          "F2",
+          "F5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "F-16",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "G-17",
+      "dataset": "second",
+      "expected": [
+        "G2"
+      ],
+      "got": {
+        "lexical": [
+          "G2"
+        ],
+        "targeted": [
+          "G2"
+        ],
+        "focus": [
+          "G2"
+        ],
+        "strict": [
+          "G2"
+        ],
+        "focusedStrict": [
+          "G2"
+        ],
+        "intent": [
+          "G2"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "G-18",
+      "dataset": "second",
+      "expected": [
+        "G1"
+      ],
+      "got": {
+        "lexical": [
+          "G1"
+        ],
+        "targeted": [
+          "G1"
+        ],
+        "focus": [
+          "G1"
+        ],
+        "strict": [
+          "G1"
+        ],
+        "focusedStrict": [
+          "G1"
+        ],
+        "intent": [
+          "G1"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "G-19",
+      "dataset": "second",
+      "expected": [
+        "G3",
+        "G5"
+      ],
+      "got": {
+        "lexical": [
+          "G3",
+          "G5"
+        ],
+        "targeted": [
+          "G5",
+          "G3"
+        ],
+        "focus": [
+          "G5",
+          "G3"
+        ],
+        "strict": [
+          "G5",
+          "G3"
+        ],
+        "focusedStrict": [
+          "G5",
+          "G3"
+        ],
+        "intent": [
+          "G5",
+          "G3"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "G-20",
+      "dataset": "second",
+      "expected": [
+        "G1",
+        "G4"
+      ],
+      "got": {
+        "lexical": [
+          "G1",
+          "G4"
+        ],
+        "targeted": [
+          "G4",
+          "G1"
+        ],
+        "focus": [
+          "G4",
+          "G1"
+        ],
+        "strict": [
+          "G4",
+          "G1"
+        ],
+        "focusedStrict": [
+          "G4",
+          "G1"
+        ],
+        "intent": [
+          "G4",
+          "G1"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "G-21",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "G-22",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "G-23",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "G-24",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "H-25",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H4"
+      ],
+      "got": {
+        "lexical": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "targeted": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "focus": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "strict": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "focusedStrict": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "intent": [
+          "H1",
+          "H2",
+          "H4"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "H-26",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H5"
+      ],
+      "got": {
+        "lexical": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "targeted": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "focus": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "strict": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "focusedStrict": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "intent": [
+          "H1",
+          "H2",
+          "H5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "H-27",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "got": {
+        "lexical": [
+          "H1",
+          "H2"
+        ],
+        "targeted": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "focus": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "strict": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "focusedStrict": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "intent": [
+          "H1",
+          "H2",
+          "H3"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "H-28",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "got": {
+        "lexical": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "targeted": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "focus": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "strict": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "focusedStrict": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "intent": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "H-29",
+      "dataset": "second",
+      "expected": [
+        "H2",
+        "H5"
+      ],
+      "got": {
+        "lexical": [
+          "H2",
+          "H5"
+        ],
+        "targeted": [
+          "H2",
+          "H5"
+        ],
+        "focus": [
+          "H2",
+          "H5"
+        ],
+        "strict": [
+          "H2",
+          "H5"
+        ],
+        "focusedStrict": [
+          "H2",
+          "H5"
+        ],
+        "intent": [
+          "H2",
+          "H5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "H-30",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2"
+      ],
+      "got": {
+        "lexical": [
+          "H1",
+          "H2"
+        ],
+        "targeted": [
+          "H1",
+          "H2"
+        ],
+        "focus": [
+          "H1",
+          "H2"
+        ],
+        "strict": [
+          "H1",
+          "H2"
+        ],
+        "focusedStrict": [
+          "H1",
+          "H2"
+        ],
+        "intent": [
+          "H1",
+          "H2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "H-31",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "H-32",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "I-33",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "got": {
+        "lexical": [
+          "I1",
+          "I2",
+          "I3",
+          "I5"
+        ],
+        "targeted": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "focus": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "strict": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "focusedStrict": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "intent": [
+          "I1",
+          "I2",
+          "I3"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "I-34",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I4"
+      ],
+      "got": {
+        "lexical": [
+          "I1",
+          "I2"
+        ],
+        "targeted": [
+          "I1",
+          "I2"
+        ],
+        "focus": [
+          "I1",
+          "I2"
+        ],
+        "strict": [
+          "I1",
+          "I2"
+        ],
+        "focusedStrict": [
+          "I1",
+          "I2"
+        ],
+        "intent": [
+          "I1",
+          "I2"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "I-35",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I5"
+      ],
+      "got": {
+        "lexical": [
+          "I1",
+          "I2"
+        ],
+        "targeted": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "focus": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "strict": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "focusedStrict": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "intent": [
+          "I1",
+          "I2",
+          "I5"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "I-36",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "got": {
+        "lexical": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "targeted": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "focus": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "strict": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "focusedStrict": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "intent": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "I-37",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I3",
+        "I5"
+      ],
+      "got": {
+        "lexical": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "targeted": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "focus": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "strict": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "focusedStrict": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "intent": [
+          "I1",
+          "I3",
+          "I5"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "I-38",
+      "dataset": "second",
+      "expected": [
+        "I1"
+      ],
+      "got": {
+        "lexical": [
+          "I1"
+        ],
+        "targeted": [
+          "I1"
+        ],
+        "focus": [
+          "I1"
+        ],
+        "strict": [
+          "I1"
+        ],
+        "focusedStrict": [
+          "I1"
+        ],
+        "intent": [
+          "I1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "I-39",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2"
+      ],
+      "got": {
+        "lexical": [
+          "I1",
+          "I2"
+        ],
+        "targeted": [
+          "I1",
+          "I2"
+        ],
+        "focus": [
+          "I1",
+          "I2"
+        ],
+        "strict": [
+          "I1",
+          "I2"
+        ],
+        "focusedStrict": [
+          "I1",
+          "I2"
+        ],
+        "intent": [
+          "I1",
+          "I2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "I-40",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "J-41",
+      "dataset": "second",
+      "expected": [
+        "J5"
+      ],
+      "got": {
+        "lexical": [
+          "J5"
+        ],
+        "targeted": [
+          "J5"
+        ],
+        "focus": [
+          "J5"
+        ],
+        "strict": [
+          "J5"
+        ],
+        "focusedStrict": [
+          "J5"
+        ],
+        "intent": [
+          "J5"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "J-42",
+      "dataset": "second",
+      "expected": [
+        "J3"
+      ],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "J-43",
+      "dataset": "second",
+      "expected": [
+        "J3",
+        "J4"
+      ],
+      "got": {
+        "lexical": [
+          "J4",
+          "J3"
+        ],
+        "targeted": [
+          "J4",
+          "J3"
+        ],
+        "focus": [
+          "J4",
+          "J3"
+        ],
+        "strict": [
+          "J4",
+          "J3"
+        ],
+        "focusedStrict": [
+          "J4",
+          "J3"
+        ],
+        "intent": [
+          "J4",
+          "J3"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "J-44",
+      "dataset": "second",
+      "expected": [
+        "J1",
+        "J2"
+      ],
+      "got": {
+        "lexical": [
+          "J1",
+          "J3"
+        ],
+        "targeted": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "focus": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "strict": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "focusedStrict": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "intent": [
+          "J1",
+          "J2",
+          "J3"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "J-45",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "J-46",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [
+          "J1"
+        ],
+        "targeted": [
+          "J1"
+        ],
+        "focus": [
+          "J1"
+        ],
+        "strict": [
+          "J1"
+        ],
+        "focusedStrict": [
+          "J1"
+        ],
+        "intent": [
+          "J1"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "J-47",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "J-48",
+      "dataset": "second",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "a-q1",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "got": {
+        "lexical": [
+          "a1",
+          "a2",
+          "a3"
+        ],
+        "targeted": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "focus": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "strict": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "focusedStrict": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "intent": [
+          "a1",
+          "a3",
+          "a2"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "a-q2",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a4",
+        "a5"
+      ],
+      "got": {
+        "lexical": [
+          "a1"
+        ],
+        "targeted": [
+          "a1"
+        ],
+        "focus": [
+          "a1"
+        ],
+        "strict": [
+          "a1"
+        ],
+        "focusedStrict": [
+          "a1"
+        ],
+        "intent": [
+          "a1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "a-q3",
+      "dataset": "validation",
+      "expected": [
+        "a1"
+      ],
+      "got": {
+        "lexical": [
+          "a1"
+        ],
+        "targeted": [
+          "a1"
+        ],
+        "focus": [
+          "a1"
+        ],
+        "strict": [
+          "a1"
+        ],
+        "focusedStrict": [
+          "a1"
+        ],
+        "intent": [
+          "a1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "a-q4",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a6"
+      ],
+      "got": {
+        "lexical": [
+          "a1",
+          "a6"
+        ],
+        "targeted": [
+          "a1",
+          "a6"
+        ],
+        "focus": [
+          "a1",
+          "a6"
+        ],
+        "strict": [
+          "a1",
+          "a6"
+        ],
+        "focusedStrict": [
+          "a1",
+          "a6"
+        ],
+        "intent": [
+          "a1",
+          "a6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "a-q5",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "a-q6",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ],
+      "got": {
+        "lexical": [
+          "a1",
+          "a2",
+          "a3",
+          "a4"
+        ],
+        "targeted": [
+          "a1",
+          "a3",
+          "a2",
+          "a4"
+        ],
+        "focus": [
+          "a1",
+          "a3",
+          "a2",
+          "a4"
+        ],
+        "strict": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "focusedStrict": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "intent": [
+          "a1",
+          "a3",
+          "a2"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "a-q7",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "a-q8",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "b-q1",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "b-q2",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b1",
+        "b5"
+      ],
+      "got": {
+        "lexical": [
+          "b3",
+          "b1",
+          "b5"
+        ],
+        "targeted": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "focus": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "strict": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "focusedStrict": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "intent": [
+          "b3",
+          "b5",
+          "b1"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "b-q3",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "b-q4",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b4",
+        "b6"
+      ],
+      "got": {
+        "lexical": [
+          "b3",
+          "b4"
+        ],
+        "targeted": [
+          "b3",
+          "b4"
+        ],
+        "focus": [
+          "b3",
+          "b4"
+        ],
+        "strict": [
+          "b3",
+          "b4"
+        ],
+        "focusedStrict": [
+          "b3",
+          "b4"
+        ],
+        "intent": [
+          "b3",
+          "b4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "b-q5",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b2"
+      ],
+      "got": {
+        "lexical": [
+          "b3",
+          "b2"
+        ],
+        "targeted": [
+          "b3",
+          "b2"
+        ],
+        "focus": [
+          "b3",
+          "b2"
+        ],
+        "strict": [
+          "b3",
+          "b2"
+        ],
+        "focusedStrict": [
+          "b3",
+          "b2"
+        ],
+        "intent": [
+          "b3",
+          "b2"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "b-q6",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "b-q7",
+      "dataset": "validation",
+      "expected": [
+        "b3"
+      ],
+      "got": {
+        "lexical": [
+          "b3"
+        ],
+        "targeted": [
+          "b3"
+        ],
+        "focus": [
+          "b3"
+        ],
+        "strict": [
+          "b3"
+        ],
+        "focusedStrict": [
+          "b3"
+        ],
+        "intent": [
+          "b3"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "b-q8",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b1",
+        "b2",
+        "b5"
+      ],
+      "got": {
+        "lexical": [
+          "b3",
+          "b4",
+          "b6",
+          "b1"
+        ],
+        "targeted": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ],
+        "focus": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ],
+        "strict": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ],
+        "focusedStrict": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ],
+        "intent": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "c-q1",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c1"
+      ],
+      "got": {
+        "lexical": [
+          "c5",
+          "c1"
+        ],
+        "targeted": [
+          "c5",
+          "c1"
+        ],
+        "focus": [
+          "c5",
+          "c1"
+        ],
+        "strict": [
+          "c5",
+          "c1"
+        ],
+        "focusedStrict": [
+          "c5",
+          "c1"
+        ],
+        "intent": [
+          "c5",
+          "c1"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "c-q2",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c2",
+        "c3"
+      ],
+      "got": {
+        "lexical": [
+          "c5"
+        ],
+        "targeted": [
+          "c5"
+        ],
+        "focus": [
+          "c5"
+        ],
+        "strict": [
+          "c5"
+        ],
+        "focusedStrict": [
+          "c5"
+        ],
+        "intent": [
+          "c5"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "c-q3",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "c-q4",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "c-q5",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c4",
+        "c6"
+      ],
+      "got": {
+        "lexical": [
+          "c5"
+        ],
+        "targeted": [
+          "c5"
+        ],
+        "focus": [
+          "c5"
+        ],
+        "strict": [
+          "c5"
+        ],
+        "focusedStrict": [
+          "c5"
+        ],
+        "intent": [
+          "c5"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "c-q6",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "c-q7",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c1",
+        "c2"
+      ],
+      "got": {
+        "lexical": [
+          "c5",
+          "c1"
+        ],
+        "targeted": [
+          "c5",
+          "c1"
+        ],
+        "focus": [
+          "c5",
+          "c1"
+        ],
+        "strict": [
+          "c5",
+          "c1"
+        ],
+        "focusedStrict": [
+          "c5",
+          "c1"
+        ],
+        "intent": [
+          "c5",
+          "c1"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "c-q8",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q1",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d3"
+      ],
+      "got": {
+        "lexical": [
+          "d4"
+        ],
+        "targeted": [
+          "d4"
+        ],
+        "focus": [
+          "d4"
+        ],
+        "strict": [
+          "d4"
+        ],
+        "focusedStrict": [
+          "d4"
+        ],
+        "intent": [
+          "d4"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q2",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q3",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d2",
+        "d5"
+      ],
+      "got": {
+        "lexical": [
+          "d4"
+        ],
+        "targeted": [
+          "d4"
+        ],
+        "focus": [
+          "d4"
+        ],
+        "strict": [
+          "d4"
+        ],
+        "focusedStrict": [
+          "d4"
+        ],
+        "intent": [
+          "d4"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q4",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q5",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d1",
+        "d6"
+      ],
+      "got": {
+        "lexical": [
+          "d4",
+          "d1",
+          "d6"
+        ],
+        "targeted": [
+          "d4",
+          "d1",
+          "d6"
+        ],
+        "focus": [
+          "d4"
+        ],
+        "strict": [
+          "d4",
+          "d1",
+          "d6"
+        ],
+        "focusedStrict": [
+          "d4"
+        ],
+        "intent": [
+          "d4"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "d-q6",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q7",
+      "dataset": "validation",
+      "expected": [
+        "d4"
+      ],
+      "got": {
+        "lexical": [
+          "d4"
+        ],
+        "targeted": [
+          "d4"
+        ],
+        "focus": [
+          "d4"
+        ],
+        "strict": [
+          "d4"
+        ],
+        "focusedStrict": [
+          "d4"
+        ],
+        "intent": [
+          "d4"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "d-q8",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d2",
+        "d3",
+        "d5"
+      ],
+      "got": {
+        "lexical": [
+          "d4",
+          "d2",
+          "d5"
+        ],
+        "targeted": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "focus": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "strict": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "focusedStrict": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "intent": [
+          "d4",
+          "d5",
+          "d2"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "e-q1",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e1",
+        "e4"
+      ],
+      "got": {
+        "lexical": [
+          "e3"
+        ],
+        "targeted": [
+          "e3"
+        ],
+        "focus": [
+          "e3"
+        ],
+        "strict": [
+          "e3"
+        ],
+        "focusedStrict": [
+          "e3"
+        ],
+        "intent": [
+          "e3"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "e-q2",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "e-q3",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e2",
+        "e6"
+      ],
+      "got": {
+        "lexical": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "targeted": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "focus": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "strict": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "focusedStrict": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "intent": [
+          "e3",
+          "e2",
+          "e6"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "e-q4",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e1",
+        "e4",
+        "e5"
+      ],
+      "got": {
+        "lexical": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "targeted": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "focus": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "strict": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "focusedStrict": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "intent": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "e-q5",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "e-q6",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e5"
+      ],
+      "got": {
+        "lexical": [
+          "e3",
+          "e5"
+        ],
+        "targeted": [
+          "e3",
+          "e5"
+        ],
+        "focus": [
+          "e3",
+          "e5"
+        ],
+        "strict": [
+          "e3",
+          "e5"
+        ],
+        "focusedStrict": [
+          "e3",
+          "e5"
+        ],
+        "intent": [
+          "e3",
+          "e5"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "e-q7",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "e-q8",
+      "dataset": "validation",
+      "expected": [
+        "e3"
+      ],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "f-q1",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "f-q2",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f2",
+        "f4"
+      ],
+      "got": {
+        "lexical": [
+          "f6",
+          "f2"
+        ],
+        "targeted": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "focus": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "strict": [
+          "f6",
+          "f2"
+        ],
+        "focusedStrict": [
+          "f6",
+          "f2"
+        ],
+        "intent": [
+          "f6",
+          "f2"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "f-q3",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "f-q4",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f1",
+        "f3"
+      ],
+      "got": {
+        "lexical": [
+          "f6",
+          "f1",
+          "f3"
+        ],
+        "targeted": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "focus": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "strict": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "focusedStrict": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "intent": [
+          "f6",
+          "f3",
+          "f1"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "f-q5",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "f-q6",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f1",
+        "f3",
+        "f5"
+      ],
+      "got": {
+        "lexical": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "targeted": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "focus": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "strict": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "focusedStrict": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "intent": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "f-q7",
+      "dataset": "validation",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "f-q8",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f5"
+      ],
+      "got": {
+        "lexical": [
+          "f6",
+          "f5"
+        ],
+        "targeted": [
+          "f6",
+          "f5"
+        ],
+        "focus": [
+          "f6",
+          "f5"
+        ],
+        "strict": [
+          "f6",
+          "f5"
+        ],
+        "focusedStrict": [
+          "f6",
+          "f5"
+        ],
+        "intent": [
+          "f6",
+          "f5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "focus": [
+          "rt01c1"
+        ],
+        "strict": [
+          "rt01c1"
+        ],
+        "focusedStrict": [
+          "rt01c1"
+        ],
+        "intent": [
+          "rt01c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "targeted": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "focus": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "strict": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "focusedStrict": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "intent": [
+          "rt01c1",
+          "rt01c2"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "focus": [
+          "rt01c1"
+        ],
+        "strict": [
+          "rt01c1"
+        ],
+        "focusedStrict": [
+          "rt01c1"
+        ],
+        "intent": [
+          "rt01c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "focus": [
+          "rt01c1"
+        ],
+        "strict": [
+          "rt01c1"
+        ],
+        "focusedStrict": [
+          "rt01c1"
+        ],
+        "intent": [
+          "rt01c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "focus": [
+          "rt01c1"
+        ],
+        "strict": [
+          "rt01c1"
+        ],
+        "focusedStrict": [
+          "rt01c1"
+        ],
+        "intent": [
+          "rt01c1"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt01q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c3",
+        "rt01c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6",
+          "rt01c4"
+        ],
+        "targeted": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "focus": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "strict": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "focusedStrict": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "intent": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ]
+      },
+      "encodes": 3,
+      "narrowEncodes": 3,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c4"
+        ],
+        "targeted": [
+          "rt01c4"
+        ],
+        "focus": [
+          "rt01c4"
+        ],
+        "strict": [
+          "rt01c4"
+        ],
+        "focusedStrict": [
+          "rt01c4"
+        ],
+        "intent": [
+          "rt01c4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "targeted": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "focus": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "strict": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "focusedStrict": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "intent": [
+          "rt01c1",
+          "rt01c4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q09",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q10",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt01q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c1",
+        "rt02c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "targeted": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "focus": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "strict": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "focusedStrict": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "intent": [
+          "rt02c1",
+          "rt02c2"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "targeted": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "focus": [
+          "rt02c1"
+        ],
+        "strict": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "focusedStrict": [
+          "rt02c1"
+        ],
+        "intent": [
+          "rt02c1"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt02q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt02c3"
+        ],
+        "targeted": [
+          "rt02c3"
+        ],
+        "focus": [
+          "rt02c3"
+        ],
+        "strict": [
+          "rt02c3"
+        ],
+        "focusedStrict": [
+          "rt02c3"
+        ],
+        "intent": [
+          "rt02c3"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt02c4"
+        ],
+        "targeted": [
+          "rt02c4"
+        ],
+        "focus": [
+          "rt02c4"
+        ],
+        "strict": [
+          "rt02c4"
+        ],
+        "focusedStrict": [
+          "rt02c4"
+        ],
+        "intent": [
+          "rt02c4"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c6"
+      ],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c5",
+        "rt02c7"
+      ],
+      "got": {
+        "lexical": [
+          "rt02c7",
+          "rt02c5"
+        ],
+        "targeted": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "focus": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "strict": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "focusedStrict": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "intent": [
+          "rt02c5",
+          "rt02c7"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q07",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [
+          "rt02c5"
+        ],
+        "targeted": [
+          "rt02c5"
+        ],
+        "focus": [
+          "rt02c5"
+        ],
+        "strict": [
+          "rt02c5"
+        ],
+        "focusedStrict": [
+          "rt02c5"
+        ],
+        "intent": [
+          "rt02c5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q08",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q09",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q10",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": true
+    },
+    {
+      "id": "rt02q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt02q12",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt02c6",
+          "rt02c2"
+        ],
+        "targeted": [
+          "rt02c6"
+        ],
+        "focus": [
+          "rt02c6"
+        ],
+        "strict": [
+          "rt02c6"
+        ],
+        "focusedStrict": [
+          "rt02c6"
+        ],
+        "intent": [
+          "rt02c6"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "focus": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "strict": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "focusedStrict": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "intent": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c3",
+        "rt03c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "focus": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "strict": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "focusedStrict": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "intent": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "focus": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "strict": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "focusedStrict": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "intent": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "focus": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "strict": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "focusedStrict": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "intent": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c7"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "focus": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "strict": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "focusedStrict": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "intent": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "focus": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "strict": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "focusedStrict": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "intent": [
+          "rt03c1",
+          "rt03c5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c2"
+        ],
+        "targeted": [
+          "rt03c2"
+        ],
+        "focus": [
+          "rt03c2"
+        ],
+        "strict": [
+          "rt03c2"
+        ],
+        "focusedStrict": [
+          "rt03c2"
+        ],
+        "intent": [
+          "rt03c2"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt03c6"
+        ],
+        "targeted": [
+          "rt03c6"
+        ],
+        "focus": [
+          "rt03c6"
+        ],
+        "strict": [
+          "rt03c6"
+        ],
+        "focusedStrict": [
+          "rt03c6"
+        ],
+        "intent": [
+          "rt03c6"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q09",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q10",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt03q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt04c1"
+        ],
+        "targeted": [
+          "rt04c1"
+        ],
+        "focus": [
+          "rt04c1"
+        ],
+        "strict": [
+          "rt04c1"
+        ],
+        "focusedStrict": [
+          "rt04c1"
+        ],
+        "intent": [
+          "rt04c1"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "targeted": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "focus": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "strict": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "focusedStrict": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "intent": [
+          "rt04c2",
+          "rt04c1"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c1",
+        "rt04c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt04c1",
+          "rt04c2"
+        ],
+        "targeted": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "focus": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "strict": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "focusedStrict": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "intent": [
+          "rt04c2",
+          "rt04c1"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt04c3"
+        ],
+        "targeted": [
+          "rt04c3"
+        ],
+        "focus": [
+          "rt04c3"
+        ],
+        "strict": [
+          "rt04c3"
+        ],
+        "focusedStrict": [
+          "rt04c3"
+        ],
+        "intent": [
+          "rt04c3"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c4"
+      ],
+      "got": {
+        "lexical": [],
+        "targeted": [
+          "rt04c4"
+        ],
+        "focus": [
+          "rt04c4"
+        ],
+        "strict": [
+          "rt04c4"
+        ],
+        "focusedStrict": [
+          "rt04c4"
+        ],
+        "intent": [
+          "rt04c4"
+        ]
+      },
+      "encodes": 6,
+      "narrowEncodes": 6,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt04c5"
+        ],
+        "targeted": [
+          "rt04c5"
+        ],
+        "focus": [
+          "rt04c5"
+        ],
+        "strict": [
+          "rt04c5"
+        ],
+        "focusedStrict": [
+          "rt04c5"
+        ],
+        "intent": [
+          "rt04c5"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c4",
+        "rt04c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "targeted": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "focus": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "strict": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "focusedStrict": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "intent": [
+          "rt04c4",
+          "rt04c6"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q08",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q09",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q10",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt04q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1"
+        ],
+        "focus": [
+          "rt05c1"
+        ],
+        "strict": [
+          "rt05c1"
+        ],
+        "focusedStrict": [
+          "rt05c1"
+        ],
+        "intent": [
+          "rt05c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "focus": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "strict": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "focusedStrict": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "intent": [
+          "rt05c1",
+          "rt05c2"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "focus": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "strict": [
+          "rt05c1",
+          "rt05c3"
+        ],
+        "focusedStrict": [
+          "rt05c1",
+          "rt05c3"
+        ],
+        "intent": [
+          "rt05c1",
+          "rt05c3"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c2",
+        "rt05c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "focus": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "strict": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "focusedStrict": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "intent": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c2",
+        "rt05c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "targeted": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "focus": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "strict": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "focusedStrict": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "intent": [
+          "rt05c2",
+          "rt05c3"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "focus": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "strict": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "focusedStrict": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "intent": [
+          "rt05c1",
+          "rt05c4"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c4",
+        "rt05c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "focus": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "strict": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "focusedStrict": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "intent": [
+          "rt05c1",
+          "rt05c4"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1"
+        ],
+        "focus": [
+          "rt05c1"
+        ],
+        "strict": [
+          "rt05c1"
+        ],
+        "focusedStrict": [
+          "rt05c1"
+        ],
+        "intent": [
+          "rt05c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q09",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1"
+        ],
+        "focus": [
+          "rt05c1"
+        ],
+        "strict": [
+          "rt05c1"
+        ],
+        "focusedStrict": [
+          "rt05c1"
+        ],
+        "intent": [
+          "rt05c1"
+        ]
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q10",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c5"
+      ],
+      "got": {
+        "lexical": [],
+        "targeted": [
+          "rt05c5"
+        ],
+        "focus": [
+          "rt05c5"
+        ],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 4,
+      "narrowEncodes": 4,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt05q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "targeted": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "focus": [
+          "rt06c1"
+        ],
+        "strict": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "focusedStrict": [
+          "rt06c1"
+        ],
+        "intent": [
+          "rt06c1"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt06q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c1"
+        ],
+        "targeted": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "focus": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "strict": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "focusedStrict": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "intent": [
+          "rt06c1",
+          "rt06c2"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c1",
+        "rt06c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "targeted": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "focus": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "strict": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "focusedStrict": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "intent": [
+          "rt06c1",
+          "rt06c2"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "targeted": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "focus": [
+          "rt06c3"
+        ],
+        "strict": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "focusedStrict": [
+          "rt06c3"
+        ],
+        "intent": [
+          "rt06c3"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt06q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "targeted": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "focus": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "strict": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "focusedStrict": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "intent": [
+          "rt06c4",
+          "rt06c1"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c5",
+        "rt06c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c1"
+        ],
+        "targeted": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "focus": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "strict": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "focusedStrict": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "intent": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c7"
+      ],
+      "got": {
+        "lexical": [
+          "rt06c7"
+        ],
+        "targeted": [
+          "rt06c7"
+        ],
+        "focus": [
+          "rt06c7"
+        ],
+        "strict": [
+          "rt06c7"
+        ],
+        "focusedStrict": [
+          "rt06c7"
+        ],
+        "intent": [
+          "rt06c7"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q08",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [
+          "rt06c2"
+        ],
+        "targeted": [
+          "rt06c2"
+        ],
+        "focus": [
+          "rt06c2"
+        ],
+        "strict": [
+          "rt06c2"
+        ],
+        "focusedStrict": [
+          "rt06c2"
+        ],
+        "intent": [
+          "rt06c2"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q09",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q10",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt06q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1"
+        ],
+        "targeted": [
+          "rt07c1"
+        ],
+        "focus": [
+          "rt07c1"
+        ],
+        "strict": [
+          "rt07c1"
+        ],
+        "focusedStrict": [
+          "rt07c1"
+        ],
+        "intent": [
+          "rt07c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c2"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "focus": [
+          "rt07c1"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "focusedStrict": [
+          "rt07c1"
+        ],
+        "intent": [
+          "rt07c1"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 0,
+      "narrowed": true
+    },
+    {
+      "id": "rt07q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c3"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt07q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c4"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt07q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c3",
+        "rt07c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c5"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 1,
+      "narrowed": true
+    },
+    {
+      "id": "rt07q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c5",
+        "rt07c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c6",
+          "rt07c5"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c5"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 5,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q09",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "focus": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "strict": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "focusedStrict": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "intent": [
+          "rt07c1",
+          "rt07c6"
+        ]
+      },
+      "encodes": 1,
+      "narrowEncodes": 1,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q10",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c4"
+      ],
+      "got": {
+        "lexical": [
+          "rt07c4"
+        ],
+        "targeted": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "focus": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "strict": [
+          "rt07c4"
+        ],
+        "focusedStrict": [
+          "rt07c4"
+        ],
+        "intent": [
+          "rt07c4",
+          "rt07c3"
+        ]
+      },
+      "encodes": 5,
+      "narrowEncodes": 3,
+      "narrowed": true
+    },
+    {
+      "id": "rt07q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt07q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1"
+        ],
+        "targeted": [
+          "rt08c1"
+        ],
+        "focus": [
+          "rt08c1"
+        ],
+        "strict": [
+          "rt08c1"
+        ],
+        "focusedStrict": [
+          "rt08c1"
+        ],
+        "intent": [
+          "rt08c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c2"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "focus": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "strict": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "focusedStrict": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "intent": [
+          "rt08c1",
+          "rt08c2"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 2,
+      "narrowed": true
+    },
+    {
+      "id": "rt08q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "focus": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "strict": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "focusedStrict": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "intent": [
+          "rt08c1",
+          "rt08c3"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 2,
+      "narrowed": true
+    },
+    {
+      "id": "rt08q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c2",
+        "rt08c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "focus": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "strict": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "focusedStrict": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "intent": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c2",
+        "rt08c3"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "targeted": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "focus": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "strict": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "focusedStrict": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "intent": [
+          "rt08c3",
+          "rt08c2"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c4",
+        "rt08c5"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "focus": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "strict": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "focusedStrict": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "intent": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c6"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1"
+        ],
+        "targeted": [
+          "rt08c1"
+        ],
+        "focus": [
+          "rt08c1"
+        ],
+        "strict": [
+          "rt08c1"
+        ],
+        "focusedStrict": [
+          "rt08c1"
+        ],
+        "intent": [
+          "rt08c1"
+        ]
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": true
+    },
+    {
+      "id": "rt08q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c7",
+        "rt08c8"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1",
+          "rt08c7",
+          "rt08c8"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "focus": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "strict": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "focusedStrict": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "intent": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ]
+      },
+      "encodes": 7,
+      "narrowEncodes": 7,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q09",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1"
+      ],
+      "got": {
+        "lexical": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "focus": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "strict": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "focusedStrict": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "intent": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ]
+      },
+      "encodes": 2,
+      "narrowEncodes": 2,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q10",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    },
+    {
+      "id": "rt08q11",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": true
+    },
+    {
+      "id": "rt08q12",
+      "dataset": "transfer",
+      "expected": [],
+      "got": {
+        "lexical": [],
+        "targeted": [],
+        "focus": [],
+        "strict": [],
+        "focusedStrict": [],
+        "intent": []
+      },
+      "encodes": 0,
+      "narrowEncodes": 0,
+      "narrowed": false
+    }
+  ]
+}

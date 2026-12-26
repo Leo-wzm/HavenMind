@@ -1,0 +1,2582 @@
+{
+  "createdAt": "2026-12-24T19:53:26.004Z",
+  "labels": "135d79de3c83cde5a81ed30b23676dfccc2d039b6dfc1433be1d153cbd397d87",
+  "code": {
+    "evaluation/persistent/facet-transfer-cases.ts": "15c87b71f5156e815a94bd9cc325c3d0cc513d0fa7b1d43f9da30b96cb1eb3cb",
+    "evaluation/persistent/facet-transfer.ts": "53f917fdd13e6549fcaf5c3da24fe4f36e497fc3b267ae3130a4077e4fbb4a35",
+    "server/knowledge.ts": "efc146c1e9de272fa523bb0333cbca16094472097f5bac831aae3368d44ec4e7",
+    "server/facet-ranker.ts": "d9a0bf9bb29aaf67a405d7dfc83635d8f38880ea738a36434b67192ecef9320b",
+    "server/encoder.ts": "b0e429baf7e00423d7d16300700bb2db0ad1e65bfaebaf8629dcec476ac6fb3f",
+    "server/cache.ts": "388784f91ba367ba97ebb4421a3caa6b9af6e8c87bd8ec9e6a1fe8888c351c0e",
+    "server/projection.ts": "2771f6f7984915493ef4d6c1281a9392a496d10bfde23208a436cc0ec5dd6e72"
+  },
+  "catalog": "f9cf5e9dd9908fd4fd84f1f9133cb19679db5487b83dfd4ba9e580c7797c2323",
+  "node": "v24.14.1",
+  "protocol": [
+    "Synthetic transfer set. 32 dual inputs, 24 new unordered subject pairs; D1–8 and D9–16 reverse order with changed scenarios. 16 single-subject controls. No personal data.",
+    "Document IDs only. Complete = all requested subjects within k. First = first requested subject. Top1 unchanged and candidate pool equality asserted. No claim on clinical or response quality.",
+    "Local read-only production calls retrieve(text,true,false) vs retrieve(text,true,true). Redis off, warm encoder, two runs in alternating order, nearest-rank percentiles. Latency is retrieval only.",
+    "Separate instrumented replay checks exact production result and counts incremental calls. Syntax splits, attempted subqueries, protected pairs and rank changes differ. Ignore means explicitly inactive topic."
+  ],
+  "dual": {
+    "n": 32,
+    "baseline": {
+      "top1First": 17,
+      "top1Any": 31,
+      "top2First": 27,
+      "top2Complete": 18,
+      "top3Complete": 28,
+      "inactiveTop2": 0,
+      "publicCardBytes2": {
+        "n": 32,
+        "mean": 431.53,
+        "p50": 424,
+        "p95": 513
+      },
+      "latencyMs": {
+        "n": 64,
+        "mean": 54.16,
+        "p50": 53.84,
+        "p95": 67.49
+      }
+    },
+    "production": {
+      "top1First": 17,
+      "top1Any": 31,
+      "top2First": 27,
+      "top2Complete": 22,
+      "top3Complete": 28,
+      "inactiveTop2": 0,
+      "publicCardBytes2": {
+        "n": 32,
+        "mean": 432.72,
+        "p50": 426,
+        "p95": 513
+      },
+      "latencyMs": {
+        "n": 64,
+        "mean": 117.85,
+        "p50": 120.95,
+        "p95": 152.02
+      }
+    },
+    "baselineNonempty": 32,
+    "top1Changed": 0,
+    "top2FirstLost": 0,
+    "gained2": [
+      "D11",
+      "D13",
+      "D25",
+      "D31"
+    ],
+    "lost2": [],
+    "syntaxSplit": 32,
+    "queried": 32,
+    "protected": 20,
+    "reordered": 5,
+    "explicitInactive": 0,
+    "inactiveProtected": [],
+    "inactivePromoted": [],
+    "extraCalls": 58,
+    "callsPerInput": {
+      "n": 32,
+      "mean": 1.81,
+      "p50": 2,
+      "p95": 2
+    },
+    "extraSearchMsPerInput": {
+      "n": 32,
+      "mean": 64.63,
+      "p50": 66,
+      "p95": 86.98
+    },
+    "perSubqueryMs": {
+      "n": 58,
+      "mean": 35.66,
+      "p50": 35.17,
+      "p95": 47.82
+    },
+    "pairedLatencyDeltaMs": {
+      "n": 64,
+      "mean": 63.69,
+      "p50": 64.94,
+      "p95": 90.99
+    }
+  },
+  "controls": {
+    "n": 16,
+    "baseline": {
+      "top1First": 13,
+      "top1Any": 13,
+      "top2First": 14,
+      "top2Complete": 14,
+      "top3Complete": 16,
+      "inactiveTop2": 8,
+      "publicCardBytes2": {
+        "n": 16,
+        "mean": 428.88,
+        "p50": 415,
+        "p95": 585
+      },
+      "latencyMs": {
+        "n": 32,
+        "mean": 43.7,
+        "p50": 44.23,
+        "p95": 55.7
+      }
+    },
+    "production": {
+      "top1First": 13,
+      "top1Any": 13,
+      "top2First": 14,
+      "top2Complete": 14,
+      "top3Complete": 16,
+      "inactiveTop2": 8,
+      "publicCardBytes2": {
+        "n": 16,
+        "mean": 428.88,
+        "p50": 415,
+        "p95": 585
+      },
+      "latencyMs": {
+        "n": 32,
+        "mean": 80.06,
+        "p50": 92.52,
+        "p95": 123.24
+      }
+    },
+    "baselineNonempty": 16,
+    "top1Changed": 0,
+    "top2FirstLost": 0,
+    "gained2": [],
+    "lost2": [],
+    "syntaxSplit": 10,
+    "queried": 10,
+    "protected": 3,
+    "reordered": 0,
+    "explicitInactive": 9,
+    "inactiveProtected": [
+      "S16"
+    ],
+    "inactivePromoted": [],
+    "extraCalls": 19,
+    "callsPerInput": {
+      "n": 16,
+      "mean": 1.19,
+      "p50": 2,
+      "p95": 2
+    },
+    "extraSearchMsPerInput": {
+      "n": 16,
+      "mean": 35.96,
+      "p50": 47.17,
+      "p95": 75.82
+    },
+    "perSubqueryMs": {
+      "n": 19,
+      "mean": 30.28,
+      "p50": 31.78,
+      "p95": 43.41
+    },
+    "pairedLatencyDeltaMs": {
+      "n": 32,
+      "mean": 36.36,
+      "p50": 49.05,
+      "p95": 69.93
+    }
+  },
+  "reversePairs": {
+    "baseline": {
+      "n": 8,
+      "bothOrdersComplete": 1,
+      "onlyOneOrderComplete": 5
+    },
+    "production": {
+      "n": 8,
+      "bothOrdersComplete": 2,
+      "onlyOneOrderComplete": 5
+    }
+  },
+  "runs": [
+    {
+      "id": "D1",
+      "target": [
+        "K1",
+        "K7"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K4",
+          "K1"
+        ],
+        "ids": [
+          "K7-1",
+          "K4-0",
+          "K1-0"
+        ],
+        "protected": [],
+        "bytes2": 438
+      },
+      "production": {
+        "docs": [
+          "K7",
+          "K4",
+          "K1"
+        ],
+        "ids": [
+          "K7-1",
+          "K4-0",
+          "K1-0"
+        ],
+        "protected": [
+          "K7",
+          "K4"
+        ],
+        "bytes2": 438
+      },
+      "baselineMs": [
+        77.26,
+        61.03
+      ],
+      "productionMs": [
+        154.76,
+        152.02
+      ],
+      "subqueryMs": [
+        48.37,
+        30.6
+      ]
+    },
+    {
+      "id": "D2",
+      "target": [
+        "K2",
+        "K14"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K18",
+          "K2"
+        ],
+        "ids": [
+          "K14-1",
+          "K18-0",
+          "K2-0"
+        ],
+        "protected": [],
+        "bytes2": 513
+      },
+      "production": {
+        "docs": [
+          "K14",
+          "K18",
+          "K2"
+        ],
+        "ids": [
+          "K14-1",
+          "K18-0",
+          "K2-0"
+        ],
+        "protected": [],
+        "bytes2": 513
+      },
+      "baselineMs": [
+        51.74,
+        50.23
+      ],
+      "productionMs": [
+        73.02,
+        59.34
+      ],
+      "subqueryMs": [
+        26.34
+      ]
+    },
+    {
+      "id": "D3",
+      "target": [
+        "K3",
+        "K5"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K10",
+          "K5"
+        ],
+        "ids": [
+          "K6-0",
+          "K10-0",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 457
+      },
+      "production": {
+        "docs": [
+          "K6",
+          "K5",
+          "K10"
+        ],
+        "ids": [
+          "K6-0",
+          "K5-0",
+          "K10-0"
+        ],
+        "protected": [
+          "K6",
+          "K5"
+        ],
+        "bytes2": 441
+      },
+      "baselineMs": [
+        63.5,
+        50.91
+      ],
+      "productionMs": [
+        138.41,
+        125.92
+      ],
+      "subqueryMs": [
+        36.24,
+        28.97
+      ]
+    },
+    {
+      "id": "D4",
+      "target": [
+        "K4",
+        "K13"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K4",
+          "K10"
+        ],
+        "ids": [
+          "K13-0",
+          "K4-0",
+          "K10-1"
+        ],
+        "protected": [],
+        "bytes2": 433
+      },
+      "production": {
+        "docs": [
+          "K13",
+          "K4",
+          "K10"
+        ],
+        "ids": [
+          "K13-0",
+          "K4-0",
+          "K10-1"
+        ],
+        "protected": [
+          "K13",
+          "K4"
+        ],
+        "bytes2": 433
+      },
+      "baselineMs": [
+        56.42,
+        55.26
+      ],
+      "productionMs": [
+        113.67,
+        118.63
+      ],
+      "subqueryMs": [
+        31.45,
+        28.27
+      ]
+    },
+    {
+      "id": "D5",
+      "target": [
+        "K6",
+        "K8"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K8",
+          "K3"
+        ],
+        "ids": [
+          "K6-1",
+          "K8-1",
+          "K3-0"
+        ],
+        "protected": [],
+        "bytes2": 399
+      },
+      "production": {
+        "docs": [
+          "K6",
+          "K8",
+          "K3"
+        ],
+        "ids": [
+          "K6-1",
+          "K8-1",
+          "K3-0"
+        ],
+        "protected": [
+          "K6",
+          "K8"
+        ],
+        "bytes2": 399
+      },
+      "baselineMs": [
+        61.39,
+        50.39
+      ],
+      "productionMs": [
+        130.38,
+        134.89
+      ],
+      "subqueryMs": [
+        41.94,
+        28.8
+      ]
+    },
+    {
+      "id": "D6",
+      "target": [
+        "K9",
+        "K11"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "ids": [
+          "K11-1",
+          "K9-1",
+          "K12-1"
+        ],
+        "protected": [],
+        "bytes2": 432
+      },
+      "production": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "ids": [
+          "K11-1",
+          "K9-1",
+          "K12-1"
+        ],
+        "protected": [],
+        "bytes2": 432
+      },
+      "baselineMs": [
+        55.46,
+        53.29
+      ],
+      "productionMs": [
+        87.28,
+        83.24
+      ],
+      "subqueryMs": [
+        40.62
+      ]
+    },
+    {
+      "id": "D7",
+      "target": [
+        "K10",
+        "K16"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K16",
+          "K1"
+        ],
+        "ids": [
+          "K10-0",
+          "K16-1",
+          "K1-1"
+        ],
+        "protected": [],
+        "bytes2": 450
+      },
+      "production": {
+        "docs": [
+          "K10",
+          "K16",
+          "K1"
+        ],
+        "ids": [
+          "K10-0",
+          "K16-1",
+          "K1-1"
+        ],
+        "protected": [
+          "K10",
+          "K16"
+        ],
+        "bytes2": 450
+      },
+      "baselineMs": [
+        46.48,
+        47.11
+      ],
+      "productionMs": [
+        130.44,
+        122.81
+      ],
+      "subqueryMs": [
+        38.4,
+        26.76
+      ]
+    },
+    {
+      "id": "D8",
+      "target": [
+        "K12",
+        "K15"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K1",
+          "K8"
+        ],
+        "ids": [
+          "K12-1",
+          "K1-0",
+          "K8-0"
+        ],
+        "protected": [],
+        "bytes2": 438
+      },
+      "production": {
+        "docs": [
+          "K12",
+          "K1",
+          "K8"
+        ],
+        "ids": [
+          "K12-1",
+          "K1-0",
+          "K8-0"
+        ],
+        "protected": [],
+        "bytes2": 438
+      },
+      "baselineMs": [
+        56.02,
+        49.25
+      ],
+      "productionMs": [
+        120.78,
+        124.08
+      ],
+      "subqueryMs": [
+        26.26,
+        39.2
+      ]
+    },
+    {
+      "id": "D9",
+      "target": [
+        "K7",
+        "K1"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K7",
+          "K12"
+        ],
+        "ids": [
+          "K1-0",
+          "K7-0",
+          "K12-1"
+        ],
+        "protected": [],
+        "bytes2": 457
+      },
+      "production": {
+        "docs": [
+          "K1",
+          "K7",
+          "K12"
+        ],
+        "ids": [
+          "K1-0",
+          "K7-0",
+          "K12-1"
+        ],
+        "protected": [],
+        "bytes2": 457
+      },
+      "baselineMs": [
+        48.11,
+        40.09
+      ],
+      "productionMs": [
+        82.24,
+        72.09
+      ],
+      "subqueryMs": [
+        29.33
+      ]
+    },
+    {
+      "id": "D10",
+      "target": [
+        "K14",
+        "K2"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K18",
+          "K17"
+        ],
+        "ids": [
+          "K2-1",
+          "K18-0",
+          "K17-1"
+        ],
+        "protected": [],
+        "bytes2": 509
+      },
+      "production": {
+        "docs": [
+          "K2",
+          "K18",
+          "K17"
+        ],
+        "ids": [
+          "K2-1",
+          "K18-0",
+          "K17-1"
+        ],
+        "protected": [],
+        "bytes2": 509
+      },
+      "baselineMs": [
+        58.94,
+        42.32
+      ],
+      "productionMs": [
+        83.48,
+        88.49
+      ],
+      "subqueryMs": [
+        38.5
+      ]
+    },
+    {
+      "id": "D11",
+      "target": [
+        "K5",
+        "K3"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K13",
+          "K3"
+        ],
+        "ids": [
+          "K5-0",
+          "K13-1",
+          "K3-0"
+        ],
+        "protected": [],
+        "bytes2": 403
+      },
+      "production": {
+        "docs": [
+          "K5",
+          "K3",
+          "K13"
+        ],
+        "ids": [
+          "K5-0",
+          "K3-0",
+          "K13-1"
+        ],
+        "protected": [
+          "K5",
+          "K3"
+        ],
+        "bytes2": 438
+      },
+      "baselineMs": [
+        59.09,
+        60.08
+      ],
+      "productionMs": [
+        120.95,
+        130.77
+      ],
+      "subqueryMs": [
+        35.92,
+        41.26
+      ]
+    },
+    {
+      "id": "D12",
+      "target": [
+        "K13",
+        "K4"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K3",
+          "K4"
+        ],
+        "ids": [
+          "K13-1",
+          "K3-0",
+          "K4-0"
+        ],
+        "protected": [],
+        "bytes2": 418
+      },
+      "production": {
+        "docs": [
+          "K13",
+          "K3",
+          "K4"
+        ],
+        "ids": [
+          "K13-1",
+          "K3-0",
+          "K4-0"
+        ],
+        "protected": [],
+        "bytes2": 418
+      },
+      "baselineMs": [
+        64.75,
+        55.21
+      ],
+      "productionMs": [
+        165.44,
+        149.85
+      ],
+      "subqueryMs": [
+        36.01,
+        39.49
+      ]
+    },
+    {
+      "id": "D13",
+      "target": [
+        "K8",
+        "K6"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K10",
+          "K6"
+        ],
+        "ids": [
+          "K8-0",
+          "K10-1",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 445
+      },
+      "production": {
+        "docs": [
+          "K8",
+          "K6",
+          "K10"
+        ],
+        "ids": [
+          "K8-0",
+          "K6-0",
+          "K10-1"
+        ],
+        "protected": [
+          "K8",
+          "K6"
+        ],
+        "bytes2": 462
+      },
+      "baselineMs": [
+        47.93,
+        50.6
+      ],
+      "productionMs": [
+        131.64,
+        128.29
+      ],
+      "subqueryMs": [
+        37.76,
+        34.1
+      ]
+    },
+    {
+      "id": "D14",
+      "target": [
+        "K11",
+        "K9"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "ids": [
+          "K11-1",
+          "K9-0",
+          "K12-0"
+        ],
+        "protected": [],
+        "bytes2": 420
+      },
+      "production": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "ids": [
+          "K11-1",
+          "K9-0",
+          "K12-0"
+        ],
+        "protected": [
+          "K11",
+          "K9"
+        ],
+        "bytes2": 420
+      },
+      "baselineMs": [
+        55.11,
+        50.36
+      ],
+      "productionMs": [
+        141.77,
+        133.53
+      ],
+      "subqueryMs": [
+        28.48,
+        38.21
+      ]
+    },
+    {
+      "id": "D15",
+      "target": [
+        "K16",
+        "K10"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K6",
+          "K10"
+        ],
+        "ids": [
+          "K16-0",
+          "K6-1",
+          "K10-1"
+        ],
+        "protected": [],
+        "bytes2": 407
+      },
+      "production": {
+        "docs": [
+          "K16",
+          "K6",
+          "K10"
+        ],
+        "ids": [
+          "K16-0",
+          "K6-1",
+          "K10-1"
+        ],
+        "protected": [
+          "K16",
+          "K6"
+        ],
+        "bytes2": 407
+      },
+      "baselineMs": [
+        65.79,
+        63.1
+      ],
+      "productionMs": [
+        142.97,
+        148.35
+      ],
+      "subqueryMs": [
+        42.56,
+        44.86
+      ]
+    },
+    {
+      "id": "D16",
+      "target": [
+        "K15",
+        "K12"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K12",
+          "K9"
+        ],
+        "ids": [
+          "K15-1",
+          "K12-1",
+          "K9-1"
+        ],
+        "protected": [],
+        "bytes2": 351
+      },
+      "production": {
+        "docs": [
+          "K15",
+          "K12",
+          "K9"
+        ],
+        "ids": [
+          "K15-1",
+          "K12-1",
+          "K9-1"
+        ],
+        "protected": [],
+        "bytes2": 351
+      },
+      "baselineMs": [
+        60.66,
+        67.56
+      ],
+      "productionMs": [
+        153.5,
+        144.94
+      ],
+      "subqueryMs": [
+        41.74,
+        37.44
+      ]
+    },
+    {
+      "id": "D17",
+      "target": [
+        "K1",
+        "K10"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K10",
+          "K6"
+        ],
+        "ids": [
+          "K1-0",
+          "K10-0",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 497
+      },
+      "production": {
+        "docs": [
+          "K1",
+          "K10",
+          "K6"
+        ],
+        "ids": [
+          "K1-0",
+          "K10-0",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 497
+      },
+      "baselineMs": [
+        55.47,
+        59.1
+      ],
+      "productionMs": [
+        93.32,
+        91.63
+      ],
+      "subqueryMs": [
+        42.75
+      ]
+    },
+    {
+      "id": "D18",
+      "target": [
+        "K2",
+        "K15"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K18",
+          "K1"
+        ],
+        "ids": [
+          "K2-0",
+          "K18-0",
+          "K1-0"
+        ],
+        "protected": [],
+        "bytes2": 548
+      },
+      "production": {
+        "docs": [
+          "K2",
+          "K18",
+          "K1"
+        ],
+        "ids": [
+          "K2-0",
+          "K18-0",
+          "K1-0"
+        ],
+        "protected": [],
+        "bytes2": 548
+      },
+      "baselineMs": [
+        55.55,
+        57
+      ],
+      "productionMs": [
+        128.66,
+        123.17
+      ],
+      "subqueryMs": [
+        44.5,
+        38.67
+      ]
+    },
+    {
+      "id": "D19",
+      "target": [
+        "K3",
+        "K13"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K3",
+          "K14"
+        ],
+        "ids": [
+          "K13-0",
+          "K3-0",
+          "K14-1"
+        ],
+        "protected": [],
+        "bytes2": 433
+      },
+      "production": {
+        "docs": [
+          "K13",
+          "K3",
+          "K14"
+        ],
+        "ids": [
+          "K13-0",
+          "K3-0",
+          "K14-1"
+        ],
+        "protected": [
+          "K13",
+          "K3"
+        ],
+        "bytes2": 433
+      },
+      "baselineMs": [
+        70.9,
+        64.16
+      ],
+      "productionMs": [
+        134.2,
+        135.22
+      ],
+      "subqueryMs": [
+        47.82,
+        35.15
+      ]
+    },
+    {
+      "id": "D20",
+      "target": [
+        "K4",
+        "K8"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K4",
+          "K3"
+        ],
+        "ids": [
+          "K8-1",
+          "K4-1",
+          "K3-1"
+        ],
+        "protected": [],
+        "bytes2": 414
+      },
+      "production": {
+        "docs": [
+          "K8",
+          "K4",
+          "K3"
+        ],
+        "ids": [
+          "K8-1",
+          "K4-1",
+          "K3-1"
+        ],
+        "protected": [
+          "K8",
+          "K4"
+        ],
+        "bytes2": 414
+      },
+      "baselineMs": [
+        55.17,
+        50.74
+      ],
+      "productionMs": [
+        113.2,
+        125.34
+      ],
+      "subqueryMs": [
+        35.17,
+        35.11
+      ]
+    },
+    {
+      "id": "D21",
+      "target": [
+        "K5",
+        "K16"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K4",
+          "K5"
+        ],
+        "ids": [
+          "K16-1",
+          "K4-0",
+          "K5-1"
+        ],
+        "protected": [],
+        "bytes2": 449
+      },
+      "production": {
+        "docs": [
+          "K16",
+          "K4",
+          "K5"
+        ],
+        "ids": [
+          "K16-1",
+          "K4-0",
+          "K5-1"
+        ],
+        "protected": [],
+        "bytes2": 449
+      },
+      "baselineMs": [
+        65.08,
+        50.42
+      ],
+      "productionMs": [
+        95.36,
+        96.82
+      ],
+      "subqueryMs": [
+        42.13
+      ]
+    },
+    {
+      "id": "D22",
+      "target": [
+        "K6",
+        "K9"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K6",
+          "K17"
+        ],
+        "ids": [
+          "K9-0",
+          "K6-1",
+          "K17-1"
+        ],
+        "protected": [],
+        "bytes2": 409
+      },
+      "production": {
+        "docs": [
+          "K9",
+          "K6",
+          "K17"
+        ],
+        "ids": [
+          "K9-0",
+          "K6-1",
+          "K17-1"
+        ],
+        "protected": [
+          "K9",
+          "K6"
+        ],
+        "bytes2": 409
+      },
+      "baselineMs": [
+        47.7,
+        53.84
+      ],
+      "productionMs": [
+        112.64,
+        107.66
+      ],
+      "subqueryMs": [
+        36.62,
+        35.15
+      ]
+    },
+    {
+      "id": "D23",
+      "target": [
+        "K7",
+        "K11"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K7",
+          "K1"
+        ],
+        "ids": [
+          "K11-0",
+          "K7-0",
+          "K1-1"
+        ],
+        "protected": [],
+        "bytes2": 359
+      },
+      "production": {
+        "docs": [
+          "K11",
+          "K7",
+          "K1"
+        ],
+        "ids": [
+          "K11-0",
+          "K7-0",
+          "K1-1"
+        ],
+        "protected": [
+          "K11",
+          "K7"
+        ],
+        "bytes2": 359
+      },
+      "baselineMs": [
+        45.96,
+        38.5
+      ],
+      "productionMs": [
+        115.44,
+        98.07
+      ],
+      "subqueryMs": [
+        31.89,
+        34.11
+      ]
+    },
+    {
+      "id": "D24",
+      "target": [
+        "K8",
+        "K12"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K12",
+          "K9"
+        ],
+        "ids": [
+          "K8-0",
+          "K12-1",
+          "K9-1"
+        ],
+        "protected": [],
+        "bytes2": 401
+      },
+      "production": {
+        "docs": [
+          "K8",
+          "K12",
+          "K9"
+        ],
+        "ids": [
+          "K8-0",
+          "K12-1",
+          "K9-1"
+        ],
+        "protected": [
+          "K8",
+          "K12"
+        ],
+        "bytes2": 401
+      },
+      "baselineMs": [
+        48.5,
+        52.5
+      ],
+      "productionMs": [
+        129.6,
+        112.13
+      ],
+      "subqueryMs": [
+        34.58,
+        29.25
+      ]
+    },
+    {
+      "id": "D25",
+      "target": [
+        "K9",
+        "K14"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K12",
+          "K14"
+        ],
+        "ids": [
+          "K9-1",
+          "K12-1",
+          "K14-0"
+        ],
+        "protected": [],
+        "bytes2": 402
+      },
+      "production": {
+        "docs": [
+          "K9",
+          "K14",
+          "K12"
+        ],
+        "ids": [
+          "K9-1",
+          "K14-0",
+          "K12-1"
+        ],
+        "protected": [
+          "K9",
+          "K14"
+        ],
+        "bytes2": 422
+      },
+      "baselineMs": [
+        42.43,
+        47.07
+      ],
+      "productionMs": [
+        98.1,
+        107.53
+      ],
+      "subqueryMs": [
+        31.34,
+        30.34
+      ]
+    },
+    {
+      "id": "D26",
+      "target": [
+        "K10",
+        "K11"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K10",
+          "K16"
+        ],
+        "ids": [
+          "K11-1",
+          "K10-0",
+          "K16-0"
+        ],
+        "protected": [],
+        "bytes2": 426
+      },
+      "production": {
+        "docs": [
+          "K11",
+          "K10",
+          "K16"
+        ],
+        "ids": [
+          "K11-1",
+          "K10-0",
+          "K16-0"
+        ],
+        "protected": [],
+        "bytes2": 426
+      },
+      "baselineMs": [
+        42.57,
+        40.48
+      ],
+      "productionMs": [
+        95.89,
+        99.29
+      ],
+      "subqueryMs": [
+        22.52,
+        31.34
+      ]
+    },
+    {
+      "id": "D27",
+      "target": [
+        "K11",
+        "K2"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K2",
+          "K18"
+        ],
+        "ids": [
+          "K11-1",
+          "K2-0",
+          "K18-0"
+        ],
+        "protected": [],
+        "bytes2": 431
+      },
+      "production": {
+        "docs": [
+          "K11",
+          "K2",
+          "K18"
+        ],
+        "ids": [
+          "K11-1",
+          "K2-0",
+          "K18-0"
+        ],
+        "protected": [
+          "K11",
+          "K2"
+        ],
+        "bytes2": 431
+      },
+      "baselineMs": [
+        45.78,
+        41.84
+      ],
+      "productionMs": [
+        112.57,
+        103.75
+      ],
+      "subqueryMs": [
+        28.78,
+        30.72
+      ]
+    },
+    {
+      "id": "D28",
+      "target": [
+        "K12",
+        "K3"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K12",
+          "K9"
+        ],
+        "ids": [
+          "K3-0",
+          "K12-0",
+          "K9-1"
+        ],
+        "protected": [],
+        "bytes2": 404
+      },
+      "production": {
+        "docs": [
+          "K3",
+          "K12",
+          "K9"
+        ],
+        "ids": [
+          "K3-0",
+          "K12-0",
+          "K9-1"
+        ],
+        "protected": [
+          "K3",
+          "K12"
+        ],
+        "bytes2": 404
+      },
+      "baselineMs": [
+        49.32,
+        54.5
+      ],
+      "productionMs": [
+        105.84,
+        116.57
+      ],
+      "subqueryMs": [
+        30.84,
+        31.94
+      ]
+    },
+    {
+      "id": "D29",
+      "target": [
+        "K13",
+        "K16"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K13",
+          "K4"
+        ],
+        "ids": [
+          "K16-0",
+          "K13-1",
+          "K4-1"
+        ],
+        "protected": [],
+        "bytes2": 411
+      },
+      "production": {
+        "docs": [
+          "K16",
+          "K13",
+          "K4"
+        ],
+        "ids": [
+          "K16-0",
+          "K13-1",
+          "K4-1"
+        ],
+        "protected": [
+          "K16",
+          "K13"
+        ],
+        "bytes2": 411
+      },
+      "baselineMs": [
+        43.04,
+        57.01
+      ],
+      "productionMs": [
+        99.55,
+        111.76
+      ],
+      "subqueryMs": [
+        47.96,
+        39.02
+      ]
+    },
+    {
+      "id": "D30",
+      "target": [
+        "K14",
+        "K3"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K3",
+          "K6"
+        ],
+        "ids": [
+          "K14-1",
+          "K3-0",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 424
+      },
+      "production": {
+        "docs": [
+          "K14",
+          "K3",
+          "K6"
+        ],
+        "ids": [
+          "K14-1",
+          "K3-0",
+          "K6-0"
+        ],
+        "protected": [
+          "K14",
+          "K3"
+        ],
+        "bytes2": 424
+      },
+      "baselineMs": [
+        62.96,
+        67.16
+      ],
+      "productionMs": [
+        138.47,
+        133.16
+      ],
+      "subqueryMs": [
+        26.74,
+        46.5
+      ]
+    },
+    {
+      "id": "D31",
+      "target": [
+        "K15",
+        "K5"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K6",
+          "K5"
+        ],
+        "ids": [
+          "K15-1",
+          "K6-0",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 412
+      },
+      "production": {
+        "docs": [
+          "K15",
+          "K5",
+          "K6"
+        ],
+        "ids": [
+          "K15-1",
+          "K5-0",
+          "K6-0"
+        ],
+        "protected": [
+          "K15",
+          "K5"
+        ],
+        "bytes2": 394
+      },
+      "baselineMs": [
+        56.24,
+        52.48
+      ],
+      "productionMs": [
+        135.01,
+        125.4
+      ],
+      "subqueryMs": [
+        43.21,
+        38.03
+      ]
+    },
+    {
+      "id": "D32",
+      "target": [
+        "K16",
+        "K6"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K5",
+          "K6"
+        ],
+        "ids": [
+          "K16-0",
+          "K5-1",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 419
+      },
+      "production": {
+        "docs": [
+          "K16",
+          "K5",
+          "K6"
+        ],
+        "ids": [
+          "K16-0",
+          "K5-1",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 419
+      },
+      "baselineMs": [
+        49.96,
+        67.49
+      ],
+      "productionMs": [
+        134.7,
+        124.66
+      ],
+      "subqueryMs": [
+        31.14,
+        36.9
+      ]
+    },
+    {
+      "id": "S1",
+      "target": [
+        "K1"
+      ],
+      "ignore": "K2",
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K18",
+          "K2"
+        ],
+        "ids": [
+          "K1-0",
+          "K18-0",
+          "K2-0"
+        ],
+        "protected": [],
+        "bytes2": 585
+      },
+      "production": {
+        "docs": [
+          "K1",
+          "K18",
+          "K2"
+        ],
+        "ids": [
+          "K1-0",
+          "K18-0",
+          "K2-0"
+        ],
+        "protected": [],
+        "bytes2": 585
+      },
+      "baselineMs": [
+        37.32,
+        32.38
+      ],
+      "productionMs": [
+        85.77,
+        97.89
+      ],
+      "subqueryMs": [
+        25.5,
+        21.89
+      ]
+    },
+    {
+      "id": "S2",
+      "target": [
+        "K2"
+      ],
+      "ignore": "K8",
+      "splitSyntax": false,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K17",
+          "K2"
+        ],
+        "ids": [
+          "K8-0",
+          "K17-1",
+          "K2-0"
+        ],
+        "protected": [],
+        "bytes2": 448
+      },
+      "production": {
+        "docs": [
+          "K8",
+          "K17",
+          "K2"
+        ],
+        "ids": [
+          "K8-0",
+          "K17-1",
+          "K2-0"
+        ],
+        "protected": [],
+        "bytes2": 448
+      },
+      "baselineMs": [
+        35.96,
+        37.13
+      ],
+      "productionMs": [
+        36.48,
+        39.57
+      ],
+      "subqueryMs": []
+    },
+    {
+      "id": "S3",
+      "target": [
+        "K3"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K17",
+          "K1"
+        ],
+        "ids": [
+          "K3-0",
+          "K17-0",
+          "K1-1"
+        ],
+        "protected": [],
+        "bytes2": 448
+      },
+      "production": {
+        "docs": [
+          "K3",
+          "K17",
+          "K1"
+        ],
+        "ids": [
+          "K3-0",
+          "K17-0",
+          "K1-1"
+        ],
+        "protected": [],
+        "bytes2": 448
+      },
+      "baselineMs": [
+        32.68,
+        40.48
+      ],
+      "productionMs": [
+        83.72,
+        108.54
+      ],
+      "subqueryMs": [
+        33.44,
+        26.62
+      ]
+    },
+    {
+      "id": "S4",
+      "target": [
+        "K4"
+      ],
+      "ignore": "K14",
+      "splitSyntax": false,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K14",
+          "K1"
+        ],
+        "ids": [
+          "K4-1",
+          "K14-1",
+          "K1-1"
+        ],
+        "protected": [],
+        "bytes2": 400
+      },
+      "production": {
+        "docs": [
+          "K4",
+          "K14",
+          "K1"
+        ],
+        "ids": [
+          "K4-1",
+          "K14-1",
+          "K1-1"
+        ],
+        "protected": [],
+        "bytes2": 400
+      },
+      "baselineMs": [
+        48.04,
+        40.8
+      ],
+      "productionMs": [
+        39.22,
+        44.41
+      ],
+      "subqueryMs": []
+    },
+    {
+      "id": "S5",
+      "target": [
+        "K5"
+      ],
+      "ignore": "K12",
+      "splitSyntax": false,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K9",
+          "K5"
+        ],
+        "ids": [
+          "K12-1",
+          "K9-1",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 402
+      },
+      "production": {
+        "docs": [
+          "K12",
+          "K9",
+          "K5"
+        ],
+        "ids": [
+          "K12-1",
+          "K9-1",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 402
+      },
+      "baselineMs": [
+        49.38,
+        48.44
+      ],
+      "productionMs": [
+        44.82,
+        49.84
+      ],
+      "subqueryMs": []
+    },
+    {
+      "id": "S6",
+      "target": [
+        "K6"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K1",
+          "K15"
+        ],
+        "ids": [
+          "K6-0",
+          "K1-0",
+          "K15-0"
+        ],
+        "protected": [],
+        "bytes2": 499
+      },
+      "production": {
+        "docs": [
+          "K6",
+          "K1",
+          "K15"
+        ],
+        "ids": [
+          "K6-0",
+          "K1-0",
+          "K15-0"
+        ],
+        "protected": [],
+        "bytes2": 499
+      },
+      "baselineMs": [
+        46.4,
+        44.23
+      ],
+      "productionMs": [
+        121.76,
+        106.35
+      ],
+      "subqueryMs": [
+        27.97,
+        24.01
+      ]
+    },
+    {
+      "id": "S7",
+      "target": [
+        "K7"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K5",
+          "K4"
+        ],
+        "ids": [
+          "K7-0",
+          "K5-0",
+          "K4-1"
+        ],
+        "protected": [],
+        "bytes2": 399
+      },
+      "production": {
+        "docs": [
+          "K7",
+          "K5",
+          "K4"
+        ],
+        "ids": [
+          "K7-0",
+          "K5-0",
+          "K4-1"
+        ],
+        "protected": [
+          "K7",
+          "K5"
+        ],
+        "bytes2": 399
+      },
+      "baselineMs": [
+        35.12,
+        44.91
+      ],
+      "productionMs": [
+        94.99,
+        98.04
+      ],
+      "subqueryMs": [
+        31.78,
+        34.5
+      ]
+    },
+    {
+      "id": "S8",
+      "target": [
+        "K8"
+      ],
+      "ignore": "K10",
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K10",
+          "K5"
+        ],
+        "ids": [
+          "K8-1",
+          "K10-0",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 439
+      },
+      "production": {
+        "docs": [
+          "K8",
+          "K10",
+          "K5"
+        ],
+        "ids": [
+          "K8-1",
+          "K10-0",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 439
+      },
+      "baselineMs": [
+        55.7,
+        60.69
+      ],
+      "productionMs": [
+        123.24,
+        126.27
+      ],
+      "subqueryMs": [
+        34.47,
+        31.92
+      ]
+    },
+    {
+      "id": "S9",
+      "target": [
+        "K9"
+      ],
+      "ignore": "K16",
+      "splitSyntax": false,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K9",
+          "K11"
+        ],
+        "ids": [
+          "K16-0",
+          "K9-1",
+          "K11-1"
+        ],
+        "protected": [],
+        "bytes2": 453
+      },
+      "production": {
+        "docs": [
+          "K16",
+          "K9",
+          "K11"
+        ],
+        "ids": [
+          "K16-0",
+          "K9-1",
+          "K11-1"
+        ],
+        "protected": [],
+        "bytes2": 453
+      },
+      "baselineMs": [
+        50.08,
+        40.8
+      ],
+      "productionMs": [
+        42.14,
+        44.2
+      ],
+      "subqueryMs": []
+    },
+    {
+      "id": "S10",
+      "target": [
+        "K10"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K6",
+          "K11"
+        ],
+        "ids": [
+          "K10-0",
+          "K6-1",
+          "K11-1"
+        ],
+        "protected": [],
+        "bytes2": 415
+      },
+      "production": {
+        "docs": [
+          "K10",
+          "K6",
+          "K11"
+        ],
+        "ids": [
+          "K10-0",
+          "K6-1",
+          "K11-1"
+        ],
+        "protected": [
+          "K10",
+          "K6"
+        ],
+        "bytes2": 415
+      },
+      "baselineMs": [
+        43.47,
+        37.57
+      ],
+      "productionMs": [
+        92.52,
+        103.04
+      ],
+      "subqueryMs": [
+        23.15,
+        24.02
+      ]
+    },
+    {
+      "id": "S11",
+      "target": [
+        "K11"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K6"
+        ],
+        "ids": [
+          "K11-1",
+          "K16-0",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 418
+      },
+      "production": {
+        "docs": [
+          "K11",
+          "K16",
+          "K6"
+        ],
+        "ids": [
+          "K11-1",
+          "K16-0",
+          "K6-0"
+        ],
+        "protected": [],
+        "bytes2": 418
+      },
+      "baselineMs": [
+        48.33,
+        49.78
+      ],
+      "productionMs": [
+        103.53,
+        101.32
+      ],
+      "subqueryMs": [
+        34.07,
+        30.84
+      ]
+    },
+    {
+      "id": "S12",
+      "target": [
+        "K12"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K1",
+          "K9"
+        ],
+        "ids": [
+          "K12-1",
+          "K1-1",
+          "K9-1"
+        ],
+        "protected": [],
+        "bytes2": 381
+      },
+      "production": {
+        "docs": [
+          "K12",
+          "K1",
+          "K9"
+        ],
+        "ids": [
+          "K12-1",
+          "K1-1",
+          "K9-1"
+        ],
+        "protected": [],
+        "bytes2": 381
+      },
+      "baselineMs": [
+        46.39,
+        49.5
+      ],
+      "productionMs": [
+        86.62,
+        96.75
+      ],
+      "subqueryMs": [
+        32.82
+      ]
+    },
+    {
+      "id": "S13",
+      "target": [
+        "K13"
+      ],
+      "ignore": "K15",
+      "splitSyntax": false,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K15",
+          "K4"
+        ],
+        "ids": [
+          "K13-1",
+          "K15-1",
+          "K4-1"
+        ],
+        "protected": [],
+        "bytes2": 374
+      },
+      "production": {
+        "docs": [
+          "K13",
+          "K15",
+          "K4"
+        ],
+        "ids": [
+          "K13-1",
+          "K15-1",
+          "K4-1"
+        ],
+        "protected": [],
+        "bytes2": 374
+      },
+      "baselineMs": [
+        34.74,
+        33.57
+      ],
+      "productionMs": [
+        43.58,
+        37.24
+      ],
+      "subqueryMs": []
+    },
+    {
+      "id": "S14",
+      "target": [
+        "K14"
+      ],
+      "ignore": "K7",
+      "splitSyntax": false,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K7",
+          "K5"
+        ],
+        "ids": [
+          "K14-0",
+          "K7-1",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 400
+      },
+      "production": {
+        "docs": [
+          "K14",
+          "K7",
+          "K5"
+        ],
+        "ids": [
+          "K14-0",
+          "K7-1",
+          "K5-0"
+        ],
+        "protected": [],
+        "bytes2": 400
+      },
+      "baselineMs": [
+        49.91,
+        44.89
+      ],
+      "productionMs": [
+        43.42,
+        48.21
+      ],
+      "subqueryMs": []
+    },
+    {
+      "id": "S15",
+      "target": [
+        "K15"
+      ],
+      "ignore": null,
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K10",
+          "K1"
+        ],
+        "ids": [
+          "K15-0",
+          "K10-0",
+          "K1-0"
+        ],
+        "protected": [],
+        "bytes2": 380
+      },
+      "production": {
+        "docs": [
+          "K15",
+          "K10",
+          "K1"
+        ],
+        "ids": [
+          "K15-0",
+          "K10-0",
+          "K1-0"
+        ],
+        "protected": [],
+        "bytes2": 380
+      },
+      "baselineMs": [
+        44.59,
+        43.52
+      ],
+      "productionMs": [
+        104.48,
+        94.04
+      ],
+      "subqueryMs": [
+        32.87,
+        29.63
+      ]
+    },
+    {
+      "id": "S16",
+      "target": [
+        "K16"
+      ],
+      "ignore": "K11",
+      "splitSyntax": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K11",
+          "K4"
+        ],
+        "ids": [
+          "K16-1",
+          "K11-1",
+          "K4-0"
+        ],
+        "protected": [],
+        "bytes2": 421
+      },
+      "production": {
+        "docs": [
+          "K16",
+          "K11",
+          "K4"
+        ],
+        "ids": [
+          "K16-1",
+          "K11-1",
+          "K4-0"
+        ],
+        "protected": [
+          "K16",
+          "K11"
+        ],
+        "bytes2": 421
+      },
+      "baselineMs": [
+        52.21,
+        39.46
+      ],
+      "productionMs": [
+        110.6,
+        109.39
+      ],
+      "subqueryMs": [
+        32.41,
+        43.41
+      ]
+    }
+  ]
+}

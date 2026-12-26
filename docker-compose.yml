@@ -1,0 +1,5 @@
+# The default entry uses the isolated TypeScript stack.
+name: havenmind_persistent
+include:
+  - path: compose.v3.yml
+    env_file: .env.local

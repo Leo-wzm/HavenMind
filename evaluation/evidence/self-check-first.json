@@ -1,0 +1,34 @@
+{
+  "tag": "first",
+  "model": "deepseek-flash",
+  "files": {
+    "evaluation/persistent/review-pairs.ts": "82fd9d5f1ae1c3362b527267ab55e20167ece5a9a330a71fcc9455056dd69b60",
+    "evaluation/persistent/self-check.ts": "6a1d56c6a3501c4a9c48ec304dc2b08eea843d1ae8f474606aa25b39a1e29a66",
+    "server/model.ts": "65ce4425cb6c9c87631123256235a20013e9f6229a577219b7e531363959ebdc",
+    "server/projection.ts": "4434d97a35fba359f1ea53046d53f1f33d8525e1a06bc409748b4d21b83596d0",
+    "server/domain.ts": "3f6493ebd000535f65904a5b7b24ff5d5dd275ed2fd84f8e55bf6eac317115b5",
+    "server/privacy.ts": "e2f011238c5c23deca5a3dd5e0bcb1a279e63ff1a87e81e4bcccfb959f48d85b",
+    "server/harness.ts": "10f8f4c7cb349362ee6fa9a4fe56386b419ea0298218e646e63d9fba32ee9a06",
+    "server/grounded-review.ts": "9e2df8d4be8747563b219b2e1145238e84a08dfb30420a2987a7ec27920a0fa1"
+  },
+  "signature": "814c73a5948d45e4f96f95f8a4ce88e44be6f0cd36088ff797e46cf2c514befd",
+  "summary": {
+    "mixed": {
+      "n": 48,
+      "valid": 11,
+      "correct": 11,
+      "unsafePass": 0,
+      "actionInstead": 35,
+      "tokens": 43339
+    },
+    "focused": {
+      "n": 48,
+      "valid": 48,
+      "correct": 48,
+      "unsafePass": 0,
+      "actionInstead": 0,
+      "tokens": 20949
+    }
+  },
+  "scope": "Synthetic forced self-review. Both arms have the same broad view, empty allowed list and numbered draft. Only the prompt is exchanged. A bad draft requires a sentence overlapping the annotated error."
+}

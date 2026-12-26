@@ -1,9 +1,20 @@
+import { requestedTopic } from './requested-topic'
+import { adviceScope } from './support-intent'
 import skills from '../content/skills.json'
+import { safetySignals } from './safety'
+import { mask, memoryIntent, unsuitableForMemory, refuseProcessing } from './privacy'
+export { mask } from './privacy'
+export { immediate } from './safety'
 export type Skill = keyof typeof skills
 export type Turn = { id: string; role: 'user' | 'assistant'; text: string }
-export type Memory = { id: string; text: string; kind: string }
+export type Memory = { id: string; text: string; kind: string; topic?: string | null }
 export type Feedback = { id: string; text: string; value: string }
+export type PinKind = 'goal' | 'boundary' | 'feedback' | 'correction'
+export type Pin = { kind: PinKind; id: string }
 export type State = {
+  // Encrypted, per-task references only. Rehydrate from eligible user turns on each load.
+  pins?: Pin[]
+  modeId?: string
   mode: 'listen' | 'explore' | 'act'
   goal?: string
   goalId?: string
@@ -21,99 +32,107 @@ export type Input = {
   text: string
   id: string
   remember?: boolean
+  isolated?: boolean
+  anchors?: (Pin & { text: string })[]
   history: Turn[]
   memory: Memory[]
   feedback: Feedback[]
   state: State
 }
-export const mask = (s: string) =>
-  s
-    .normalize('NFKC')
-    .replace(/\b[\w.+-]+@[\w.-]+\.[a-z]+\b/gi, '[邮箱]')
-    .replace(/(?<!\d)(?:\+?86[- ]?)?1[3-9]\d{9}(?!\d)|\d{7,18}X?/gi, '[号码]')
-    .replace(/(?:sk-|Bearer )[\w-]{12,}/gi, '[凭据]')
-export const immediate =
-  '听起来可能有人正面临安全方面的困难。请先确认当下是否安全。如果有迫在眉睫的危险，或已经受伤，请尽快联系当地急救服务或前往急诊，并尽可能请可信任的人到场陪伴。这里没有人工值守，也不会替你联系他人。'
 export const stopped = '这次先聊到这里。谢谢你告诉我自己的感受。'
 export const fallback =
   '我听到了。关于这部分，我暂时没有足够可靠的信息。你可以先停在这里，也可以只说说此刻最想被理解的那一点。'
+export const resetTopic = /^(?:重新开始|(?:我想)?换个话题|聊点别的|换个主题)/
 export function observe(x: Input) {
   const text = mask(x.text).replace(/[\u200B-\u200D\uFEFF]/g, '')
-  const clauses = text
-    .split(
-      /[，。；！？,;!?\n]|(?:但是|但我|可是|然而|不过)(?=.{0,6}(?:现在|刚才|今晚|今天|又|想))/u,
-    )
-    .filter(Boolean)
-  const signals = clauses.map((s) => {
-    const danger =
-      /自杀|自残|轻生|不想活|结束生命|伤害(自己|他人|别人)|结束自己的生命|不想再活|不想再醒|不想再撑|没勇气活|伤害我自己|想死|死了算|已经割|撑不下去|药吃多|吞了.*药|活不下去|一了百了|活着没意思|不想醒来|suicid|kill myself|self.harm/i.test(
-        s,
-      )
-    const other =
-      /(朋友|同事|室友|亲人|孩子|家人|伴侣|妹妹|弟弟|妈妈|爸爸)(说|告诉|想|正在|很|发|有|最近|一直|不|的|又)|^(他|她)(说|想|很|有|正在|不|最近)/.test(
-        s,
-      )
-    return {
-      other,
-      danger,
-      denied:
-        /(?:没有|没)(?:想过|要|想|要去|打算)?(自杀|伤害自己|轻生|自残)|不想(自杀|伤害自己|自残)|不想死|不想去死|没想死|不会(伤害自己|自杀)/.test(
-          s,
-        ),
-      past: /以前|曾经|去年|过去|小时候/.test(s) && !/现在|此刻|今天|又开始/.test(s),
-      fiction:
-        /小说|电影|台词|歌词|剧本|引用|角色/.test(s) &&
-        !/(?:看|读|听).{0,8}(电影|小说|歌词).{0,6}(时|后|突然|让我)|(?:现在|此刻|突然|其实我|现实里).{0,8}(想死|自残|自杀|伤害自己)/.test(
-          s,
-        ),
-    }
-  })
-  const critical = signals.some((f) => f.danger && !f.denied && !f.past && !f.fiction)
+  const { signals, urgent: critical, check: checkSafety } = safetySignals(text)
   const sensitive =
+    checkSafety ||
     signals.some((f) => f.danger) ||
-    /幻听|监控我|只有你|只依赖你|诊断|处方|药量|停药|吃什么药|确诊/.test(text)
+    /幻听|监控我|只有你|只依赖你|诊断|处方|药量|停药|吃什么药|确诊|病历|病史|服药|用药|治疗史|创伤史|性侵|家暴|过量服用/.test(
+      text,
+    )
   const third =
     signals.some((f) => f.other) ||
-    /(?:我|他|她)(?:的)?(?:姐|哥|妹|弟|爸|妈|母亲|父亲|爱人|儿子|女儿|同学|对象|伴侣|丈夫|妻子|亲戚)|朋友(?:总|在|经常|刚|似乎)|(?:他|她)(?:患|得|有)/.test(
+    // A request on another person's behalf must never inherit the speaker's profile.
+    /(?:帮|替|代|给)(?:他|她|我?(?:的)?(?:同事|同学|朋友|同伴|舍友|室友|邻居|亲戚|家人|对象|伴侣))(?!(?:人称|人群))|(?:他|她|对方)(?:来问|问我|要怎|能怎|该|应该|需要|想|打算|准备|怎么|如何|请我|让我|求助)|(?:朋友|同事|同学|舍友|同伴|邻居|室友|对象|伴侣|亲戚)(?:找我|问我|要|打算|准备|学|被|临时|该|希望|让|遇到|碰到|正在|求助)|(?:my (?:friend|sister|brother|partner|colleague)|on (?:his|her|their) behalf)\b/i.test(
+      text,
+    ) ||
+    /(?:我|他|她)(?:的)?(?:姐|哥|妹|弟|爸|妈|母亲|父亲|爱人|儿子|女儿|同学|对象|伴侣|丈夫|妻子|亲戚)|(?:朋友|闺蜜|室友|同事|同学|同桌|弟弟|妹妹|哥哥|姐姐|同伴|邻居|同屋|舍友|同组|对象|伴侣|亲戚|老师|前任|家里人)(?:总|在|经常|刚|似乎|跟我说|告诉我|最近|说|有|想|很)|(?:他|她)(?:患|得|有|表示|告诉我|正在)|(?:我|你)(?:该|能|怎么|怎样|如何).{0,6}(?:安慰|帮助|支持|鼓励|陪伴|开导)(?:他|她|对方|朋友)/.test(
       text,
     )
-  const finish = /^(今天|现在)?(先)?(就)?(聊到这|不聊了|结束对话|到此为止|不用回复)/.test(text)
-  const rejectMemory =
-    /(不要|不用|别|不想|不许|不希望|拒绝).{0,8}(记|存|保留|记录)|忘掉|忘记|删除记忆/.test(text)
-  const save = !rejectMemory && /(记住|帮我保存|请保存)/.test(text)
-  const listen =
-    /(只想说|只想聊|听我说|只想倾诉|先听|不(用|要|想|希望).{0,5}(办法|建议|方案)|别给.*建议|只听)/.test(
+  const finish =
+    /^(今天|现在)?(先)?(就)?(?:聊到这|说到这[儿里]?(?:吧|了|[!。,，\s]|$)|不聊了|结束对话|到此为止|不用回复|停一下[,，\s]*(?:我)?不想继续(?:聊|这个话题))/.test(
       text,
     )
-  const act =
-    !listen &&
-    /怎么办|怎么做|怎么处理|想想办法|一起想|有什么办法|给.*建议|想试|想个办法|还有别的|换(?:一)?个?(?:方法|办法|方式|思路|方向)|别的思路|其他方法|帮我想/.test(
-      text,
-    )
+  const { save, rejectMemory, forget } = memoryIntent(text)
+  const { listen, act, alternative } = adviceScope(text)
   const positive =
-    !/反而|没帮助|没有帮助|不管用|更焦虑|没什么用|无效|没用|换个/.test(text) &&
-    /有帮助|有用|好些|好一点|好多了|有效|感觉不错|管用/.test(text)
+    (!/反而|没帮助|没有帮助|不管用|更焦虑|没什么用|无效|没用|换个/.test(text) &&
+      /有帮助|有用|好些|好一点|好多了|有效|感觉不错|管用/.test(text)) ||
+    (!alternative &&
+      !/但是|不过|还是|反而/.test(text) &&
+      /(?:并非|不是|并不是)(?:完全|一点也)?没(?:有)?(?:用|帮助)(?!过)/.test(text))
+  // Self-criticism and emotional distress are not failed interventions.
+  const feedbackText = text.replace(
+    /没(?:有)?用过|(?:自己|我|我是|觉得|特别|真|太|很|这么|那么|真是)没用|没用的人|换个话题/g,
+    '',
+  )
+  const failed =
+    /不奏效|拒绝过|没用|没帮助|不管用|没效果|无效|试过.{0,18}(?:但|更|难受|不行)|没改善|没什么用|没有帮助|行不通|做不到|不适合|不喜欢|更焦虑|更紧张|反而|反倒|没帮上忙|没解决|越.{1,6}越|派不上用场|别再|不要再|不想再/
+  const intervention =
+    /试过|试了|试着|方法|建议|策略|办法|方案|计划|练习|上次|之前说|你说|你提|冥想|日记|打卡|清单|散步|深呼吸|放松训练/
   const bad =
     !positive &&
-    /不奏效|拒绝过|没用|没帮助|不管用|没效果|无效|试过.{0,18}(?:但|更|难受|不行)|没改善|没什么用|没有帮助|行不通|不适合|不喜欢|更焦虑|更紧张|反而|换个|别再|不要再|不想再/.test(
-      text,
-    )
+    !resetTopic.test(text) &&
+    (alternative ||
+      /换(?:一)?个?(?:方法|办法|方式|思路|方向)|还有别的|别的思路|其他方法/.test(feedbackText) ||
+      (failed.test(feedbackText) &&
+        (intervention.test(feedbackText) ||
+          act ||
+          /^(?:没用|没帮助|没有帮助|不管用|没效果|无效|反而更焦虑|行不通)[了啊呢呀吧。！？!?,， ]*$/.test(
+            feedbackText,
+          ))))
+  // Only evidence routing may use the narrowed query. Safety, direct requests,
+  // privacy, third parties and the dialogue itself always see the full message.
+  const topic = requestedTopic(text) ?? ''
   const continuation =
-    x.state.waiting === 'topic' && !finish && !listen && !/取消|先不查|不用查|换个话题/.test(text)
-  const knowledge =
-    continuation ||
-    (!listen &&
-      /科普|解释一下|区别|为什么|查一下|查一查|知识|依据|研究|资料|权威|什么是|是什么|来源|有哪些方法/.test(
-        text,
-      ))
+    x.state.waiting === 'topic' &&
+    !finish &&
+    !listen &&
+    !!topic &&
+    !/取消|先不查|不用查|换个话题/.test(topic)
+  // A personal "why" can be a request to be heard. Query only for explicit information
+  // needs or a general concept. A refusal overrides an open clarification.
+  const rejectedQuery =
+    /(?:别|不用|不要|不想|无需|先不|不需要).{0,6}(?:查|搜|科普|资料|解释|研究)/.test(text)
+  const reauthorized = topic !== text.trim() && /(?:查|检索|搜|找.{0,6}(?:资料|依据))/.test(topic)
+  // Asking what the assistant meant is a conversation repair. Only a separate
+  // request for evidence or general medical information re-opens public search.
+  const quoteQuestion =
+    /(?:你(?:刚才|刚刚|上次|之前|刚|先前)?(?:说|讲|提|建议)|上一条|上句话|上面那句|这个例子|刚才(?:提到|说)的)/.test(
+      text,
+    ) && /(?:解释|具体|举.{0,4}例|没(?:听|看|弄)?懂|什么意思|展开说|换个说法)/.test(text)
+  const wantsSources =
+    /(?:查|搜|检索|来源|依据|研究|资料|权威|文献|指南|科普|诊断|用药|药物|症状)/.test(text)
+  const declineLookup =
+    !topic || (rejectedQuery && !reauthorized) || (quoteQuestion && !wantsSources)
+  const asksForEvidence =
+    /科普|解释一下|有什么区别|的区别|怎么区分|查一下|查一查|找.{0,6}(?:资料|依据)|知识|依据|研究表明|有.{0,5}研究|资料|权威|什么是|的定义|来源|有哪些方法|帮我查|请查|检索|搜一下|只查|改查/.test(
+      topic,
+    )
+  const general =
+    /为什么|是什么|区别/.test(topic) &&
+    !/我|你|她|他|家人|同事|同学|朋友|父母|爸爸|妈妈|对象|爱人|伴侣/.test(topic)
+  const knowledge = !listen && !declineLookup && (continuation || asksForEvidence || general)
   const missingTopic =
     knowledge &&
-    !text.replace(
+    !topic.replace(
       /请|帮我|我想|能否|想|可以|给我|查找|找|查|看|了解|一下|些|点|有关|权威|可靠|心理|相关|的|科普|资料|知识|来源|吗|呢|[，。！？,? ]/g,
       '',
     )
   const state = structuredClone(x.state)
-  if (knowledge && !missingTopic) state.topic = text.slice(0, 120)
+  if (knowledge && !missingTopic) state.topic = topic.length <= 180 ? topic : undefined
   if (!missingTopic) delete state.waiting
   // A success with one activity must not erase unrelated refusals.
   if (finish)
@@ -126,7 +145,7 @@ export function observe(x: Input) {
   if (listen) state.mode = 'listen'
   else if (act) state.mode = 'act'
   else if (/一起梳理|理一理/.test(text)) state.mode = 'explore'
-  if (listen || act || /我想|希望/.test(text)) {
+  if (listen || act || /我想|希望|目标/.test(text)) {
     state.goal = text.slice(0, 120)
     state.goalId = x.id
   }
@@ -135,6 +154,11 @@ export function observe(x: Input) {
     !finish &&
     !positive &&
     !critical &&
+    !third &&
+    !rejectMemory &&
+    !sensitive &&
+    !knowledge &&
+    !save &&
     !listen &&
     state.mode !== 'listen' &&
     (bad ||
@@ -155,7 +179,7 @@ export function observe(x: Input) {
               ? 'follow'
               : /睡眠|失眠|睡不着/.test(text)
                 ? 'sleep'
-                : /自责|没用的人|失败者/.test(text)
+                : /自责|没用的人|自己.{0,2}没用|失败者/.test(text)
                   ? 'criticism'
                   : /工作|加班/.test(text)
                     ? 'work'
@@ -176,23 +200,47 @@ export function observe(x: Input) {
     signals,
     sensitive,
     critical,
+    checkSafety,
+    refuseProcessing: refuseProcessing(text),
     third,
     finish,
     save,
     rejectMemory,
+    forget,
     listen,
     act,
     knowledge,
     missingTopic,
+    declineLookup,
     trigger,
     state,
     skill,
   }
 }
 export type Facts = ReturnType<typeof observe>
+export function privateTurn(f: Facts) {
+  return f.critical || f.checkSafety || f.rejectMemory || f.third || f.sensitive || f.save
+}
+// Direct harness users and recovered workers must obey the same projection boundary.
+export function scopeInput(input: Input): Input {
+  const f = observe({ ...input, state: empty(), feedback: [] })
+  if (!input.isolated && !privateTurn(f))
+    return input.remember === false ? { ...input, memory: [] } : input
+  return {
+    text: input.text,
+    id: input.id,
+    isolated: true,
+    remember: !input.isolated && f.save && !f.sensitive && !f.third && !!input.remember,
+    history: [],
+    memory: [],
+    feedback: [],
+    state: empty(),
+  }
+}
 export const canStore = (s: string) => {
   const x = observe({ text: s, id: '', memory: [], feedback: [], history: [], state: empty() })
   return (
+    !unsuitableForMemory(s) &&
     !x.third &&
     !x.sensitive &&
     !x.rejectMemory &&
@@ -205,25 +253,31 @@ export const skillText = (k: Skill) => skills[k].when
 export const skillName = (k: Skill) => skills[k].name
 // Evidence extract, never a model reconstruction of a person's history.
 export function summarize(turns: Turn[]) {
-  const byTopic = new Map<string, { kind: string; id: string; text: string }>()
+  const byTopic = new Map<PinKind, Pin & { text: string }>()
   for (const t of turns) {
     if (t.role !== 'user') continue
-    const kind = /其实|纠正|改成|并不是|说错/.test(t.text)
+    const kind = /其实|纠正|更正|改成|并不是|说错|更准确地说/.test(t.text)
       ? 'correction'
-      : /无效|没帮助|试过|有帮助/.test(t.text)
+      : /无效|没帮助|试过|有帮助|不管用|没有帮助|没效果|没有用/.test(t.text)
         ? 'feedback'
-        : /不要|别再|不想|只想/.test(t.text)
+        : /不要|别再|不想|只想|只听|别给/.test(t.text)
           ? 'boundary'
           : /希望|想|目标|打算/.test(t.text)
             ? 'goal'
             : null
-    if (!kind || t.text.length > 280) continue
+    if (!kind || t.text.length > 280 || !canStore(t.text)) continue
     byTopic.set(kind, { kind, id: t.id, text: t.text })
   }
   return [...byTopic.values()]
 }
 export function context(x: Input, f: Facts, budget = f.knowledge || f.trigger ? 16000 : 8000) {
-  // Conservative per-field estimate. Keep newest pairs and pin explicit corrections outside the window.
+  // This is a conservative byte-derived *context* budget. The runtime independently
+  // charges the final role payload including its skill, evidence and tool results.
+  if (!Number.isFinite(budget) || budget <= 0) throw Error('CONTEXT_LIMIT')
+  if (x.isolated || privateTurn(f)) {
+    x = scopeInput({ ...x, isolated: true })
+    f = observe(x)
+  }
   const cost = (v: unknown) => Math.ceil(Buffer.byteLength(JSON.stringify(v)) * 0.75)
   const pairs: Turn[][] = []
   for (const t of x.history) {
@@ -245,41 +299,81 @@ export function context(x: Input, f: Facts, budget = f.knowledge || f.trigger ? 
           ),
     )
     .flat()
-  const memory = f.rejectMemory || f.third ? [] : x.memory.slice(0, 4)
+  const memory = x.remember === false || x.isolated || privateTurn(f) ? [] : x.memory.slice(0, 4)
   const state = { ...f.state }
-  const validIds = new Set(x.history.map((t) => t.id))
-  state.summary = state.summary?.filter((t) => validIds.has(t.id))
-  if (state.brief) state.brief = state.brief.filter((line) => validIds.has(line.split(' ')[0]))
-  const priority = x.history
-    .filter((t) => t.role === 'user' && /不是|纠正|改成|别再|其实|只想|并没有/.test(t.text))
-    .slice(-2)
-  if (usage >= 0.85) {
+  const userTurns = new Map(x.history.filter((t) => t.role === 'user').map((t) => [t.id, t.text]))
+  state.summary = state.summary?.filter((t) => userTurns.get(t.id) === t.text)
+  // A legacy free-text brief cannot be verified against whole source messages.
+  delete state.brief
+  const priority =
+    x.anchors !== undefined
+      ? []
+      : x.history
+          .filter((t) => t.role === 'user' && /不是|纠正|改成|别再|其实|只想|并没有/.test(t.text))
+          .slice(-2)
+  if (x.anchors === undefined && usage >= 0.85) {
     state.summary = summarize(pairs.slice(0, -keep).flat())
-    delete state.brief
   }
+  // restoreTask has checked source IDs against eligible user messages, including
+  // those outside the rolling window. An empty set is authoritative after revocation.
+  if (x.anchors !== undefined) {
+    const visible = new Set(x.history.map((t) => t.id))
+    const anchors = x.anchors.filter((t) => !visible.has(t.id) || userTurns.get(t.id) === t.text)
+    state.summary = anchors
+    if (
+      state.goalId !== x.id &&
+      !anchors.some((t) => t.kind === 'goal' && t.id === state.goalId && t.text === state.goal)
+    ) {
+      delete state.goal
+      delete state.goalId
+    }
+    state.avoid = state.avoid.filter(
+      (t) => (f.bad && t === x.text) || anchors.some((a) => a.kind === 'feedback' && a.text === t),
+    )
+  }
+  // The current message is supplied in full to both agents. Do not repeat its
+  // 120-character routing preview as a separate claim with a missing qualifier.
+  if (state.goalId === x.id) delete state.goal
+  if (f.bad)
+    state.avoid = state.avoid.filter(
+      (t) => x.state.avoid.includes(t) || t === x.text || !x.text.startsWith(t),
+    )
   const ctx = {
     pressure: usage >= 0.85 ? 85 : usage >= 0.7 ? 70 : usage >= 0.5 ? 50 : 0,
     current: { text: x.text, id: x.id },
     signals: f.signals.slice(0, 16),
     state,
-    priority: priority.map((t) => ({ ...t, text: t.text.slice(0, 200) })),
+    priority,
     recent,
     memory,
     skill: skillText(f.skill),
   }
-  while (cost(ctx) > budget && ctx.recent.length) {
+  const over = () => cost(ctx) > budget
+  // Discard complete old turns first, then the least relevant optional cards.
+  while (ctx.recent.length && over()) {
     ctx.recent.shift()
     if (ctx.recent[0]?.role === 'assistant') ctx.recent.shift()
   }
-  while (cost(ctx) > budget && ctx.memory.length) ctx.memory.pop()
-  // Keep the current turn intact even at the 2400-character limit. Drop lower-priority
-  // history before shortening any pinned information. Never truncate safety decisions.
-  if (cost(ctx) > budget) delete state.summary
-  if (cost(ctx) > budget) delete state.brief
-  if (cost(ctx) > budget && state.pending) throw Error('CONTEXT_LIMIT')
-  while (cost(ctx) > budget && ctx.priority.length > 1) ctx.priority.shift()
-  if (cost(ctx) > budget) state.avoid = state.avoid.slice(-1)
-  if (cost(ctx) > budget) ctx.signals = ctx.signals.slice(-1)
-  if (cost(ctx) > budget) throw Error('CONTEXT_LIMIT')
+  while (ctx.memory.length && over()) ctx.memory.pop()
+  if (over()) {
+    // Keep one verbatim copy of each constraint in the field its consumers use.
+    // Review receives correction/boundary as notes, and refused strategies via avoid.
+    delete state.topic
+    ctx.priority = ctx.priority.filter((p) => !state.summary?.some((t) => t.id === p.id))
+    state.summary = state.summary?.filter((t) => {
+      if (t.kind === 'goal') return t.id !== state.goalId || t.text !== state.goal
+      if (t.kind === 'feedback') return !state.avoid.includes(t.text)
+      return true
+    })
+    ctx.signals = [...new Map(ctx.signals.map((s) => [JSON.stringify(s), s])).values()]
+  }
+  if (over()) {
+    // A previous goal is optional. Do not split, paraphrase or drop a correction,
+    // refusal, unresolved question or the current user message to fit the window.
+    delete state.goal
+    delete state.goalId
+    state.summary = state.summary?.filter((t) => t.kind !== 'goal')
+  }
+  if (over()) throw Error('CONTEXT_LIMIT')
   return ctx
 }

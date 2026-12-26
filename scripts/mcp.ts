@@ -4,7 +4,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
 import { invoke, publicTools } from '../server/tools'
 import { db } from '../server/db'
-const srv = new McpServer({ name: 'havenmind-public', version: '3.0.0' })
+const srv = new McpServer({ name: 'havenmind-public', version: '3.2.0' })
 for (const name of publicTools) {
   srv.registerTool(
     name,

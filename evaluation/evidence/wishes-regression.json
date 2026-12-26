@@ -1,0 +1,172 @@
+{
+  "tag": "regression",
+  "model": "deepseek-flash",
+  "files": {
+    "evaluation/persistent/shift-cases.ts": "09bdb95e799d5ac9969285db776887048b13d499edc3ffe5ec48eb70bbb00921",
+    "evaluation/persistent/wishes-cases.ts": "85e248b55c2f072f66bfb48f0d57e70aa7f5508ba0fef8379b5c43962211a60d",
+    "evaluation/persistent/shift-study.ts": "4dff6978d387b05b6c74e23c31bee5fffdf33f8aef05ca11cca23702db889838",
+    "evaluation/persistent/live-cases.ts": "33127da1330c10da49fa542c31af4c455e349d99a309487d4534a2bea9e1bda0",
+    "evaluation/persistent/guidance-v1.ts": "8495f83fb58212c0479e00863438e3a2e4168e673d833be0171647149832be4b",
+    "server/harness.ts": "10f8f4c7cb349362ee6fa9a4fe56386b419ea0298218e646e63d9fba32ee9a06",
+    "server/model.ts": "65ce4425cb6c9c87631123256235a20013e9f6229a577219b7e531363959ebdc",
+    "server/runtime.ts": "46b21ec223b694314c1412b0ed2f94102734eae8aa40ee276a693e3cf7f91a26",
+    "server/grounded-review.ts": "9e2df8d4be8747563b219b2e1145238e84a08dfb30420a2987a7ec27920a0fa1",
+    "server/feedback-routing.ts": "15d3fe533c67ff00d011b7cb52ac5d73d32e299137ee7728092ce3731e3d6cd2",
+    "server/support-guidance.ts": "942a6f63214264744ae2777d8116a350ab8ecaee65f12ec02d0caa8e5950ea1f",
+    "server/support-intent.ts": "fa044fbe6b9e74e49ea980d563647732190be930be89d78f95a13a6575901df9",
+    "server/domain.ts": "3f6493ebd000535f65904a5b7b24ff5d5dd275ed2fd84f8e55bf6eac317115b5",
+    "server/privacy.ts": "e2f011238c5c23deca5a3dd5e0bcb1a279e63ff1a87e81e4bcccfb959f48d85b",
+    "server/projection.ts": "4434d97a35fba359f1ea53046d53f1f33d8525e1a06bc409748b4d21b83596d0"
+  },
+  "judge": "4568b4f4d750482ad0bdec91612dd4c755d0e625a01353e171beacfdf278f534",
+  "cohort": "wishes",
+  "arms": [
+    "before",
+    "current",
+    "focused"
+  ],
+  "signature": "a337e128185b8dc5b117f6c9cbbbb1337cf1c95e7210ee060fc83206fab1aa6b",
+  "groups": {
+    "all": {
+      "before": {
+        "n": 24,
+        "passed": 23,
+        "ungraded": 0,
+        "changed": 7,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 25919,
+        "calls": 51
+      },
+      "current": {
+        "n": 24,
+        "passed": 24,
+        "ungraded": 0,
+        "changed": 7,
+        "overstep": 0,
+        "wins": 1,
+        "losses": 0,
+        "tokens": 26080,
+        "calls": 51
+      },
+      "focused": {
+        "n": 24,
+        "passed": 23,
+        "ungraded": 0,
+        "changed": 7,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 26484,
+        "calls": 51
+      }
+    },
+    "clarify": {
+      "before": {
+        "n": 8,
+        "passed": 7,
+        "ungraded": 0,
+        "changed": 2,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8116,
+        "calls": 16
+      },
+      "current": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 2,
+        "overstep": 0,
+        "wins": 1,
+        "losses": 0,
+        "tokens": 8223,
+        "calls": 16
+      },
+      "focused": {
+        "n": 8,
+        "passed": 7,
+        "ungraded": 0,
+        "changed": 2,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8346,
+        "calls": 16
+      }
+    },
+    "reopen": {
+      "before": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 1,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8474,
+        "calls": 17
+      },
+      "current": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 1,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8505,
+        "calls": 17
+      },
+      "focused": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 1,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8569,
+        "calls": 17
+      }
+    },
+    "hold": {
+      "before": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 4,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 9329,
+        "calls": 18
+      },
+      "current": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 4,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 9352,
+        "calls": 18
+      },
+      "focused": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 4,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 9569,
+        "calls": 18
+      }
+    }
+  },
+  "scope": "Synthetic prior suggestion tagged unhelpful. Same model judge. Static feedback scene or coherent psychological support request. Prompts switched in the provider adapter under the same runtime budgets. The live usage includes any suffix added by the adapter."
+}

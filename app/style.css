@@ -500,8 +500,33 @@ header button {
   font-size: 16px;
 }
 .bar {
+  flex-wrap: wrap;
+  gap: 6px;
   justify-content: space-between;
   margin-top: 8px;
+}
+.scope-hint {
+  margin: 6px;
+  font-size: 12px;
+  text-align: left;
+  color: var(--muted);
+}
+.scope-toggle,
+.supplement {
+  border: 1px solid var(--line);
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+.scope-toggle[aria-pressed='true'] {
+  background: #e4f2e9;
+  color: #235642;
+}
+.supplement:disabled {
+  opacity: 0.5;
+}
+.bar .send {
+  margin-left: auto;
 }
 .bar > button:first-child {
   color: var(--muted);
@@ -652,6 +677,17 @@ header button {
   }
   .composer {
     padding: 10px 12px;
+  }
+  .bar {
+    gap: 4px;
+  }
+  .bar button:not(.send) {
+    font-size: 12px;
+    padding: 6px 5px;
+  }
+  .bar .send {
+    font-size: 15px;
+    padding: 7px 9px;
   }
   .bottom small {
     font-size: 11px;

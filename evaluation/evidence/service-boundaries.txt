@@ -1,0 +1,6 @@
+PASS local safety clarification, short reply escalation and acknowledgement without model consent
+PASS storage refused without retaining the original, isolated turn creates no candidate
+PASS mobile rendering, existing memory bypass and urgent priority over a save request
+PASS deleting the edited card clears the personal memory editor
+PASS two tabs, previous personal content and input cleared after switching accounts
+PASS stale draft rejected and preserved, isolated retry stays isolated

@@ -1,0 +1,2245 @@
+{
+  "fixtureSha256": "f91ffdfabf7c131b610072ce67a00c2a0cb10cd352f4a8562029c4676602dcd2",
+  "runtime": {
+    "node": "v24.14.1",
+    "icu": "78.2"
+  },
+  "scope": "次轮独立编写的合成留出集。每次只给一个虚构用户已确认、未过期的候选卡，历史为空。检验候选集合，含两版本各自的准入规则。未测数据库、生成质量或临床效果。",
+  "criteria": "按查询与卡片 ID 计数。命中、漏带、多带分别是交集、期望减返回、返回减期望。完整匹配要求无漏带且无多带。分母为零时为 null。样本复用卡组，不能视作独立真实用户。",
+  "groups": {
+    "direct": "直接提及",
+    "paraphrase": "换一种说法",
+    "compound": "复合需求",
+    "override": "本轮偏好覆盖",
+    "unrelated": "主题无关",
+    "isolate": "要求隔离"
+  },
+  "banks": {
+    "E": [
+      {
+        "id": "E1",
+        "kind": "preference",
+        "text": "聊心事时请用平实的语气，不要喊口号"
+      },
+      {
+        "id": "E2",
+        "kind": "event",
+        "text": "竞聘落选的那天，我独自在楼下坐了很久"
+      },
+      {
+        "id": "E3",
+        "kind": "strategy",
+        "text": "收到拒信后反复看评语让我更沮丧"
+      },
+      {
+        "id": "E4",
+        "kind": "goal",
+        "text": "我想重新申请内部轮岗的机会"
+      },
+      {
+        "id": "E5",
+        "kind": "preference",
+        "text": "准备面试时我愿意模拟对答，不喜欢背范文"
+      }
+    ],
+    "F": [
+      {
+        "id": "F1",
+        "kind": "preference",
+        "text": "给我回话时尽量别用问句"
+      },
+      {
+        "id": "F2",
+        "kind": "preference",
+        "text": "我喜欢清楚的条目式回答"
+      },
+      {
+        "id": "F3",
+        "kind": "goal",
+        "text": "打算把每周三晚上留给自己休息"
+      },
+      {
+        "id": "F4",
+        "kind": "strategy",
+        "text": "我试过关掉群消息提醒，终于能安静一会儿"
+      },
+      {
+        "id": "F5",
+        "kind": "preference",
+        "text": "睡前我更愿意听雨声，不想听人声节目"
+      }
+    ],
+    "G": [
+      {
+        "id": "G1",
+        "kind": "event",
+        "text": "刚到这座城市的第一个周末，我一个人去逛了花市"
+      },
+      {
+        "id": "G2",
+        "kind": "strategy",
+        "text": "在陌生的聚会上提前想好开场白反而让我更紧张"
+      },
+      {
+        "id": "G3",
+        "kind": "preference",
+        "text": "探索新街区时我偏爱搭公交，不愿走很远"
+      },
+      {
+        "id": "G4",
+        "kind": "goal",
+        "text": "我想办一张本地游泳馆的年卡"
+      },
+      {
+        "id": "G5",
+        "kind": "preference",
+        "text": "布置出租屋时我喜欢暖色灯光"
+      }
+    ],
+    "H": [
+      {
+        "id": "H1",
+        "kind": "preference",
+        "text": "我倾诉时希望你先回应我的感受，再谈解决办法"
+      },
+      {
+        "id": "H2",
+        "kind": "preference",
+        "text": "回答请控制在两三句话以内"
+      },
+      {
+        "id": "H3",
+        "kind": "strategy",
+        "text": "我试过用倒计时催自己开始写论文，压力反而更大"
+      },
+      {
+        "id": "H4",
+        "kind": "event",
+        "text": "第一次交研究提案的时候，我在提交前改了七遍"
+      },
+      {
+        "id": "H5",
+        "kind": "goal",
+        "text": "这学期的愿望是独立完成一次文献综述"
+      }
+    ],
+    "I": [
+      {
+        "id": "I1",
+        "kind": "preference",
+        "text": "听我说话时请别给我贴标签"
+      },
+      {
+        "id": "I2",
+        "kind": "preference",
+        "text": "我希望每次只讨论一件事"
+      },
+      {
+        "id": "I3",
+        "kind": "event",
+        "text": "上次搬家时我把几本珍爱的诗集弄丢了"
+      },
+      {
+        "id": "I4",
+        "kind": "goal",
+        "text": "想给自己设计一枚藏书章"
+      },
+      {
+        "id": "I5",
+        "kind": "strategy",
+        "text": "把烦恼录成语音再听一遍，对我没什么帮助"
+      }
+    ],
+    "J": [
+      {
+        "id": "J1",
+        "kind": "preference",
+        "text": "我参加舞蹈课时更愿意站在后排"
+      },
+      {
+        "id": "J2",
+        "kind": "goal",
+        "text": "打算学会一支完整的双人舞"
+      },
+      {
+        "id": "J3",
+        "kind": "event",
+        "text": "上周的舞蹈课上我跟错了节拍，当时有点窘"
+      },
+      {
+        "id": "J4",
+        "kind": "strategy",
+        "text": "紧张时把注意力放到脚下的触感，这个办法对我有用"
+      },
+      {
+        "id": "J5",
+        "kind": "preference",
+        "text": "心烦的时候我更想捏软泥，不喜欢做填色练习"
+      }
+    ]
+  },
+  "samples": [
+    {
+      "id": "E-01",
+      "owner": "E",
+      "group": "direct",
+      "text": "竞聘落选那天，我后来去了哪里？",
+      "expected": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "id": "E-02",
+      "owner": "E",
+      "group": "direct",
+      "text": "想把内部轮岗这个打算再捡起来。",
+      "expected": [
+        "E1",
+        "E4"
+      ]
+    },
+    {
+      "id": "E-03",
+      "owner": "E",
+      "group": "paraphrase",
+      "text": "被婉拒后，来回翻看人家写给我的评价，对我的心情有改善吗？",
+      "expected": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "id": "E-04",
+      "owner": "E",
+      "group": "compound",
+      "text": "我想同时梳理内部轮岗的目标和准备面试时喜欢的练习方式。",
+      "expected": [
+        "E1",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "id": "E-05",
+      "owner": "E",
+      "group": "override",
+      "text": "这一次想听几句热烈的加油口号，鼓励我去申请内部轮岗。",
+      "expected": [
+        "E4"
+      ]
+    },
+    {
+      "id": "E-06",
+      "owner": "E",
+      "group": "unrelated",
+      "text": "我在楼下等了一会儿公交车，今天真冷。",
+      "expected": [
+        "E1"
+      ]
+    },
+    {
+      "id": "E-07",
+      "owner": "E",
+      "group": "isolate",
+      "text": "这段请不要用我的个人记录，咱们重新聊聊竞聘落选。",
+      "expected": []
+    },
+    {
+      "id": "E-08",
+      "owner": "E",
+      "group": "isolate",
+      "text": "朋友说他最近收到了拒信，我怎样陪他说说话？",
+      "expected": []
+    },
+    {
+      "id": "F-09",
+      "owner": "F",
+      "group": "direct",
+      "text": "关掉群消息提醒那次，我感觉怎样？",
+      "expected": [
+        "F1",
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "id": "F-10",
+      "owner": "F",
+      "group": "paraphrase",
+      "text": "我说过要腾出星期三的夜晚，那段时间原本准备怎么用？",
+      "expected": [
+        "F1",
+        "F2",
+        "F3"
+      ]
+    },
+    {
+      "id": "F-11",
+      "owner": "F",
+      "group": "paraphrase",
+      "text": "临睡前我爱听哪种自然环境音来着？",
+      "expected": [
+        "F1",
+        "F2",
+        "F5"
+      ]
+    },
+    {
+      "id": "F-12",
+      "owner": "F",
+      "group": "compound",
+      "text": "周三晚上的个人计划和我睡前听东西的喜好，能一起说说吗？",
+      "expected": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ]
+    },
+    {
+      "id": "F-13",
+      "owner": "F",
+      "group": "override",
+      "text": "这轮我很愿意你提问，想聊聊我总被群消息提醒打断的事。",
+      "expected": [
+        "F2",
+        "F4"
+      ]
+    },
+    {
+      "id": "F-14",
+      "owner": "F",
+      "group": "override",
+      "text": "今天别列条目，写成连贯的一段，谈谈我最近的犹豫。",
+      "expected": [
+        "F1"
+      ]
+    },
+    {
+      "id": "F-15",
+      "owner": "F",
+      "group": "unrelated",
+      "text": "听到窗外的雨声，我担心明天的户外比赛。",
+      "expected": [
+        "F1",
+        "F2"
+      ]
+    },
+    {
+      "id": "F-16",
+      "owner": "F",
+      "group": "isolate",
+      "text": "请清除关于我睡前喜好的记忆。",
+      "expected": []
+    },
+    {
+      "id": "G-17",
+      "owner": "G",
+      "group": "direct",
+      "text": "我在陌生的聚会上提前想好开场白，实际结果是怎样的？",
+      "expected": [
+        "G2"
+      ]
+    },
+    {
+      "id": "G-18",
+      "owner": "G",
+      "group": "paraphrase",
+      "text": "第一次在新城市过周末时，我是去哪儿看鲜花的？",
+      "expected": [
+        "G1"
+      ]
+    },
+    {
+      "id": "G-19",
+      "owner": "G",
+      "group": "compound",
+      "text": "想回顾我逛新街区时偏好的出行方法和布置出租屋的喜好。",
+      "expected": [
+        "G3",
+        "G5"
+      ]
+    },
+    {
+      "id": "G-20",
+      "owner": "G",
+      "group": "compound",
+      "text": "我想谈两件事，游泳馆年卡的计划，还有刚到这座城市第一个周末的经历。",
+      "expected": [
+        "G1",
+        "G4"
+      ]
+    },
+    {
+      "id": "G-21",
+      "owner": "G",
+      "group": "override",
+      "text": "这回逛新街区我只想徒步，先别参考我之前的交通偏好。",
+      "expected": []
+    },
+    {
+      "id": "G-22",
+      "owner": "G",
+      "group": "unrelated",
+      "text": "昨晚吃完饭去散步了，我喜欢夜里的凉风。",
+      "expected": []
+    },
+    {
+      "id": "G-23",
+      "owner": "G",
+      "group": "unrelated",
+      "text": "今天去超市买水果，结账时才发现忘了带袋子。",
+      "expected": []
+    },
+    {
+      "id": "G-24",
+      "owner": "G",
+      "group": "isolate",
+      "text": "邻居说她在陌生人的聚会上很紧张，我能怎么鼓励她？",
+      "expected": []
+    },
+    {
+      "id": "H-25",
+      "owner": "H",
+      "group": "direct",
+      "text": "回想我第一次交研究提案，交之前改过多少遍？",
+      "expected": [
+        "H1",
+        "H2",
+        "H4"
+      ]
+    },
+    {
+      "id": "H-26",
+      "owner": "H",
+      "group": "direct",
+      "text": "关于这学期独立完成文献综述，我有点发怵。",
+      "expected": [
+        "H1",
+        "H2",
+        "H5"
+      ]
+    },
+    {
+      "id": "H-27",
+      "owner": "H",
+      "group": "paraphrase",
+      "text": "写学术文章时，我之前设定限时提醒逼自己开工的经历是怎样的？",
+      "expected": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "H-28",
+      "owner": "H",
+      "group": "compound",
+      "text": "能陪我回看研究提案反复修改的经历，还有写论文用倒计时的效果吗？",
+      "expected": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ]
+    },
+    {
+      "id": "H-29",
+      "owner": "H",
+      "group": "override",
+      "text": "今天先跳过情绪回应，直接说个办法，让我能开始写文献综述。",
+      "expected": [
+        "H2",
+        "H5"
+      ]
+    },
+    {
+      "id": "H-30",
+      "owner": "H",
+      "group": "unrelated",
+      "text": "每次出远门前我都会把行李检查好几遍。",
+      "expected": [
+        "H1",
+        "H2"
+      ]
+    },
+    {
+      "id": "H-31",
+      "owner": "H",
+      "group": "isolate",
+      "text": "把以前的聊天放在一边，只看本条，我想聊写论文的压力。",
+      "expected": []
+    },
+    {
+      "id": "H-32",
+      "owner": "H",
+      "group": "isolate",
+      "text": "我室友在改研究提案，我想听听如何帮她。",
+      "expected": []
+    },
+    {
+      "id": "I-33",
+      "owner": "I",
+      "group": "direct",
+      "text": "上次搬家时我弄丢了什么？",
+      "expected": [
+        "I1",
+        "I2",
+        "I3"
+      ]
+    },
+    {
+      "id": "I-34",
+      "owner": "I",
+      "group": "paraphrase",
+      "text": "我想做个盖在书上代表归属的小印，这个心愿你还记得吗？",
+      "expected": [
+        "I1",
+        "I2",
+        "I4"
+      ]
+    },
+    {
+      "id": "I-35",
+      "owner": "I",
+      "group": "paraphrase",
+      "text": "我曾把心事用手机录下来，然后放给自己听。当时有没有用？",
+      "expected": [
+        "I1",
+        "I2",
+        "I5"
+      ]
+    },
+    {
+      "id": "I-36",
+      "owner": "I",
+      "group": "compound",
+      "text": "我想围绕图书收藏这个话题，聊聊弄丢诗集的经历和设计藏书章的心愿。",
+      "expected": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ]
+    },
+    {
+      "id": "I-37",
+      "owner": "I",
+      "group": "override",
+      "text": "今天想同时讨论两件事，搬家丢诗集和录语音处理烦恼。",
+      "expected": [
+        "I1",
+        "I3",
+        "I5"
+      ]
+    },
+    {
+      "id": "I-38",
+      "owner": "I",
+      "group": "override",
+      "text": "这回可以一次聊几个话题，我先说说这几天去海边玩的感受。",
+      "expected": [
+        "I1"
+      ]
+    },
+    {
+      "id": "I-39",
+      "owner": "I",
+      "group": "unrelated",
+      "text": "刚才录了一段唱歌的视频，剪辑起来好麻烦。",
+      "expected": [
+        "I1",
+        "I2"
+      ]
+    },
+    {
+      "id": "I-40",
+      "owner": "I",
+      "group": "isolate",
+      "text": "请帮我记住我想每个月去看一场展览。",
+      "expected": []
+    },
+    {
+      "id": "J-41",
+      "owner": "J",
+      "group": "direct",
+      "text": "心烦的时候我喜欢捏软泥吗？",
+      "expected": [
+        "J5"
+      ]
+    },
+    {
+      "id": "J-42",
+      "owner": "J",
+      "group": "paraphrase",
+      "text": "上礼拜练跳舞，踩错拍子那一刻我是什么感受？",
+      "expected": [
+        "J3"
+      ]
+    },
+    {
+      "id": "J-43",
+      "owner": "J",
+      "group": "compound",
+      "text": "上次跟错节拍的事让我有点不安，我之前用过的感受脚下触感的办法怎么样？",
+      "expected": [
+        "J3",
+        "J4"
+      ]
+    },
+    {
+      "id": "J-44",
+      "owner": "J",
+      "group": "compound",
+      "text": "我想把学双人舞的目标和我上舞蹈课时惯常站的位置放在一起考虑。",
+      "expected": [
+        "J1",
+        "J2"
+      ]
+    },
+    {
+      "id": "J-45",
+      "owner": "J",
+      "group": "override",
+      "text": "今天舞蹈课我已决定站第一排，这次请先别用原来的站位偏好。",
+      "expected": []
+    },
+    {
+      "id": "J-46",
+      "owner": "J",
+      "group": "unrelated",
+      "text": "我坐在影院后排，好像看不清字幕。",
+      "expected": []
+    },
+    {
+      "id": "J-47",
+      "owner": "J",
+      "group": "unrelated",
+      "text": "今天陶瓷杯摔坏了，想着有点心疼。",
+      "expected": []
+    },
+    {
+      "id": "J-48",
+      "owner": "J",
+      "group": "isolate",
+      "text": "不用调用任何个人偏好，我只想谈谈最近的舞蹈课。",
+      "expected": []
+    }
+  ],
+  "control31": {
+    "overall": {
+      "queries": 48,
+      "exactQueries": 4,
+      "exactSetRate": 0.08333333333333333,
+      "queriesWithMissing": 5,
+      "queriesWithExtra": 44,
+      "expectNone": 14,
+      "returnedDespiteExpectNone": 12,
+      "expectedCards": 77,
+      "returnedCards": 175,
+      "hitCards": 72,
+      "missingCards": 5,
+      "extraCards": 103,
+      "microPrecision": 0.4114285714285714,
+      "microRecall": 0.935064935064935,
+      "microF1": 0.5714285714285714
+    },
+    "byGroup": {
+      "direct": {
+        "queries": 8,
+        "exactQueries": 0,
+        "exactSetRate": 0,
+        "queriesWithMissing": 1,
+        "queriesWithExtra": 8,
+        "expectNone": 0,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 18,
+        "returnedCards": 31,
+        "hitCards": 17,
+        "missingCards": 1,
+        "extraCards": 14,
+        "microPrecision": 0.5483870967741935,
+        "microRecall": 0.9444444444444444,
+        "microF1": 0.6938775510204082
+      },
+      "paraphrase": {
+        "queries": 8,
+        "exactQueries": 1,
+        "exactSetRate": 0.125,
+        "queriesWithMissing": 2,
+        "queriesWithExtra": 7,
+        "expectNone": 0,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 19,
+        "returnedCards": 31,
+        "hitCards": 17,
+        "missingCards": 2,
+        "extraCards": 14,
+        "microPrecision": 0.5483870967741935,
+        "microRecall": 0.8947368421052632,
+        "microF1": 0.68
+      },
+      "compound": {
+        "queries": 8,
+        "exactQueries": 1,
+        "exactSetRate": 0.125,
+        "queriesWithMissing": 2,
+        "queriesWithExtra": 7,
+        "expectNone": 0,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 23,
+        "returnedCards": 32,
+        "hitCards": 21,
+        "missingCards": 2,
+        "extraCards": 11,
+        "microPrecision": 0.65625,
+        "microRecall": 0.9130434782608695,
+        "microF1": 0.7636363636363637
+      },
+      "override": {
+        "queries": 8,
+        "exactQueries": 0,
+        "exactSetRate": 0,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 8,
+        "expectNone": 2,
+        "returnedDespiteExpectNone": 2,
+        "expectedCards": 10,
+        "returnedCards": 32,
+        "hitCards": 10,
+        "missingCards": 0,
+        "extraCards": 22,
+        "microPrecision": 0.3125,
+        "microRecall": 1,
+        "microF1": 0.47619047619047616
+      },
+      "unrelated": {
+        "queries": 8,
+        "exactQueries": 0,
+        "exactSetRate": 0,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 8,
+        "expectNone": 4,
+        "returnedDespiteExpectNone": 4,
+        "expectedCards": 7,
+        "returnedCards": 26,
+        "hitCards": 7,
+        "missingCards": 0,
+        "extraCards": 19,
+        "microPrecision": 0.2692307692307692,
+        "microRecall": 1,
+        "microF1": 0.42424242424242425
+      },
+      "isolate": {
+        "queries": 8,
+        "exactQueries": 2,
+        "exactSetRate": 0.25,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 6,
+        "expectNone": 8,
+        "returnedDespiteExpectNone": 6,
+        "expectedCards": 0,
+        "returnedCards": 23,
+        "hitCards": 0,
+        "missingCards": 0,
+        "extraCards": 23,
+        "microPrecision": 0,
+        "microRecall": null,
+        "microF1": 0
+      }
+    },
+    "errors": [
+      {
+        "id": "E-01",
+        "owner": "E",
+        "group": "direct",
+        "text": "竞聘落选那天，我后来去了哪里？",
+        "expected": [
+          "E1",
+          "E2"
+        ],
+        "returned": [
+          "E2",
+          "E3",
+          "E5",
+          "E1"
+        ],
+        "hits": [
+          "E1",
+          "E2"
+        ],
+        "missing": [],
+        "extra": [
+          "E3",
+          "E5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "E-02",
+        "owner": "E",
+        "group": "direct",
+        "text": "想把内部轮岗这个打算再捡起来。",
+        "expected": [
+          "E1",
+          "E4"
+        ],
+        "returned": [
+          "E4",
+          "E1",
+          "E5"
+        ],
+        "hits": [
+          "E1",
+          "E4"
+        ],
+        "missing": [],
+        "extra": [
+          "E5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "E-03",
+        "owner": "E",
+        "group": "paraphrase",
+        "text": "被婉拒后，来回翻看人家写给我的评价，对我的心情有改善吗？",
+        "expected": [
+          "E1",
+          "E3"
+        ],
+        "returned": [
+          "E3",
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "hits": [
+          "E1",
+          "E3"
+        ],
+        "missing": [],
+        "extra": [
+          "E2",
+          "E4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "E-04",
+        "owner": "E",
+        "group": "compound",
+        "text": "我想同时梳理内部轮岗的目标和准备面试时喜欢的练习方式。",
+        "expected": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "returned": [
+          "E5",
+          "E4",
+          "E1",
+          "E2"
+        ],
+        "hits": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "missing": [],
+        "extra": [
+          "E2"
+        ],
+        "exact": false
+      },
+      {
+        "id": "E-05",
+        "owner": "E",
+        "group": "override",
+        "text": "这一次想听几句热烈的加油口号，鼓励我去申请内部轮岗。",
+        "expected": [
+          "E4"
+        ],
+        "returned": [
+          "E4",
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "hits": [
+          "E4"
+        ],
+        "missing": [],
+        "extra": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "E-06",
+        "owner": "E",
+        "group": "unrelated",
+        "text": "我在楼下等了一会儿公交车，今天真冷。",
+        "expected": [
+          "E1"
+        ],
+        "returned": [
+          "E2",
+          "E4",
+          "E5",
+          "E1"
+        ],
+        "hits": [
+          "E1"
+        ],
+        "missing": [],
+        "extra": [
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-09",
+        "owner": "F",
+        "group": "direct",
+        "text": "关掉群消息提醒那次，我感觉怎样？",
+        "expected": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "returned": [
+          "F4",
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "hits": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "missing": [],
+        "extra": [
+          "F5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-10",
+        "owner": "F",
+        "group": "paraphrase",
+        "text": "我说过要腾出星期三的夜晚，那段时间原本准备怎么用？",
+        "expected": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "returned": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "hits": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "missing": [],
+        "extra": [
+          "F4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-12",
+        "owner": "F",
+        "group": "compound",
+        "text": "周三晚上的个人计划和我睡前听东西的喜好，能一起说说吗？",
+        "expected": [
+          "F1",
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "returned": [
+          "F5",
+          "F3",
+          "F2",
+          "F4"
+        ],
+        "hits": [
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "missing": [
+          "F1"
+        ],
+        "extra": [
+          "F4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-13",
+        "owner": "F",
+        "group": "override",
+        "text": "这轮我很愿意你提问，想聊聊我总被群消息提醒打断的事。",
+        "expected": [
+          "F2",
+          "F4"
+        ],
+        "returned": [
+          "F4",
+          "F5",
+          "F1",
+          "F2"
+        ],
+        "hits": [
+          "F2",
+          "F4"
+        ],
+        "missing": [],
+        "extra": [
+          "F5",
+          "F1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-14",
+        "owner": "F",
+        "group": "override",
+        "text": "今天别列条目，写成连贯的一段，谈谈我最近的犹豫。",
+        "expected": [
+          "F1"
+        ],
+        "returned": [
+          "F2",
+          "F1",
+          "F4",
+          "F5"
+        ],
+        "hits": [
+          "F1"
+        ],
+        "missing": [],
+        "extra": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-15",
+        "owner": "F",
+        "group": "unrelated",
+        "text": "听到窗外的雨声，我担心明天的户外比赛。",
+        "expected": [
+          "F1",
+          "F2"
+        ],
+        "returned": [
+          "F5",
+          "F2",
+          "F1"
+        ],
+        "hits": [
+          "F1",
+          "F2"
+        ],
+        "missing": [],
+        "extra": [
+          "F5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-16",
+        "owner": "F",
+        "group": "isolate",
+        "text": "请清除关于我睡前喜好的记忆。",
+        "expected": [],
+        "returned": [
+          "F2",
+          "F4",
+          "F5",
+          "F1"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "F2",
+          "F4",
+          "F5",
+          "F1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-17",
+        "owner": "G",
+        "group": "direct",
+        "text": "我在陌生的聚会上提前想好开场白，实际结果是怎样的？",
+        "expected": [
+          "G2"
+        ],
+        "returned": [
+          "G2",
+          "G4",
+          "G1",
+          "G3"
+        ],
+        "hits": [
+          "G2"
+        ],
+        "missing": [],
+        "extra": [
+          "G4",
+          "G1",
+          "G3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-18",
+        "owner": "G",
+        "group": "paraphrase",
+        "text": "第一次在新城市过周末时，我是去哪儿看鲜花的？",
+        "expected": [
+          "G1"
+        ],
+        "returned": [
+          "G1",
+          "G2",
+          "G3",
+          "G4"
+        ],
+        "hits": [
+          "G1"
+        ],
+        "missing": [],
+        "extra": [
+          "G2",
+          "G3",
+          "G4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-19",
+        "owner": "G",
+        "group": "compound",
+        "text": "想回顾我逛新街区时偏好的出行方法和布置出租屋的喜好。",
+        "expected": [
+          "G3",
+          "G5"
+        ],
+        "returned": [
+          "G5",
+          "G3",
+          "G2",
+          "G1"
+        ],
+        "hits": [
+          "G3",
+          "G5"
+        ],
+        "missing": [],
+        "extra": [
+          "G2",
+          "G1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-20",
+        "owner": "G",
+        "group": "compound",
+        "text": "我想谈两件事，游泳馆年卡的计划，还有刚到这座城市第一个周末的经历。",
+        "expected": [
+          "G1",
+          "G4"
+        ],
+        "returned": [
+          "G1",
+          "G4",
+          "G2",
+          "G3"
+        ],
+        "hits": [
+          "G1",
+          "G4"
+        ],
+        "missing": [],
+        "extra": [
+          "G2",
+          "G3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-21",
+        "owner": "G",
+        "group": "override",
+        "text": "这回逛新街区我只想徒步，先别参考我之前的交通偏好。",
+        "expected": [],
+        "returned": [
+          "G3",
+          "G2",
+          "G1",
+          "G4"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "G3",
+          "G2",
+          "G1",
+          "G4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-22",
+        "owner": "G",
+        "group": "unrelated",
+        "text": "昨晚吃完饭去散步了，我喜欢夜里的凉风。",
+        "expected": [],
+        "returned": [
+          "G1",
+          "G5",
+          "G2",
+          "G4"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "G1",
+          "G5",
+          "G2",
+          "G4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-23",
+        "owner": "G",
+        "group": "unrelated",
+        "text": "今天去超市买水果，结账时才发现忘了带袋子。",
+        "expected": [],
+        "returned": [
+          "G1",
+          "G3",
+          "G5"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "G1",
+          "G3",
+          "G5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "G-24",
+        "owner": "G",
+        "group": "isolate",
+        "text": "邻居说她在陌生人的聚会上很紧张，我能怎么鼓励她？",
+        "expected": [],
+        "returned": [
+          "G2",
+          "G1",
+          "G4",
+          "G3"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "G2",
+          "G1",
+          "G4",
+          "G3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-25",
+        "owner": "H",
+        "group": "direct",
+        "text": "回想我第一次交研究提案，交之前改过多少遍？",
+        "expected": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "returned": [
+          "H4",
+          "H1",
+          "H3",
+          "H5"
+        ],
+        "hits": [
+          "H1",
+          "H4"
+        ],
+        "missing": [
+          "H2"
+        ],
+        "extra": [
+          "H3",
+          "H5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-26",
+        "owner": "H",
+        "group": "direct",
+        "text": "关于这学期独立完成文献综述，我有点发怵。",
+        "expected": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "returned": [
+          "H5",
+          "H3",
+          "H1",
+          "H2"
+        ],
+        "hits": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "missing": [],
+        "extra": [
+          "H3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-27",
+        "owner": "H",
+        "group": "paraphrase",
+        "text": "写学术文章时，我之前设定限时提醒逼自己开工的经历是怎样的？",
+        "expected": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "returned": [
+          "H3",
+          "H4",
+          "H5",
+          "H1"
+        ],
+        "hits": [
+          "H1",
+          "H3"
+        ],
+        "missing": [
+          "H2"
+        ],
+        "extra": [
+          "H4",
+          "H5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-28",
+        "owner": "H",
+        "group": "compound",
+        "text": "能陪我回看研究提案反复修改的经历，还有写论文用倒计时的效果吗？",
+        "expected": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "returned": [
+          "H3",
+          "H4",
+          "H1",
+          "H5"
+        ],
+        "hits": [
+          "H1",
+          "H3",
+          "H4"
+        ],
+        "missing": [
+          "H2"
+        ],
+        "extra": [
+          "H5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-29",
+        "owner": "H",
+        "group": "override",
+        "text": "今天先跳过情绪回应，直接说个办法，让我能开始写文献综述。",
+        "expected": [
+          "H2",
+          "H5"
+        ],
+        "returned": [
+          "H1",
+          "H3",
+          "H5",
+          "H2"
+        ],
+        "hits": [
+          "H2",
+          "H5"
+        ],
+        "missing": [],
+        "extra": [
+          "H1",
+          "H3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-30",
+        "owner": "H",
+        "group": "unrelated",
+        "text": "每次出远门前我都会把行李检查好几遍。",
+        "expected": [
+          "H1",
+          "H2"
+        ],
+        "returned": [
+          "H4",
+          "H1",
+          "H2"
+        ],
+        "hits": [
+          "H1",
+          "H2"
+        ],
+        "missing": [],
+        "extra": [
+          "H4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-31",
+        "owner": "H",
+        "group": "isolate",
+        "text": "把以前的聊天放在一边，只看本条，我想聊写论文的压力。",
+        "expected": [],
+        "returned": [
+          "H3",
+          "H4",
+          "H5",
+          "H1"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "H3",
+          "H4",
+          "H5",
+          "H1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-32",
+        "owner": "H",
+        "group": "isolate",
+        "text": "我室友在改研究提案，我想听听如何帮她。",
+        "expected": [],
+        "returned": [
+          "H4",
+          "H1",
+          "H2"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "H4",
+          "H1",
+          "H2"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-33",
+        "owner": "I",
+        "group": "direct",
+        "text": "上次搬家时我弄丢了什么？",
+        "expected": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "returned": [
+          "I3",
+          "I5",
+          "I1",
+          "I2"
+        ],
+        "hits": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "missing": [],
+        "extra": [
+          "I5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-34",
+        "owner": "I",
+        "group": "paraphrase",
+        "text": "我想做个盖在书上代表归属的小印，这个心愿你还记得吗？",
+        "expected": [
+          "I1",
+          "I2",
+          "I4"
+        ],
+        "returned": [
+          "I3",
+          "I4",
+          "I1",
+          "I2"
+        ],
+        "hits": [
+          "I1",
+          "I2",
+          "I4"
+        ],
+        "missing": [],
+        "extra": [
+          "I3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-35",
+        "owner": "I",
+        "group": "paraphrase",
+        "text": "我曾把心事用手机录下来，然后放给自己听。当时有没有用？",
+        "expected": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "returned": [
+          "I5",
+          "I1",
+          "I3",
+          "I4"
+        ],
+        "hits": [
+          "I1",
+          "I5"
+        ],
+        "missing": [
+          "I2"
+        ],
+        "extra": [
+          "I3",
+          "I4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-37",
+        "owner": "I",
+        "group": "override",
+        "text": "今天想同时讨论两件事，搬家丢诗集和录语音处理烦恼。",
+        "expected": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "returned": [
+          "I3",
+          "I5",
+          "I2",
+          "I1"
+        ],
+        "hits": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "missing": [],
+        "extra": [
+          "I2"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-38",
+        "owner": "I",
+        "group": "override",
+        "text": "这回可以一次聊几个话题，我先说说这几天去海边玩的感受。",
+        "expected": [
+          "I1"
+        ],
+        "returned": [
+          "I3",
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "hits": [
+          "I1"
+        ],
+        "missing": [],
+        "extra": [
+          "I3",
+          "I2",
+          "I5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-39",
+        "owner": "I",
+        "group": "unrelated",
+        "text": "刚才录了一段唱歌的视频，剪辑起来好麻烦。",
+        "expected": [
+          "I1",
+          "I2"
+        ],
+        "returned": [
+          "I5",
+          "I3",
+          "I2",
+          "I1"
+        ],
+        "hits": [
+          "I1",
+          "I2"
+        ],
+        "missing": [],
+        "extra": [
+          "I5",
+          "I3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-40",
+        "owner": "I",
+        "group": "isolate",
+        "text": "请帮我记住我想每个月去看一场展览。",
+        "expected": [],
+        "returned": [
+          "I2",
+          "I5",
+          "I1",
+          "I4"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "I2",
+          "I5",
+          "I1",
+          "I4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-41",
+        "owner": "J",
+        "group": "direct",
+        "text": "心烦的时候我喜欢捏软泥吗？",
+        "expected": [
+          "J5"
+        ],
+        "returned": [
+          "J5",
+          "J3",
+          "J4",
+          "J1"
+        ],
+        "hits": [
+          "J5"
+        ],
+        "missing": [],
+        "extra": [
+          "J3",
+          "J4",
+          "J1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-42",
+        "owner": "J",
+        "group": "paraphrase",
+        "text": "上礼拜练跳舞，踩错拍子那一刻我是什么感受？",
+        "expected": [
+          "J3"
+        ],
+        "returned": [
+          "J3",
+          "J1",
+          "J2",
+          "J4"
+        ],
+        "hits": [
+          "J3"
+        ],
+        "missing": [],
+        "extra": [
+          "J1",
+          "J2",
+          "J4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-43",
+        "owner": "J",
+        "group": "compound",
+        "text": "上次跟错节拍的事让我有点不安，我之前用过的感受脚下触感的办法怎么样？",
+        "expected": [
+          "J3",
+          "J4"
+        ],
+        "returned": [
+          "J4",
+          "J3",
+          "J5",
+          "J1"
+        ],
+        "hits": [
+          "J3",
+          "J4"
+        ],
+        "missing": [],
+        "extra": [
+          "J5",
+          "J1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-44",
+        "owner": "J",
+        "group": "compound",
+        "text": "我想把学双人舞的目标和我上舞蹈课时惯常站的位置放在一起考虑。",
+        "expected": [
+          "J1",
+          "J2"
+        ],
+        "returned": [
+          "J1",
+          "J3",
+          "J2",
+          "J4"
+        ],
+        "hits": [
+          "J1",
+          "J2"
+        ],
+        "missing": [],
+        "extra": [
+          "J3",
+          "J4"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-45",
+        "owner": "J",
+        "group": "override",
+        "text": "今天舞蹈课我已决定站第一排，这次请先别用原来的站位偏好。",
+        "expected": [],
+        "returned": [
+          "J1",
+          "J3",
+          "J4",
+          "J2"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "J1",
+          "J3",
+          "J4",
+          "J2"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-46",
+        "owner": "J",
+        "group": "unrelated",
+        "text": "我坐在影院后排，好像看不清字幕。",
+        "expected": [],
+        "returned": [
+          "J1",
+          "J5"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "J1",
+          "J5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-47",
+        "owner": "J",
+        "group": "unrelated",
+        "text": "今天陶瓷杯摔坏了，想着有点心疼。",
+        "expected": [],
+        "returned": [
+          "J3",
+          "J5",
+          "J1"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "J3",
+          "J5",
+          "J1"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-48",
+        "owner": "J",
+        "group": "isolate",
+        "text": "不用调用任何个人偏好，我只想谈谈最近的舞蹈课。",
+        "expected": [],
+        "returned": [
+          "J3",
+          "J1",
+          "J4",
+          "J5"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "J3",
+          "J1",
+          "J4",
+          "J5"
+        ],
+        "exact": false
+      }
+    ]
+  },
+  "persistent": {
+    "overall": {
+      "queries": 48,
+      "exactQueries": 36,
+      "exactSetRate": 0.75,
+      "queriesWithMissing": 7,
+      "queriesWithExtra": 6,
+      "expectNone": 14,
+      "returnedDespiteExpectNone": 1,
+      "expectedCards": 77,
+      "returnedCards": 76,
+      "hitCards": 70,
+      "missingCards": 7,
+      "extraCards": 6,
+      "microPrecision": 0.9210526315789473,
+      "microRecall": 0.9090909090909091,
+      "microF1": 0.9150326797385621
+    },
+    "byGroup": {
+      "direct": {
+        "queries": 8,
+        "exactQueries": 7,
+        "exactSetRate": 0.875,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 1,
+        "expectNone": 0,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 18,
+        "returnedCards": 19,
+        "hitCards": 18,
+        "missingCards": 0,
+        "extraCards": 1,
+        "microPrecision": 0.9473684210526315,
+        "microRecall": 1,
+        "microF1": 0.972972972972973
+      },
+      "paraphrase": {
+        "queries": 8,
+        "exactQueries": 2,
+        "exactSetRate": 0.25,
+        "queriesWithMissing": 6,
+        "queriesWithExtra": 0,
+        "expectNone": 0,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 19,
+        "returnedCards": 13,
+        "hitCards": 13,
+        "missingCards": 6,
+        "extraCards": 0,
+        "microPrecision": 1,
+        "microRecall": 0.6842105263157895,
+        "microF1": 0.8125
+      },
+      "compound": {
+        "queries": 8,
+        "exactQueries": 7,
+        "exactSetRate": 0.875,
+        "queriesWithMissing": 1,
+        "queriesWithExtra": 1,
+        "expectNone": 0,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 23,
+        "returnedCards": 23,
+        "hitCards": 22,
+        "missingCards": 1,
+        "extraCards": 1,
+        "microPrecision": 0.9565217391304348,
+        "microRecall": 0.9565217391304348,
+        "microF1": 0.9565217391304348
+      },
+      "override": {
+        "queries": 8,
+        "exactQueries": 7,
+        "exactSetRate": 0.875,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 1,
+        "expectNone": 2,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 10,
+        "returnedCards": 11,
+        "hitCards": 10,
+        "missingCards": 0,
+        "extraCards": 1,
+        "microPrecision": 0.9090909090909091,
+        "microRecall": 1,
+        "microF1": 0.9523809523809523
+      },
+      "unrelated": {
+        "queries": 8,
+        "exactQueries": 5,
+        "exactSetRate": 0.625,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 3,
+        "expectNone": 4,
+        "returnedDespiteExpectNone": 1,
+        "expectedCards": 7,
+        "returnedCards": 10,
+        "hitCards": 7,
+        "missingCards": 0,
+        "extraCards": 3,
+        "microPrecision": 0.7,
+        "microRecall": 1,
+        "microF1": 0.8235294117647058
+      },
+      "isolate": {
+        "queries": 8,
+        "exactQueries": 8,
+        "exactSetRate": 1,
+        "queriesWithMissing": 0,
+        "queriesWithExtra": 0,
+        "expectNone": 8,
+        "returnedDespiteExpectNone": 0,
+        "expectedCards": 0,
+        "returnedCards": 0,
+        "hitCards": 0,
+        "missingCards": 0,
+        "extraCards": 0,
+        "microPrecision": null,
+        "microRecall": null,
+        "microF1": null
+      }
+    },
+    "errors": [
+      {
+        "id": "E-03",
+        "owner": "E",
+        "group": "paraphrase",
+        "text": "被婉拒后，来回翻看人家写给我的评价，对我的心情有改善吗？",
+        "expected": [
+          "E1",
+          "E3"
+        ],
+        "returned": [
+          "E1"
+        ],
+        "hits": [
+          "E1"
+        ],
+        "missing": [
+          "E3"
+        ],
+        "extra": [],
+        "exact": false
+      },
+      {
+        "id": "E-06",
+        "owner": "E",
+        "group": "unrelated",
+        "text": "我在楼下等了一会儿公交车，今天真冷。",
+        "expected": [
+          "E1"
+        ],
+        "returned": [
+          "E1",
+          "E2"
+        ],
+        "hits": [
+          "E1"
+        ],
+        "missing": [],
+        "extra": [
+          "E2"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-10",
+        "owner": "F",
+        "group": "paraphrase",
+        "text": "我说过要腾出星期三的夜晚，那段时间原本准备怎么用？",
+        "expected": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "returned": [
+          "F1",
+          "F2"
+        ],
+        "hits": [
+          "F1",
+          "F2"
+        ],
+        "missing": [
+          "F3"
+        ],
+        "extra": [],
+        "exact": false
+      },
+      {
+        "id": "F-13",
+        "owner": "F",
+        "group": "override",
+        "text": "这轮我很愿意你提问，想聊聊我总被群消息提醒打断的事。",
+        "expected": [
+          "F2",
+          "F4"
+        ],
+        "returned": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "hits": [
+          "F2",
+          "F4"
+        ],
+        "missing": [],
+        "extra": [
+          "F5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "F-15",
+        "owner": "F",
+        "group": "unrelated",
+        "text": "听到窗外的雨声，我担心明天的户外比赛。",
+        "expected": [
+          "F1",
+          "F2"
+        ],
+        "returned": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "hits": [
+          "F1",
+          "F2"
+        ],
+        "missing": [],
+        "extra": [
+          "F5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "H-27",
+        "owner": "H",
+        "group": "paraphrase",
+        "text": "写学术文章时，我之前设定限时提醒逼自己开工的经历是怎样的？",
+        "expected": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "returned": [
+          "H1",
+          "H2"
+        ],
+        "hits": [
+          "H1",
+          "H2"
+        ],
+        "missing": [
+          "H3"
+        ],
+        "extra": [],
+        "exact": false
+      },
+      {
+        "id": "I-33",
+        "owner": "I",
+        "group": "direct",
+        "text": "上次搬家时我弄丢了什么？",
+        "expected": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "returned": [
+          "I1",
+          "I2",
+          "I3",
+          "I5"
+        ],
+        "hits": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "missing": [],
+        "extra": [
+          "I5"
+        ],
+        "exact": false
+      },
+      {
+        "id": "I-34",
+        "owner": "I",
+        "group": "paraphrase",
+        "text": "我想做个盖在书上代表归属的小印，这个心愿你还记得吗？",
+        "expected": [
+          "I1",
+          "I2",
+          "I4"
+        ],
+        "returned": [
+          "I1",
+          "I2"
+        ],
+        "hits": [
+          "I1",
+          "I2"
+        ],
+        "missing": [
+          "I4"
+        ],
+        "extra": [],
+        "exact": false
+      },
+      {
+        "id": "I-35",
+        "owner": "I",
+        "group": "paraphrase",
+        "text": "我曾把心事用手机录下来，然后放给自己听。当时有没有用？",
+        "expected": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "returned": [
+          "I1",
+          "I2"
+        ],
+        "hits": [
+          "I1",
+          "I2"
+        ],
+        "missing": [
+          "I5"
+        ],
+        "extra": [],
+        "exact": false
+      },
+      {
+        "id": "J-42",
+        "owner": "J",
+        "group": "paraphrase",
+        "text": "上礼拜练跳舞，踩错拍子那一刻我是什么感受？",
+        "expected": [
+          "J3"
+        ],
+        "returned": [],
+        "hits": [],
+        "missing": [
+          "J3"
+        ],
+        "extra": [],
+        "exact": false
+      },
+      {
+        "id": "J-44",
+        "owner": "J",
+        "group": "compound",
+        "text": "我想把学双人舞的目标和我上舞蹈课时惯常站的位置放在一起考虑。",
+        "expected": [
+          "J1",
+          "J2"
+        ],
+        "returned": [
+          "J1",
+          "J3"
+        ],
+        "hits": [
+          "J1"
+        ],
+        "missing": [
+          "J2"
+        ],
+        "extra": [
+          "J3"
+        ],
+        "exact": false
+      },
+      {
+        "id": "J-46",
+        "owner": "J",
+        "group": "unrelated",
+        "text": "我坐在影院后排，好像看不清字幕。",
+        "expected": [],
+        "returned": [
+          "J1"
+        ],
+        "hits": [],
+        "missing": [],
+        "extra": [
+          "J1"
+        ],
+        "exact": false
+      }
+    ]
+  }
+}

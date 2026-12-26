@@ -1,0 +1,6 @@
+{ worker: true, configured: true, chunks: 36 }
+published 2043 accepted,running,dispatch,task,model,screen_ready,context_loaded,skill_loaded,context,tool,tool_result,dispatch,task,model,retrieved,dispatch,task,model,dispatch,task,model,reviewed,published
+published 981 accepted,running,dispatch,task,model,screen_ready,context_loaded,skill_exit,skill_loaded,context,dispatch,task,model,published
+published 1477 accepted,running,dispatch,task,model,screen_ready,context_loaded,skill_exit,skill_loaded,context,strategy,dispatch,task,model,strategy_ready,dispatch,task,model,published
+published 0 accepted,running,skill_loaded,context,memory_proposed,published
+Docker API, real model, hybrid retrieval, delegation, memory, consent, SSE: PASS

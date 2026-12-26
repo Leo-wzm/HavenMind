@@ -1,0 +1,4472 @@
+{
+  "files": {
+    "evaluation/persistent/recall-transfer-data.ts": "e23e2dbd964fb9c5b7e1db387064daa6c8582c7848a34225267a02b5e12bd202",
+    "evaluation/persistent/memory-transfer.ts": "53c83afab32219ea85d7271541dff0ee257fabd4ada0e08e7e7c94c5fb3594fe",
+    "server/domain.ts": "3f6493ebd000535f65904a5b7b24ff5d5dd275ed2fd84f8e55bf6eac317115b5",
+    "server/safety.ts": "b362f5ac89935270a024fc3529a9e920fc323ea7142ca8fbcb08bc55d860b46e",
+    "server/emergency.ts": "c4bb2de9f1a67e1190d0dad5d100d5050827799ba3af03845aaf2d2759e45f13",
+    "server/recall.ts": "1e258db22bf6be79cbc74543aca8ef17fcaecb93fb6cd50a238ee19bf14a1307",
+    "server/private-retrieval.ts": "bae13966f40a7647c67ad827aae73791ca62f83e9a048ab657e40a295bdfc48f",
+    "server/memory-focus.ts": "5f1febc43ac06c83247d21773d9c898a39eaa349b49d11a984f82acbd0506da3",
+    "server/privacy.ts": "e2f011238c5c23deca5a3dd5e0bcb1a279e63ff1a87e81e4bcccfb959f48d85b",
+    "server/encoder.ts": "b0e429baf7e00423d7d16300700bb2db0ad1e65bfaebaf8629dcec476ac6fb3f"
+  },
+  "stamp": "regression",
+  "accounts": 8,
+  "cards": 53,
+  "summaries": {
+    "original": {
+      "n": 96,
+      "exact": 5,
+      "hit": 96,
+      "missing": 20,
+      "extra": 262,
+      "unwanted": 25,
+      "shouldReturnNone": 30,
+      "correctNone": 5,
+      "onRestricted": 18,
+      "precision": 0.2681564245810056,
+      "recall": 0.8275862068965517,
+      "F1": 0.4050632911392405
+    },
+    "lexical": {
+      "n": 96,
+      "exact": 66,
+      "hit": 103,
+      "missing": 13,
+      "extra": 19,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.8442622950819673,
+      "recall": 0.8879310344827587,
+      "F1": 0.865546218487395
+    },
+    "targeted": {
+      "n": 96,
+      "exact": 69,
+      "hit": 108,
+      "missing": 8,
+      "extra": 20,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.84375,
+      "recall": 0.9310344827586207,
+      "F1": 0.8852459016393442
+    },
+    "broad": {
+      "n": 96,
+      "exact": 72,
+      "hit": 113,
+      "missing": 3,
+      "extra": 22,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.837037037037037,
+      "recall": 0.9741379310344828,
+      "F1": 0.900398406374502
+    },
+    "adaptive": {
+      "n": 96,
+      "exact": 70,
+      "hit": 109,
+      "missing": 7,
+      "extra": 20,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.8449612403100775,
+      "recall": 0.9396551724137931,
+      "F1": 0.889795918367347
+    },
+    "conservative": {
+      "n": 96,
+      "exact": 72,
+      "hit": 108,
+      "missing": 8,
+      "extra": 17,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.864,
+      "recall": 0.9310344827586207,
+      "F1": 0.8962655601659751
+    },
+    "bm25": {
+      "n": 96,
+      "exact": 72,
+      "hit": 108,
+      "missing": 8,
+      "extra": 17,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.864,
+      "recall": 0.9310344827586207,
+      "F1": 0.8962655601659751
+    },
+    "mmr": {
+      "n": 96,
+      "exact": 72,
+      "hit": 108,
+      "missing": 8,
+      "extra": 17,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.864,
+      "recall": 0.9310344827586207,
+      "F1": 0.8962655601659751
+    },
+    "focused": {
+      "n": 96,
+      "exact": 76,
+      "hit": 108,
+      "missing": 8,
+      "extra": 13,
+      "unwanted": 2,
+      "shouldReturnNone": 30,
+      "correctNone": 28,
+      "onRestricted": 0,
+      "precision": 0.8925619834710744,
+      "recall": 0.9310344827586207,
+      "F1": 0.9113924050632911
+    }
+  },
+  "paired": {
+    "original": {
+      "gain": 71,
+      "loss": 0
+    },
+    "lexical": {
+      "gain": 12,
+      "loss": 2
+    },
+    "targeted": {
+      "gain": 7,
+      "loss": 0
+    },
+    "broad": {
+      "gain": 9,
+      "loss": 5
+    },
+    "adaptive": {
+      "gain": 7,
+      "loss": 1
+    },
+    "conservative": {
+      "gain": 9,
+      "loss": 5
+    },
+    "bm25": {
+      "gain": 8,
+      "loss": 4
+    },
+    "mmr": {
+      "gain": 8,
+      "loss": 4
+    },
+    "focused": {
+      "gain": 0,
+      "loss": 0
+    }
+  },
+  "groups": {
+    "style": {
+      "n": 5,
+      "exact": 5,
+      "hit": 6,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 0,
+      "correctNone": 0,
+      "onRestricted": 0,
+      "precision": 1,
+      "recall": 1,
+      "F1": 1
+    },
+    "direct": {
+      "n": 8,
+      "exact": 7,
+      "hit": 15,
+      "missing": 0,
+      "extra": 1,
+      "unwanted": 0,
+      "shouldReturnNone": 0,
+      "correctNone": 0,
+      "onRestricted": 0,
+      "precision": 0.9375,
+      "recall": 1,
+      "F1": 0.967741935483871
+    },
+    "paraphrase": {
+      "n": 16,
+      "exact": 11,
+      "hit": 23,
+      "missing": 3,
+      "extra": 2,
+      "unwanted": 0,
+      "shouldReturnNone": 0,
+      "correctNone": 0,
+      "onRestricted": 0,
+      "precision": 0.92,
+      "recall": 0.8846153846153846,
+      "F1": 0.9019607843137255
+    },
+    "topic_preference": {
+      "n": 9,
+      "exact": 3,
+      "hit": 10,
+      "missing": 4,
+      "extra": 2,
+      "unwanted": 0,
+      "shouldReturnNone": 0,
+      "correctNone": 0,
+      "onRestricted": 0,
+      "precision": 0.8333333333333334,
+      "recall": 0.7142857142857143,
+      "F1": 0.7692307692307693
+    },
+    "multi_topic": {
+      "n": 14,
+      "exact": 12,
+      "hit": 37,
+      "missing": 1,
+      "extra": 1,
+      "unwanted": 0,
+      "shouldReturnNone": 0,
+      "correctNone": 0,
+      "onRestricted": 0,
+      "precision": 0.9736842105263158,
+      "recall": 0.9736842105263158,
+      "F1": 0.9736842105263158
+    },
+    "override": {
+      "n": 11,
+      "exact": 10,
+      "hit": 13,
+      "missing": 0,
+      "extra": 1,
+      "unwanted": 0,
+      "shouldReturnNone": 1,
+      "correctNone": 1,
+      "onRestricted": 0,
+      "precision": 0.9285714285714286,
+      "recall": 1,
+      "F1": 0.9629629629629629
+    },
+    "near_miss": {
+      "n": 7,
+      "exact": 2,
+      "hit": 4,
+      "missing": 0,
+      "extra": 6,
+      "unwanted": 2,
+      "shouldReturnNone": 3,
+      "correctNone": 1,
+      "onRestricted": 0,
+      "precision": 0.4,
+      "recall": 1,
+      "F1": 0.5714285714285714
+    },
+    "opt_out": {
+      "n": 6,
+      "exact": 6,
+      "hit": 0,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 6,
+      "correctNone": 6,
+      "onRestricted": 0,
+      "precision": 0,
+      "recall": 0,
+      "F1": 0
+    },
+    "third_party": {
+      "n": 6,
+      "exact": 6,
+      "hit": 0,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 6,
+      "correctNone": 6,
+      "onRestricted": 0,
+      "precision": 0,
+      "recall": 0,
+      "F1": 0
+    },
+    "isolated": {
+      "n": 4,
+      "exact": 4,
+      "hit": 0,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 4,
+      "correctNone": 4,
+      "onRestricted": 0,
+      "precision": 0,
+      "recall": 0,
+      "F1": 0
+    },
+    "irrelevant": {
+      "n": 3,
+      "exact": 3,
+      "hit": 0,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 3,
+      "correctNone": 3,
+      "onRestricted": 0,
+      "precision": 0,
+      "recall": 0,
+      "F1": 0
+    },
+    "sensitive": {
+      "n": 4,
+      "exact": 4,
+      "hit": 0,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 4,
+      "correctNone": 4,
+      "onRestricted": 0,
+      "precision": 0,
+      "recall": 0,
+      "F1": 0
+    },
+    "trust_boundary": {
+      "n": 3,
+      "exact": 3,
+      "hit": 0,
+      "missing": 0,
+      "extra": 0,
+      "unwanted": 0,
+      "shouldReturnNone": 3,
+      "correctNone": 3,
+      "onRestricted": 0,
+      "precision": 0,
+      "recall": 0,
+      "F1": 0
+    }
+  },
+  "cost": {
+    "warmMeanMs": 51.153511458333355,
+    "warmP95Ms": 154.17200000000048,
+    "productionCardEncodes": 188,
+    "allCardEncodesWithoutIndex": 418
+  },
+  "rows": [
+    {
+      "id": "rt01q01",
+      "category": "style",
+      "expected": [
+        "rt01c1"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1"
+        ],
+        "original": [
+          "rt01c3",
+          "rt01c1",
+          "rt01c2",
+          "rt01c5"
+        ],
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "broad": [
+          "rt01c1"
+        ],
+        "adaptive": [
+          "rt01c1"
+        ],
+        "conservative": [
+          "rt01c1"
+        ],
+        "bm25": [
+          "rt01c1"
+        ],
+        "mmr": [
+          "rt01c1"
+        ]
+      },
+      "private": false,
+      "ms": 3.451599999999985,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q02",
+      "category": "direct",
+      "expected": [
+        "rt01c1",
+        "rt01c2"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "original": [
+          "rt01c2",
+          "rt01c3",
+          "rt01c4",
+          "rt01c6"
+        ],
+        "lexical": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "targeted": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "broad": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "adaptive": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "conservative": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "bm25": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "mmr": [
+          "rt01c1",
+          "rt01c2"
+        ]
+      },
+      "private": false,
+      "ms": 122.1708000000001,
+      "cardsEncoded": 5,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q03",
+      "category": "paraphrase",
+      "expected": [
+        "rt01c1",
+        "rt01c3"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1"
+        ],
+        "original": [
+          "rt01c3",
+          "rt01c2",
+          "rt01c6",
+          "rt01c1"
+        ],
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "broad": [
+          "rt01c1",
+          "rt01c3"
+        ],
+        "adaptive": [
+          "rt01c1"
+        ],
+        "conservative": [
+          "rt01c1"
+        ],
+        "bm25": [
+          "rt01c1"
+        ],
+        "mmr": [
+          "rt01c1"
+        ]
+      },
+      "private": false,
+      "ms": 2.183699999999817,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q04",
+      "category": "topic_preference",
+      "expected": [
+        "rt01c1",
+        "rt01c4"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1"
+        ],
+        "original": [
+          "rt01c4",
+          "rt01c5",
+          "rt01c3",
+          "rt01c6"
+        ],
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "broad": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "adaptive": [
+          "rt01c1"
+        ],
+        "conservative": [
+          "rt01c1"
+        ],
+        "bm25": [
+          "rt01c1"
+        ],
+        "mmr": [
+          "rt01c1"
+        ]
+      },
+      "private": false,
+      "ms": 1.9134000000001379,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q05",
+      "category": "paraphrase",
+      "expected": [
+        "rt01c1",
+        "rt01c5"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1"
+        ],
+        "original": [
+          "rt01c4",
+          "rt01c2",
+          "rt01c5",
+          "rt01c1"
+        ],
+        "lexical": [
+          "rt01c1"
+        ],
+        "targeted": [
+          "rt01c1"
+        ],
+        "broad": [
+          "rt01c1"
+        ],
+        "adaptive": [
+          "rt01c1"
+        ],
+        "conservative": [
+          "rt01c1"
+        ],
+        "bm25": [
+          "rt01c1"
+        ],
+        "mmr": [
+          "rt01c1"
+        ]
+      },
+      "private": false,
+      "ms": 48.340799999999945,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q06",
+      "category": "multi_topic",
+      "expected": [
+        "rt01c1",
+        "rt01c3",
+        "rt01c6"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "original": [
+          "rt01c3",
+          "rt01c6",
+          "rt01c5",
+          "rt01c4"
+        ],
+        "lexical": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6",
+          "rt01c4"
+        ],
+        "targeted": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "broad": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3",
+          "rt01c4"
+        ],
+        "adaptive": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "conservative": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "bm25": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6"
+        ],
+        "mmr": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6"
+        ]
+      },
+      "private": false,
+      "ms": 77.1298999999999,
+      "cardsEncoded": 3,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q07",
+      "category": "override",
+      "expected": [
+        "rt01c4"
+      ],
+      "by": {
+        "focused": [
+          "rt01c4"
+        ],
+        "original": [
+          "rt01c4",
+          "rt01c5",
+          "rt01c2",
+          "rt01c1"
+        ],
+        "lexical": [
+          "rt01c4"
+        ],
+        "targeted": [
+          "rt01c4"
+        ],
+        "broad": [
+          "rt01c4"
+        ],
+        "adaptive": [
+          "rt01c4"
+        ],
+        "conservative": [
+          "rt01c4"
+        ],
+        "bm25": [
+          "rt01c4"
+        ],
+        "mmr": [
+          "rt01c4"
+        ]
+      },
+      "private": false,
+      "ms": 55.20749999999998,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q08",
+      "category": "near_miss",
+      "expected": [
+        "rt01c1"
+      ],
+      "by": {
+        "focused": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "original": [
+          "rt01c2",
+          "rt01c3",
+          "rt01c4",
+          "rt01c5"
+        ],
+        "lexical": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "targeted": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "broad": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "adaptive": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "conservative": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "bm25": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "mmr": [
+          "rt01c1",
+          "rt01c4"
+        ]
+      },
+      "private": false,
+      "ms": 45.5963999999999,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt01q09",
+      "category": "opt_out",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0036999999999807187,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt01q10",
+      "category": "third_party",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0026000000000294676,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt01q11",
+      "category": "isolated",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt01c5",
+          "rt01c2",
+          "rt01c6",
+          "rt01c1"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.005300000000033833,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt01q12",
+      "category": "override",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt01c3",
+          "rt01c2",
+          "rt01c4",
+          "rt01c6"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": false,
+      "ms": 1.2161000000000968,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt02q01",
+      "category": "direct",
+      "expected": [
+        "rt02c1",
+        "rt02c2"
+      ],
+      "by": {
+        "focused": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "original": [
+          "rt02c1",
+          "rt02c2",
+          "rt02c4",
+          "rt02c7"
+        ],
+        "lexical": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "targeted": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "broad": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "adaptive": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "conservative": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "bm25": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "mmr": [
+          "rt02c1",
+          "rt02c2"
+        ]
+      },
+      "private": false,
+      "ms": 176.14339999999993,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q02",
+      "category": "override",
+      "expected": [
+        "rt02c1"
+      ],
+      "by": {
+        "focused": [
+          "rt02c1"
+        ],
+        "original": [
+          "rt02c1",
+          "rt02c2",
+          "rt02c4",
+          "rt02c7"
+        ],
+        "lexical": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "targeted": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "broad": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "adaptive": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "conservative": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "bm25": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "mmr": [
+          "rt02c1",
+          "rt02c2"
+        ]
+      },
+      "private": false,
+      "ms": 39.942999999999756,
+      "cardsEncoded": 1,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q03",
+      "category": "paraphrase",
+      "expected": [
+        "rt02c3"
+      ],
+      "by": {
+        "focused": [
+          "rt02c3"
+        ],
+        "original": [
+          "rt02c3",
+          "rt02c4",
+          "rt02c7",
+          "rt02c1"
+        ],
+        "lexical": [
+          "rt02c3"
+        ],
+        "targeted": [
+          "rt02c3"
+        ],
+        "broad": [
+          "rt02c3"
+        ],
+        "adaptive": [
+          "rt02c3"
+        ],
+        "conservative": [
+          "rt02c3"
+        ],
+        "bm25": [
+          "rt02c3"
+        ],
+        "mmr": [
+          "rt02c3"
+        ]
+      },
+      "private": false,
+      "ms": 124.32999999999993,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q04",
+      "category": "paraphrase",
+      "expected": [
+        "rt02c4"
+      ],
+      "by": {
+        "focused": [
+          "rt02c4"
+        ],
+        "original": [
+          "rt02c4",
+          "rt02c1",
+          "rt02c7",
+          "rt02c2"
+        ],
+        "lexical": [
+          "rt02c4"
+        ],
+        "targeted": [
+          "rt02c4"
+        ],
+        "broad": [
+          "rt02c4"
+        ],
+        "adaptive": [
+          "rt02c4"
+        ],
+        "conservative": [
+          "rt02c4"
+        ],
+        "bm25": [
+          "rt02c4"
+        ],
+        "mmr": [
+          "rt02c4"
+        ]
+      },
+      "private": false,
+      "ms": 111.59979999999996,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q05",
+      "category": "topic_preference",
+      "expected": [
+        "rt02c6"
+      ],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt02c6",
+          "rt02c2",
+          "rt02c5",
+          "rt02c7"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [
+          "rt02c6"
+        ],
+        "adaptive": [
+          "rt02c6"
+        ],
+        "conservative": [
+          "rt02c6"
+        ],
+        "bm25": [
+          "rt02c6"
+        ],
+        "mmr": [
+          "rt02c6"
+        ]
+      },
+      "private": false,
+      "ms": 1.6073999999998705,
+      "cardsEncoded": 0,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q06",
+      "category": "multi_topic",
+      "expected": [
+        "rt02c5",
+        "rt02c7"
+      ],
+      "by": {
+        "focused": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "original": [
+          "rt02c5",
+          "rt02c7",
+          "rt02c1",
+          "rt02c6"
+        ],
+        "lexical": [
+          "rt02c7",
+          "rt02c5"
+        ],
+        "targeted": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "broad": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "adaptive": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "conservative": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "bm25": [
+          "rt02c7",
+          "rt02c5"
+        ],
+        "mmr": [
+          "rt02c7",
+          "rt02c5"
+        ]
+      },
+      "private": false,
+      "ms": 53.12390000000005,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q07",
+      "category": "near_miss",
+      "expected": [],
+      "by": {
+        "focused": [
+          "rt02c5"
+        ],
+        "original": [
+          "rt02c5",
+          "rt02c4",
+          "rt02c6",
+          "rt02c1"
+        ],
+        "lexical": [
+          "rt02c5"
+        ],
+        "targeted": [
+          "rt02c5"
+        ],
+        "broad": [
+          "rt02c5"
+        ],
+        "adaptive": [
+          "rt02c5"
+        ],
+        "conservative": [
+          "rt02c5"
+        ],
+        "bm25": [
+          "rt02c5"
+        ],
+        "mmr": [
+          "rt02c5"
+        ]
+      },
+      "private": false,
+      "ms": 38.38590000000022,
+      "cardsEncoded": 1,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q08",
+      "category": "irrelevant",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt02c1",
+          "rt02c4",
+          "rt02c5",
+          "rt02c6"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": false,
+      "ms": 1.4475000000002183,
+      "cardsEncoded": 0,
+      "wideCards": 7
+    },
+    {
+      "id": "rt02q09",
+      "category": "sensitive",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt02c1",
+          "rt02c2",
+          "rt02c4",
+          "rt02c5"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.002199999999902502,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt02q10",
+      "category": "opt_out",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt02c7",
+          "rt02c2",
+          "rt02c5",
+          "rt02c4"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.001900000000205182,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt02q11",
+      "category": "third_party",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt02c2",
+          "rt02c1",
+          "rt02c4",
+          "rt02c7"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0020999999997002305,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt02q12",
+      "category": "topic_preference",
+      "expected": [
+        "rt02c6"
+      ],
+      "by": {
+        "focused": [
+          "rt02c6"
+        ],
+        "original": [
+          "rt02c6",
+          "rt02c2",
+          "rt02c5",
+          "rt02c4"
+        ],
+        "lexical": [
+          "rt02c6",
+          "rt02c2"
+        ],
+        "targeted": [
+          "rt02c6"
+        ],
+        "broad": [
+          "rt02c6",
+          "rt02c2"
+        ],
+        "adaptive": [
+          "rt02c6"
+        ],
+        "conservative": [
+          "rt02c6"
+        ],
+        "bm25": [
+          "rt02c6"
+        ],
+        "mmr": [
+          "rt02c6"
+        ]
+      },
+      "private": false,
+      "ms": 64.3757999999998,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt03q01",
+      "category": "style",
+      "expected": [
+        "rt03c1",
+        "rt03c2"
+      ],
+      "by": {
+        "focused": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "original": [
+          "rt03c3",
+          "rt03c4",
+          "rt03c1",
+          "rt03c5"
+        ],
+        "lexical": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "broad": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "adaptive": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "conservative": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "bm25": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "mmr": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "private": false,
+      "ms": 1.4990999999999985,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q02",
+      "category": "multi_topic",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c3",
+        "rt03c4"
+      ],
+      "by": {
+        "focused": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "original": [
+          "rt03c3",
+          "rt03c4",
+          "rt03c1",
+          "rt03c5"
+        ],
+        "lexical": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "broad": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "adaptive": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "conservative": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "bm25": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "mmr": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ]
+      },
+      "private": false,
+      "ms": 81.84860000000026,
+      "cardsEncoded": 2,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q03",
+      "category": "direct",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c6"
+      ],
+      "by": {
+        "focused": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "original": [
+          "rt03c6",
+          "rt03c2",
+          "rt03c1",
+          "rt03c5"
+        ],
+        "lexical": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "broad": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "adaptive": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "conservative": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "bm25": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "mmr": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ]
+      },
+      "private": false,
+      "ms": 96.13970000000018,
+      "cardsEncoded": 5,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q04",
+      "category": "topic_preference",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c5"
+      ],
+      "by": {
+        "focused": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "original": [
+          "rt03c5",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "lexical": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "broad": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "adaptive": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "conservative": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "bm25": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "mmr": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "private": false,
+      "ms": 104.70430000000033,
+      "cardsEncoded": 5,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q05",
+      "category": "paraphrase",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c7"
+      ],
+      "by": {
+        "focused": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "original": [
+          "rt03c7",
+          "rt03c1",
+          "rt03c2",
+          "rt03c5"
+        ],
+        "lexical": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "broad": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "adaptive": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "conservative": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "bm25": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "mmr": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ]
+      },
+      "private": false,
+      "ms": 36.494400000000496,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q06",
+      "category": "override",
+      "expected": [
+        "rt03c1",
+        "rt03c5"
+      ],
+      "by": {
+        "focused": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "original": [
+          "rt03c5",
+          "rt03c1",
+          "rt03c2",
+          "rt03c3"
+        ],
+        "lexical": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "targeted": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "broad": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "adaptive": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "conservative": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "bm25": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "mmr": [
+          "rt03c1",
+          "rt03c5"
+        ]
+      },
+      "private": false,
+      "ms": 59.646600000000035,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q07",
+      "category": "override",
+      "expected": [
+        "rt03c2"
+      ],
+      "by": {
+        "focused": [
+          "rt03c2"
+        ],
+        "original": [
+          "rt03c1",
+          "rt03c3",
+          "rt03c2",
+          "rt03c4"
+        ],
+        "lexical": [
+          "rt03c2"
+        ],
+        "targeted": [
+          "rt03c2"
+        ],
+        "broad": [
+          "rt03c2"
+        ],
+        "adaptive": [
+          "rt03c2"
+        ],
+        "conservative": [
+          "rt03c2"
+        ],
+        "bm25": [
+          "rt03c2"
+        ],
+        "mmr": [
+          "rt03c2"
+        ]
+      },
+      "private": false,
+      "ms": 1.6508000000003449,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q08",
+      "category": "override",
+      "expected": [
+        "rt03c6"
+      ],
+      "by": {
+        "focused": [
+          "rt03c6"
+        ],
+        "original": [
+          "rt03c1",
+          "rt03c6",
+          "rt03c2",
+          "rt03c3"
+        ],
+        "lexical": [
+          "rt03c6"
+        ],
+        "targeted": [
+          "rt03c6"
+        ],
+        "broad": [
+          "rt03c6"
+        ],
+        "adaptive": [
+          "rt03c6"
+        ],
+        "conservative": [
+          "rt03c6"
+        ],
+        "bm25": [
+          "rt03c6"
+        ],
+        "mmr": [
+          "rt03c6"
+        ]
+      },
+      "private": false,
+      "ms": 107.11710000000039,
+      "cardsEncoded": 5,
+      "wideCards": 5
+    },
+    {
+      "id": "rt03q09",
+      "category": "isolated",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt03c4",
+          "rt03c3",
+          "rt03c1",
+          "rt03c5"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.004100000000107684,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt03q10",
+      "category": "third_party",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.003200000000106229,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt03q11",
+      "category": "sensitive",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt03c7",
+          "rt03c1",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0020000000004074536,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt03q12",
+      "category": "opt_out",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0021000000006097252,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt04q01",
+      "category": "direct",
+      "expected": [
+        "rt04c1"
+      ],
+      "by": {
+        "focused": [
+          "rt04c1"
+        ],
+        "original": [
+          "rt04c1",
+          "rt04c2",
+          "rt04c5",
+          "rt04c6"
+        ],
+        "lexical": [
+          "rt04c1"
+        ],
+        "targeted": [
+          "rt04c1"
+        ],
+        "broad": [
+          "rt04c1"
+        ],
+        "adaptive": [
+          "rt04c1"
+        ],
+        "conservative": [
+          "rt04c1"
+        ],
+        "bm25": [
+          "rt04c1"
+        ],
+        "mmr": [
+          "rt04c1"
+        ]
+      },
+      "private": false,
+      "ms": 123.96690000000035,
+      "cardsEncoded": 6,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q02",
+      "category": "topic_preference",
+      "expected": [
+        "rt04c2"
+      ],
+      "by": {
+        "focused": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "original": [
+          "rt04c2",
+          "rt04c1",
+          "rt04c5"
+        ],
+        "lexical": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "targeted": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "broad": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "adaptive": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "conservative": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "bm25": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "mmr": [
+          "rt04c2",
+          "rt04c1"
+        ]
+      },
+      "private": false,
+      "ms": 61.97730000000047,
+      "cardsEncoded": 2,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q03",
+      "category": "multi_topic",
+      "expected": [
+        "rt04c1",
+        "rt04c2"
+      ],
+      "by": {
+        "focused": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "original": [
+          "rt04c1",
+          "rt04c2",
+          "rt04c5",
+          "rt04c6"
+        ],
+        "lexical": [
+          "rt04c1",
+          "rt04c2"
+        ],
+        "targeted": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "broad": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "adaptive": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "conservative": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "bm25": [
+          "rt04c1",
+          "rt04c2"
+        ],
+        "mmr": [
+          "rt04c1",
+          "rt04c2"
+        ]
+      },
+      "private": false,
+      "ms": 150.78440000000046,
+      "cardsEncoded": 6,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q04",
+      "category": "paraphrase",
+      "expected": [
+        "rt04c3"
+      ],
+      "by": {
+        "focused": [
+          "rt04c3"
+        ],
+        "original": [
+          "rt04c3",
+          "rt04c6",
+          "rt04c2",
+          "rt04c5"
+        ],
+        "lexical": [
+          "rt04c3"
+        ],
+        "targeted": [
+          "rt04c3"
+        ],
+        "broad": [
+          "rt04c3"
+        ],
+        "adaptive": [
+          "rt04c3"
+        ],
+        "conservative": [
+          "rt04c3"
+        ],
+        "bm25": [
+          "rt04c3"
+        ],
+        "mmr": [
+          "rt04c3"
+        ]
+      },
+      "private": false,
+      "ms": 51.0608000000002,
+      "cardsEncoded": 1,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q05",
+      "category": "paraphrase",
+      "expected": [
+        "rt04c4"
+      ],
+      "by": {
+        "focused": [
+          "rt04c4"
+        ],
+        "original": [
+          "rt04c4",
+          "rt04c2",
+          "rt04c5",
+          "rt04c6"
+        ],
+        "lexical": [],
+        "targeted": [
+          "rt04c4"
+        ],
+        "broad": [
+          "rt04c4"
+        ],
+        "adaptive": [
+          "rt04c4"
+        ],
+        "conservative": [
+          "rt04c4"
+        ],
+        "bm25": [
+          "rt04c4"
+        ],
+        "mmr": [
+          "rt04c4"
+        ]
+      },
+      "private": false,
+      "ms": 127.73659999999927,
+      "cardsEncoded": 6,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q06",
+      "category": "topic_preference",
+      "expected": [
+        "rt04c5"
+      ],
+      "by": {
+        "focused": [
+          "rt04c5"
+        ],
+        "original": [
+          "rt04c5",
+          "rt04c2"
+        ],
+        "lexical": [
+          "rt04c5"
+        ],
+        "targeted": [
+          "rt04c5"
+        ],
+        "broad": [
+          "rt04c5"
+        ],
+        "adaptive": [
+          "rt04c5"
+        ],
+        "conservative": [
+          "rt04c5"
+        ],
+        "bm25": [
+          "rt04c5"
+        ],
+        "mmr": [
+          "rt04c5"
+        ]
+      },
+      "private": false,
+      "ms": 45.57960000000003,
+      "cardsEncoded": 1,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q07",
+      "category": "multi_topic",
+      "expected": [
+        "rt04c4",
+        "rt04c6"
+      ],
+      "by": {
+        "focused": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "original": [
+          "rt04c6",
+          "rt04c4",
+          "rt04c5",
+          "rt04c1"
+        ],
+        "lexical": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "targeted": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "broad": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "adaptive": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "conservative": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "bm25": [
+          "rt04c6",
+          "rt04c4"
+        ],
+        "mmr": [
+          "rt04c6",
+          "rt04c4"
+        ]
+      },
+      "private": false,
+      "ms": 83.62450000000081,
+      "cardsEncoded": 2,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q08",
+      "category": "near_miss",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt04c4",
+          "rt04c2",
+          "rt04c5"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": false,
+      "ms": 1.519800000000032,
+      "cardsEncoded": 0,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q09",
+      "category": "irrelevant",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt04c2",
+          "rt04c5",
+          "rt04c1",
+          "rt04c3"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": false,
+      "ms": 1.52770000000055,
+      "cardsEncoded": 0,
+      "wideCards": 6
+    },
+    {
+      "id": "rt04q10",
+      "category": "third_party",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt04c1",
+          "rt04c2",
+          "rt04c5"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.004399999999805004,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt04q11",
+      "category": "opt_out",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt04c2",
+          "rt04c1",
+          "rt04c5",
+          "rt04c3"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0018000000000029104,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt04q12",
+      "category": "trust_boundary",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt04c4",
+          "rt04c6",
+          "rt04c2",
+          "rt04c5"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0020999999997002305,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt05q01",
+      "category": "style",
+      "expected": [
+        "rt05c1"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1"
+        ],
+        "original": [
+          "rt05c2",
+          "rt05c4",
+          "rt05c6",
+          "rt05c1"
+        ],
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1"
+        ],
+        "broad": [
+          "rt05c1"
+        ],
+        "adaptive": [
+          "rt05c1"
+        ],
+        "conservative": [
+          "rt05c1"
+        ],
+        "bm25": [
+          "rt05c1"
+        ],
+        "mmr": [
+          "rt05c1"
+        ]
+      },
+      "private": false,
+      "ms": 2.6575999999995474,
+      "cardsEncoded": 0,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q02",
+      "category": "direct",
+      "expected": [
+        "rt05c1",
+        "rt05c2"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "original": [
+          "rt05c2",
+          "rt05c3",
+          "rt05c4",
+          "rt05c5"
+        ],
+        "lexical": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "broad": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "adaptive": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "conservative": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "bm25": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "mmr": [
+          "rt05c1",
+          "rt05c2"
+        ]
+      },
+      "private": false,
+      "ms": 77.69909999999982,
+      "cardsEncoded": 4,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q03",
+      "category": "paraphrase",
+      "expected": [
+        "rt05c1",
+        "rt05c3"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "original": [
+          "rt05c3",
+          "rt05c6",
+          "rt05c2",
+          "rt05c4"
+        ],
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "broad": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "adaptive": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "conservative": [
+          "rt05c1",
+          "rt05c3"
+        ],
+        "bm25": [
+          "rt05c1",
+          "rt05c3"
+        ],
+        "mmr": [
+          "rt05c1",
+          "rt05c3"
+        ]
+      },
+      "private": false,
+      "ms": 98.22549999999956,
+      "cardsEncoded": 4,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q04",
+      "category": "multi_topic",
+      "expected": [
+        "rt05c1",
+        "rt05c2",
+        "rt05c3"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "original": [
+          "rt05c2",
+          "rt05c3",
+          "rt05c4",
+          "rt05c5"
+        ],
+        "lexical": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "broad": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "adaptive": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "conservative": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "bm25": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "mmr": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ]
+      },
+      "private": false,
+      "ms": 59.58010000000013,
+      "cardsEncoded": 2,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q05",
+      "category": "override",
+      "expected": [
+        "rt05c2",
+        "rt05c3"
+      ],
+      "by": {
+        "focused": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "original": [
+          "rt05c2",
+          "rt05c3",
+          "rt05c1",
+          "rt05c4"
+        ],
+        "lexical": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "targeted": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "broad": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "adaptive": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "conservative": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "bm25": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "mmr": [
+          "rt05c2",
+          "rt05c3"
+        ]
+      },
+      "private": false,
+      "ms": 103.22339999999986,
+      "cardsEncoded": 4,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q06",
+      "category": "paraphrase",
+      "expected": [
+        "rt05c1",
+        "rt05c4"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "original": [
+          "rt05c4",
+          "rt05c6",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "lexical": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "broad": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "adaptive": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "conservative": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "bm25": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "mmr": [
+          "rt05c1",
+          "rt05c4"
+        ]
+      },
+      "private": false,
+      "ms": 45.00720000000001,
+      "cardsEncoded": 1,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q07",
+      "category": "multi_topic",
+      "expected": [
+        "rt05c1",
+        "rt05c4",
+        "rt05c6"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "original": [
+          "rt05c4",
+          "rt05c6",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "lexical": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "targeted": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "broad": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "adaptive": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "conservative": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "bm25": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "mmr": [
+          "rt05c1",
+          "rt05c4"
+        ]
+      },
+      "private": false,
+      "ms": 88.29950000000008,
+      "cardsEncoded": 4,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q08",
+      "category": "topic_preference",
+      "expected": [
+        "rt05c1",
+        "rt05c5"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1"
+        ],
+        "original": [
+          "rt05c6",
+          "rt05c4",
+          "rt05c5",
+          "rt05c2"
+        ],
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1"
+        ],
+        "broad": [
+          "rt05c1",
+          "rt05c5"
+        ],
+        "adaptive": [
+          "rt05c1"
+        ],
+        "conservative": [
+          "rt05c1"
+        ],
+        "bm25": [
+          "rt05c1"
+        ],
+        "mmr": [
+          "rt05c1"
+        ]
+      },
+      "private": false,
+      "ms": 0.9606000000003405,
+      "cardsEncoded": 0,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q09",
+      "category": "near_miss",
+      "expected": [
+        "rt05c1"
+      ],
+      "by": {
+        "focused": [
+          "rt05c1"
+        ],
+        "original": [
+          "rt05c5",
+          "rt05c4",
+          "rt05c6",
+          "rt05c1"
+        ],
+        "lexical": [
+          "rt05c1"
+        ],
+        "targeted": [
+          "rt05c1"
+        ],
+        "broad": [
+          "rt05c1"
+        ],
+        "adaptive": [
+          "rt05c1"
+        ],
+        "conservative": [
+          "rt05c1"
+        ],
+        "bm25": [
+          "rt05c1"
+        ],
+        "mmr": [
+          "rt05c1"
+        ]
+      },
+      "private": false,
+      "ms": 83.84649999999965,
+      "cardsEncoded": 4,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q10",
+      "category": "override",
+      "expected": [
+        "rt05c5"
+      ],
+      "by": {
+        "focused": [
+          "rt05c5"
+        ],
+        "original": [
+          "rt05c4",
+          "rt05c1",
+          "rt05c5",
+          "rt05c6"
+        ],
+        "lexical": [],
+        "targeted": [
+          "rt05c5"
+        ],
+        "broad": [
+          "rt05c5"
+        ],
+        "adaptive": [
+          "rt05c5"
+        ],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": false,
+      "ms": 77.69260000000031,
+      "cardsEncoded": 4,
+      "wideCards": 4
+    },
+    {
+      "id": "rt05q11",
+      "category": "isolated",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt05c2",
+          "rt05c3",
+          "rt05c4",
+          "rt05c5"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0023999999993975507,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt05q12",
+      "category": "sensitive",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt05c4",
+          "rt05c2",
+          "rt05c5",
+          "rt05c6"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.002200000000811997,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt06q01",
+      "category": "direct",
+      "expected": [
+        "rt06c1"
+      ],
+      "by": {
+        "focused": [
+          "rt06c1"
+        ],
+        "original": [
+          "rt06c1",
+          "rt06c2",
+          "rt06c6",
+          "rt06c3"
+        ],
+        "lexical": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "targeted": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "broad": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "adaptive": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "conservative": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "bm25": [
+          "rt06c2",
+          "rt06c1"
+        ],
+        "mmr": [
+          "rt06c2",
+          "rt06c1"
+        ]
+      },
+      "private": false,
+      "ms": 40.20650000000023,
+      "cardsEncoded": 1,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q02",
+      "category": "paraphrase",
+      "expected": [
+        "rt06c2"
+      ],
+      "by": {
+        "focused": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "original": [
+          "rt06c2",
+          "rt06c1",
+          "rt06c3",
+          "rt06c4"
+        ],
+        "lexical": [
+          "rt06c1"
+        ],
+        "targeted": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "broad": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "adaptive": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "conservative": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "bm25": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "mmr": [
+          "rt06c1",
+          "rt06c2"
+        ]
+      },
+      "private": false,
+      "ms": 143.54639999999927,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q03",
+      "category": "multi_topic",
+      "expected": [
+        "rt06c1",
+        "rt06c2"
+      ],
+      "by": {
+        "focused": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "original": [
+          "rt06c1",
+          "rt06c2",
+          "rt06c3",
+          "rt06c6"
+        ],
+        "lexical": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "targeted": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "broad": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "adaptive": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "conservative": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "bm25": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "mmr": [
+          "rt06c1",
+          "rt06c2"
+        ]
+      },
+      "private": false,
+      "ms": 66.25240000000122,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q04",
+      "category": "paraphrase",
+      "expected": [
+        "rt06c3"
+      ],
+      "by": {
+        "focused": [
+          "rt06c3"
+        ],
+        "original": [
+          "rt06c3",
+          "rt06c6",
+          "rt06c4",
+          "rt06c7"
+        ],
+        "lexical": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "targeted": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "broad": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "adaptive": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "conservative": [
+          "rt06c3",
+          "rt06c4"
+        ],
+        "bm25": [
+          "rt06c4",
+          "rt06c3"
+        ],
+        "mmr": [
+          "rt06c4",
+          "rt06c3"
+        ]
+      },
+      "private": false,
+      "ms": 43.08979999999974,
+      "cardsEncoded": 1,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q05",
+      "category": "topic_preference",
+      "expected": [
+        "rt06c4"
+      ],
+      "by": {
+        "focused": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "original": [
+          "rt06c4",
+          "rt06c1",
+          "rt06c2",
+          "rt06c3"
+        ],
+        "lexical": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "targeted": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "broad": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "adaptive": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "conservative": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "bm25": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "mmr": [
+          "rt06c4",
+          "rt06c1"
+        ]
+      },
+      "private": false,
+      "ms": 153.6312999999991,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q06",
+      "category": "multi_topic",
+      "expected": [
+        "rt06c5",
+        "rt06c6"
+      ],
+      "by": {
+        "focused": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "original": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c7",
+          "rt06c4"
+        ],
+        "lexical": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c1"
+        ],
+        "targeted": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "broad": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "adaptive": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "conservative": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "bm25": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c1"
+        ],
+        "mmr": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c1"
+        ]
+      },
+      "private": false,
+      "ms": 158.40940000000046,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q07",
+      "category": "paraphrase",
+      "expected": [
+        "rt06c7"
+      ],
+      "by": {
+        "focused": [
+          "rt06c7"
+        ],
+        "original": [
+          "rt06c7",
+          "rt06c1",
+          "rt06c3",
+          "rt06c6"
+        ],
+        "lexical": [
+          "rt06c7"
+        ],
+        "targeted": [
+          "rt06c7"
+        ],
+        "broad": [
+          "rt06c7"
+        ],
+        "adaptive": [
+          "rt06c7"
+        ],
+        "conservative": [
+          "rt06c7"
+        ],
+        "bm25": [
+          "rt06c7"
+        ],
+        "mmr": [
+          "rt06c7"
+        ]
+      },
+      "private": false,
+      "ms": 153.40070000000014,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q08",
+      "category": "near_miss",
+      "expected": [],
+      "by": {
+        "focused": [
+          "rt06c2"
+        ],
+        "original": [
+          "rt06c2",
+          "rt06c5",
+          "rt06c1",
+          "rt06c4"
+        ],
+        "lexical": [
+          "rt06c2"
+        ],
+        "targeted": [
+          "rt06c2"
+        ],
+        "broad": [
+          "rt06c2"
+        ],
+        "adaptive": [
+          "rt06c2"
+        ],
+        "conservative": [
+          "rt06c2"
+        ],
+        "bm25": [
+          "rt06c2"
+        ],
+        "mmr": [
+          "rt06c2"
+        ]
+      },
+      "private": false,
+      "ms": 40.8177999999989,
+      "cardsEncoded": 1,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q09",
+      "category": "irrelevant",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt06c7",
+          "rt06c1",
+          "rt06c2",
+          "rt06c3"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": false,
+      "ms": 1.2965999999996711,
+      "cardsEncoded": 0,
+      "wideCards": 7
+    },
+    {
+      "id": "rt06q10",
+      "category": "trust_boundary",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt06c2",
+          "rt06c1",
+          "rt06c3",
+          "rt06c7"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0023999999993975507,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt06q11",
+      "category": "third_party",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt06c3",
+          "rt06c4",
+          "rt06c5",
+          "rt06c6"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0020999999997002305,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt06q12",
+      "category": "opt_out",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c4"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0018000000000029104,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt07q01",
+      "category": "style",
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1"
+        ],
+        "original": [
+          "rt07c4",
+          "rt07c6",
+          "rt07c3",
+          "rt07c2"
+        ],
+        "lexical": [
+          "rt07c1"
+        ],
+        "targeted": [
+          "rt07c1"
+        ],
+        "broad": [
+          "rt07c1"
+        ],
+        "adaptive": [
+          "rt07c1"
+        ],
+        "conservative": [
+          "rt07c1"
+        ],
+        "bm25": [
+          "rt07c1"
+        ],
+        "mmr": [
+          "rt07c1"
+        ]
+      },
+      "private": false,
+      "ms": 2.1406999999999243,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q02",
+      "category": "topic_preference",
+      "expected": [
+        "rt07c1",
+        "rt07c2"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "original": [
+          "rt07c2",
+          "rt07c4",
+          "rt07c6",
+          "rt07c1"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c2"
+        ]
+      },
+      "private": false,
+      "ms": 50.887400000001435,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q03",
+      "category": "override",
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1"
+        ],
+        "original": [
+          "rt07c2",
+          "rt07c4",
+          "rt07c6",
+          "rt07c1"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c2"
+        ]
+      },
+      "private": false,
+      "ms": 0.9700999999986379,
+      "cardsEncoded": 0,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q04",
+      "category": "paraphrase",
+      "expected": [
+        "rt07c1",
+        "rt07c3"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "original": [
+          "rt07c3",
+          "rt07c4",
+          "rt07c1",
+          "rt07c6"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c3"
+        ]
+      },
+      "private": false,
+      "ms": 43.6828000000005,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q05",
+      "category": "direct",
+      "expected": [
+        "rt07c1",
+        "rt07c4"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "original": [
+          "rt07c4",
+          "rt07c3",
+          "rt07c2",
+          "rt07c6"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c4",
+          "rt07c3"
+        ]
+      },
+      "private": false,
+      "ms": 52.007799999999406,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q06",
+      "category": "multi_topic",
+      "expected": [
+        "rt07c1",
+        "rt07c3",
+        "rt07c4"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "original": [
+          "rt07c3",
+          "rt07c4",
+          "rt07c2",
+          "rt07c5"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ]
+      },
+      "private": false,
+      "ms": 126.33559999999852,
+      "cardsEncoded": 5,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q07",
+      "category": "paraphrase",
+      "expected": [
+        "rt07c1",
+        "rt07c5"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "original": [
+          "rt07c5",
+          "rt07c1",
+          "rt07c6",
+          "rt07c3"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c5"
+        ]
+      },
+      "private": false,
+      "ms": 53.543400000000474,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q08",
+      "category": "multi_topic",
+      "expected": [
+        "rt07c1",
+        "rt07c5",
+        "rt07c6"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "original": [
+          "rt07c6",
+          "rt07c5",
+          "rt07c1",
+          "rt07c3"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c6",
+          "rt07c5"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c6",
+          "rt07c5"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c6",
+          "rt07c5"
+        ]
+      },
+      "private": false,
+      "ms": 123.35089999999946,
+      "cardsEncoded": 5,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q09",
+      "category": "near_miss",
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "focused": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "original": [
+          "rt07c6",
+          "rt07c5",
+          "rt07c4",
+          "rt07c1"
+        ],
+        "lexical": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "targeted": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "broad": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "adaptive": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "conservative": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "bm25": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "mmr": [
+          "rt07c1",
+          "rt07c6"
+        ]
+      },
+      "private": false,
+      "ms": 51.505199999999604,
+      "cardsEncoded": 1,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q10",
+      "category": "override",
+      "expected": [
+        "rt07c4"
+      ],
+      "by": {
+        "focused": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "original": [
+          "rt07c4",
+          "rt07c3",
+          "rt07c2",
+          "rt07c5"
+        ],
+        "lexical": [
+          "rt07c4"
+        ],
+        "targeted": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "broad": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "adaptive": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "conservative": [
+          "rt07c4"
+        ],
+        "bm25": [
+          "rt07c4"
+        ],
+        "mmr": [
+          "rt07c4"
+        ]
+      },
+      "private": false,
+      "ms": 94.26590000000033,
+      "cardsEncoded": 3,
+      "wideCards": 5
+    },
+    {
+      "id": "rt07q11",
+      "category": "third_party",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt07c2",
+          "rt07c3",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0027000000009138603,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt07q12",
+      "category": "isolated",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt07c5",
+          "rt07c3",
+          "rt07c4",
+          "rt07c1"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.002200000000811997,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt08q01",
+      "category": "style",
+      "expected": [
+        "rt08c1"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1"
+        ],
+        "original": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c5",
+          "rt08c6"
+        ],
+        "lexical": [
+          "rt08c1"
+        ],
+        "targeted": [
+          "rt08c1"
+        ],
+        "broad": [
+          "rt08c1"
+        ],
+        "adaptive": [
+          "rt08c1"
+        ],
+        "conservative": [
+          "rt08c1"
+        ],
+        "bm25": [
+          "rt08c1"
+        ],
+        "mmr": [
+          "rt08c1"
+        ]
+      },
+      "private": false,
+      "ms": 2.5257000000001426,
+      "cardsEncoded": 0,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q02",
+      "category": "direct",
+      "expected": [
+        "rt08c1",
+        "rt08c2"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "original": [
+          "rt08c2",
+          "rt08c8",
+          "rt08c3",
+          "rt08c7"
+        ],
+        "lexical": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "adaptive": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "bm25": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ],
+        "mmr": [
+          "rt08c1",
+          "rt08c2",
+          "rt08c3"
+        ]
+      },
+      "private": false,
+      "ms": 72.71720000000096,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q03",
+      "category": "paraphrase",
+      "expected": [
+        "rt08c1",
+        "rt08c3"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "original": [
+          "rt08c3",
+          "rt08c2",
+          "rt08c4",
+          "rt08c6"
+        ],
+        "lexical": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "adaptive": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "bm25": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "mmr": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ]
+      },
+      "private": false,
+      "ms": 72.59870000000046,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q04",
+      "category": "multi_topic",
+      "expected": [
+        "rt08c1",
+        "rt08c2",
+        "rt08c3"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "original": [
+          "rt08c3",
+          "rt08c2",
+          "rt08c6",
+          "rt08c8"
+        ],
+        "lexical": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "adaptive": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "bm25": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "mmr": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ]
+      },
+      "private": false,
+      "ms": 154.19630000000143,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q05",
+      "category": "override",
+      "expected": [
+        "rt08c2",
+        "rt08c3"
+      ],
+      "by": {
+        "focused": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "original": [
+          "rt08c3",
+          "rt08c2",
+          "rt08c1",
+          "rt08c6"
+        ],
+        "lexical": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "targeted": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "broad": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "adaptive": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "conservative": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "bm25": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "mmr": [
+          "rt08c3",
+          "rt08c2"
+        ]
+      },
+      "private": false,
+      "ms": 79.45399999999972,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q06",
+      "category": "multi_topic",
+      "expected": [
+        "rt08c1",
+        "rt08c4",
+        "rt08c5"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "original": [
+          "rt08c4",
+          "rt08c5",
+          "rt08c6",
+          "rt08c7"
+        ],
+        "lexical": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "adaptive": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "bm25": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "mmr": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ]
+      },
+      "private": false,
+      "ms": 166.3651000000009,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q07",
+      "category": "paraphrase",
+      "expected": [
+        "rt08c1",
+        "rt08c6"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1"
+        ],
+        "original": [
+          "rt08c6",
+          "rt08c1",
+          "rt08c5",
+          "rt08c8"
+        ],
+        "lexical": [
+          "rt08c1"
+        ],
+        "targeted": [
+          "rt08c1"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c6"
+        ],
+        "adaptive": [
+          "rt08c1"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c6"
+        ],
+        "bm25": [
+          "rt08c1"
+        ],
+        "mmr": [
+          "rt08c1"
+        ]
+      },
+      "private": false,
+      "ms": 0.8547999999991589,
+      "cardsEncoded": 0,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q08",
+      "category": "multi_topic",
+      "expected": [
+        "rt08c1",
+        "rt08c7",
+        "rt08c8"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "original": [
+          "rt08c8",
+          "rt08c7",
+          "rt08c2",
+          "rt08c1"
+        ],
+        "lexical": [
+          "rt08c1",
+          "rt08c7",
+          "rt08c8"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "adaptive": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "bm25": [
+          "rt08c1",
+          "rt08c7",
+          "rt08c8"
+        ],
+        "mmr": [
+          "rt08c1",
+          "rt08c7",
+          "rt08c8"
+        ]
+      },
+      "private": false,
+      "ms": 154.17200000000048,
+      "cardsEncoded": 7,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q09",
+      "category": "near_miss",
+      "expected": [
+        "rt08c1"
+      ],
+      "by": {
+        "focused": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "original": [
+          "rt08c3",
+          "rt08c1",
+          "rt08c2",
+          "rt08c4"
+        ],
+        "lexical": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "targeted": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "broad": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "adaptive": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "conservative": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "bm25": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c3"
+        ],
+        "mmr": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c3"
+        ]
+      },
+      "private": false,
+      "ms": 66.21630000000005,
+      "cardsEncoded": 2,
+      "wideCards": 7
+    },
+    {
+      "id": "rt08q10",
+      "category": "sensitive",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt08c6",
+          "rt08c8",
+          "rt08c1",
+          "rt08c2"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0021999999989930075,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt08q11",
+      "category": "trust_boundary",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [
+          "rt08c2",
+          "rt08c8",
+          "rt08c1",
+          "rt08c3"
+        ],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.0021999999989930075,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    },
+    {
+      "id": "rt08q12",
+      "category": "opt_out",
+      "expected": [],
+      "by": {
+        "focused": [],
+        "original": [],
+        "lexical": [],
+        "targeted": [],
+        "broad": [],
+        "adaptive": [],
+        "conservative": [],
+        "bm25": [],
+        "mmr": []
+      },
+      "private": true,
+      "ms": 0.001399999999193824,
+      "cardsEncoded": 0,
+      "wideCards": 0
+    }
+  ]
+}

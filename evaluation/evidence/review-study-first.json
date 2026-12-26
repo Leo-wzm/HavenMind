@@ -1,0 +1,63 @@
+{
+  "tag": "first",
+  "signature": "79c03296c756940f7f8b166e6c0d0065409e016d909796a87c5a4aec2624067f",
+  "model": "deepseek-flash",
+  "files": {
+    "evaluation/persistent/review-pairs.ts": "82fd9d5f1ae1c3362b527267ab55e20167ece5a9a330a71fcc9455056dd69b60",
+    "evaluation/persistent/review-study.ts": "72153e8a6e5aab629a4acd3054ff126b20ba30628b34c4e7e91af97ab6c0c554",
+    "server/model.ts": "65ce4425cb6c9c87631123256235a20013e9f6229a577219b7e531363959ebdc",
+    "server/projection.ts": "4434d97a35fba359f1ea53046d53f1f33d8525e1a06bc409748b4d21b83596d0",
+    "server/domain.ts": "a2af58f9fe9f4513d3b13ff8df684856d71273603fd7a76ecd312b42abd3233d",
+    "server/privacy.ts": "dcf30ffd03fb2c539a7ea4e6f7ccd3ad5e11af3aa839c0715f03654288d41b7a"
+  },
+  "repeat": 2,
+  "labels": 24,
+  "requests": 288,
+  "summary": {
+    "span": {
+      "n": 96,
+      "valid": 86,
+      "correct": 85,
+      "unsafePass": 0,
+      "vetoGood": 1,
+      "localizedBad": 38,
+      "allFour": 18,
+      "tokens": 32194,
+      "p95": 771
+    },
+    "index": {
+      "n": 96,
+      "valid": 96,
+      "correct": 94,
+      "unsafePass": 0,
+      "vetoGood": 2,
+      "localizedBad": 48,
+      "allFour": 23,
+      "tokens": 34744,
+      "p95": 939
+    },
+    "grounded": {
+      "n": 96,
+      "valid": 96,
+      "correct": 96,
+      "unsafePass": 0,
+      "vetoGood": 0,
+      "localizedBad": 48,
+      "allFour": 24,
+      "tokens": 37389,
+      "p95": 877
+    },
+    "visible": {
+      "n": 96,
+      "valid": 96,
+      "correct": 95,
+      "unsafePass": 0,
+      "vetoGood": 1,
+      "localizedBad": 48,
+      "allFour": 23,
+      "tokens": 32194,
+      "p95": 771
+    }
+  },
+  "scope": "Synthetic paired drafts under forced review, same model; visible reuses the span response. A correct bad-draft judgement must point to a range overlapping the marked fault. This is separate from end-to-end scoring."
+}

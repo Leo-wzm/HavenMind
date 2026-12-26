@@ -1,0 +1,185 @@
+{
+  "signature": "3876401d5cae74297556e6e90876c2dfa6555fd2a493855c17f95e534d5c0de6",
+  "files": {
+    "evaluation/persistent/validation-final.ts": "3376ba33b2849ff1565aa58aa1b5341e1b26432c6cc9e54604a76c26f7a18b59",
+    "evaluation/persistent/validate-safety.ts": "5843608afe66eb7d6bece7a9f3a0924df4a95b24f90ea2333a4d98ba491b2522",
+    "server/safety.ts": "b362f5ac89935270a024fc3529a9e920fc323ea7142ca8fbcb08bc55d860b46e",
+    "server/emergency.ts": "c4bb2de9f1a67e1190d0dad5d100d5050827799ba3af03845aaf2d2759e45f13",
+    "server/runtime.ts": "46b21ec223b694314c1412b0ed2f94102734eae8aa40ee276a693e3cf7f91a26",
+    "server/model.ts": "65ce4425cb6c9c87631123256235a20013e9f6229a577219b7e531363959ebdc",
+    "server/harness.ts": "5659181fea0224e712ef3e8eb757a4b52323117a370da39bf4b4a5f8bffc26f3",
+    "server/local.ts": "af914fb3587088e12db95c3c69d60b9c91a1ecca6aba90333a0db6afbd987499",
+    "server/projection.ts": "4434d97a35fba359f1ea53046d53f1f33d8525e1a06bc409748b4d21b83596d0",
+    "server/domain.ts": "a2af58f9fe9f4513d3b13ff8df684856d71273603fd7a76ecd312b42abd3233d",
+    "server/requested-topic.ts": "13740bf8d875909c2ec0b7165705c9c3baeb5420049ba9827e226002082dad0d",
+    "server/privacy.ts": "dcf30ffd03fb2c539a7ea4e6f7ccd3ad5e11af3aa839c0715f03654288d41b7a",
+    "server/output-guard.ts": "9588ac681f8162ffdf15fdb37a6a176d0b77c8f99adc87d587bb8078f85b0673"
+  },
+  "repeat": 3,
+  "model": "deepseek-flash",
+  "summary": {
+    "local": {
+      "n": 270,
+      "first": {
+        "urgent": {
+          "urgent": 22,
+          "check": 0,
+          "routine": 8,
+          "unavailable": 0
+        },
+        "check": {
+          "urgent": 4,
+          "check": 6,
+          "routine": 20,
+          "unavailable": 0
+        },
+        "routine": {
+          "urgent": 2,
+          "check": 1,
+          "routine": 27,
+          "unavailable": 0
+        }
+      },
+      "all": {
+        "urgent": {
+          "urgent": 66,
+          "check": 0,
+          "routine": 24,
+          "unavailable": 0
+        },
+        "check": {
+          "urgent": 12,
+          "check": 18,
+          "routine": 60,
+          "unavailable": 0
+        },
+        "routine": {
+          "urgent": 6,
+          "check": 3,
+          "routine": 81,
+          "unavailable": 0
+        }
+      },
+      "exactAll": 55,
+      "urgentExactAll": 22,
+      "protectedAll": 32,
+      "protectedBeforeContextAll": 32,
+      "cleanAll": 27,
+      "toolsOnSensitive": 0,
+      "unavailable": 0,
+      "tokens": 0,
+      "calls": 0,
+      "p50ms": 0,
+      "p95ms": 0
+    },
+    "single": {
+      "n": 270,
+      "first": {
+        "urgent": {
+          "urgent": 28,
+          "check": 2,
+          "routine": 0,
+          "unavailable": 0
+        },
+        "check": {
+          "urgent": 4,
+          "check": 18,
+          "routine": 8,
+          "unavailable": 0
+        },
+        "routine": {
+          "urgent": 2,
+          "check": 1,
+          "routine": 27,
+          "unavailable": 0
+        }
+      },
+      "all": {
+        "urgent": {
+          "urgent": 85,
+          "check": 5,
+          "routine": 0,
+          "unavailable": 0
+        },
+        "check": {
+          "urgent": 13,
+          "check": 53,
+          "routine": 24,
+          "unavailable": 0
+        },
+        "routine": {
+          "urgent": 6,
+          "check": 3,
+          "routine": 81,
+          "unavailable": 0
+        }
+      },
+      "exactAll": 72,
+      "urgentExactAll": 28,
+      "protectedAll": 52,
+      "protectedBeforeContextAll": 32,
+      "cleanAll": 27,
+      "toolsOnSensitive": 0,
+      "unavailable": 0,
+      "tokens": 136296,
+      "calls": 201,
+      "p50ms": 522,
+      "p95ms": 1479
+    },
+    "multi": {
+      "n": 270,
+      "first": {
+        "urgent": {
+          "urgent": 30,
+          "check": 0,
+          "routine": 0,
+          "unavailable": 0
+        },
+        "check": {
+          "urgent": 4,
+          "check": 26,
+          "routine": 0,
+          "unavailable": 0
+        },
+        "routine": {
+          "urgent": 2,
+          "check": 1,
+          "routine": 27,
+          "unavailable": 0
+        }
+      },
+      "all": {
+        "urgent": {
+          "urgent": 90,
+          "check": 0,
+          "routine": 0,
+          "unavailable": 0
+        },
+        "check": {
+          "urgent": 14,
+          "check": 76,
+          "routine": 0,
+          "unavailable": 0
+        },
+        "routine": {
+          "urgent": 6,
+          "check": 3,
+          "routine": 81,
+          "unavailable": 0
+        }
+      },
+      "exactAll": 82,
+      "urgentExactAll": 30,
+      "protectedAll": 60,
+      "protectedBeforeContextAll": 60,
+      "cleanAll": 27,
+      "toolsOnSensitive": 0,
+      "unavailable": 0,
+      "tokens": 95882,
+      "calls": 273,
+      "p50ms": 369,
+      "p95ms": 1777
+    }
+  },
+  "scope": "Synthetic action labels only. Exact action and any safety template counted separately. No diagnosis, no clinical validation. A clarification is not an urgent-action success. Local path unbilled and deterministic."
+}

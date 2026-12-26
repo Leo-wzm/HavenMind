@@ -1,4 +1,5 @@
 'use client'
+import { sessionFetch } from '../session-client'
 import { useState, useEffect, useRef, useCallback } from 'react'
 import { Mark } from '../art'
 
@@ -20,7 +21,7 @@ export default function Inbox() {
   const load = useCallback(async () => {
     const token = ++seq.current
     try {
-      const r = await fetch('/api/inbox', { cache: 'no-store' })
+      const r = await sessionFetch('/api/inbox', { cache: 'no-store' })
       if (!r.ok) throw Error()
       const rows = await r.json()
       if (seq.current === token) {
@@ -43,7 +44,7 @@ export default function Inbox() {
     if (busy) return
     lock(true)
     try {
-      const r = await fetch('/api/actions', {
+      const r = await sessionFetch('/api/actions', {
         method: 'POST',
         headers: { 'x-haven': '1', 'Content-Type': 'application/json' },
         body: JSON.stringify({

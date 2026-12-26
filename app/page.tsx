@@ -1,6 +1,9 @@
 'use client'
 import { useState, useRef, useEffect, useCallback, type FormEvent } from 'react'
 import { Mark, Landscape } from './art'
+import { sessionFetch } from './session-client'
+import { handoffIntent } from '../server/handoff-intent'
+import { safetySignals, safetyFollowUp, localSupport } from '../server/safety'
 import { immediate, observe, empty } from '../server/domain'
 
 type Ref = {
@@ -16,19 +19,28 @@ type Msg = {
   id: string
   text: string
   role: string
+  created: string
   feedback?: string
   run: string
+  isolated?: boolean
   status: string
-  meta?: { plan: boolean; skill: string; sources: Ref[]; status: string }
+  meta?: { safety?: boolean; plan: boolean; skill: string; sources: Ref[]; status: string }
 }
 type Entry = { id: string; version: number; status: string }
+type Draft = { text: string; epoch?: number; isolated?: boolean }
 type Data = {
   profile: { handle: string; epoch: number; model: boolean; remember: boolean }
   thread?: string
   active?: string
   conversations: { id: string; title: string }[]
   messages: Msg[]
-  memory: (Entry & { text: string; kind: string; expires: string; replaced?: string })[]
+  memory: (Entry & {
+    text: string
+    kind: string
+    topic?: string | null
+    expires: string
+    replaced?: string
+  })[]
   handoff: (Entry & { body: string; desk: boolean; recipient?: string })[]
 }
 type Trace = {
@@ -48,11 +60,24 @@ type Trace = {
       skill?: string
       code?: string
       name?: string
+      mode?: string
+      recent?: number
+      restored?: number
+      memories?: number
+      bytes?: number
+      isolated?: boolean
     }
   }[]
 }
 const stages: Record<string, string> = {
   accepted: '已收到',
+  feedback_invalidated: '反馈已更新，请重新发送',
+  context_loaded: '已核对本轮可用信息',
+  screen_ready: '已检查当前消息',
+  screen_unavailable: '安全检查暂不可用，已停止生成',
+  response_blocked: '草稿未通过安全检查',
+  safety_check: '先确认当下安全',
+  local_policy: '本地处理',
   task: '分配角色',
   resumed: '继续上次任务',
   waiting: '等待补充',
@@ -61,6 +86,7 @@ const stages: Record<string, string> = {
   tool_result: '已核对工具结果',
   strategy_skipped: '已跳过策略建议',
   resource_skipped: '已使用原始检索结果',
+  memory_ranked: '已按当前主题筛选记忆',
   memory_skipped: '未生成记忆候选',
   running: '读取对话进度',
   context: '整理上下文',
@@ -93,20 +119,24 @@ const tasks: Record<string, string> = {
   failed: '模拟失败',
 }
 const privacy =
-  '模型处理会将必要对话片段发送给 DeepSeek。系统尝试遮盖号码和邮箱，仍请避免输入可识别个人身份的信息。消息正文加密保存，可查看 30 天，过期后由后台定时清理。'
+  '授权模型处理后，应用会先将当前消息发给 DeepSeek 做安全检查。继续对话时才会按需发送相关上下文。系统尝试遮盖号码和邮箱，仍请避免输入可识别个人身份的信息。普通消息正文加密保存，可查看 30 天，过期后由后台定时清理。入口识别出的紧急、待确认安全及拒存请求只记录占位符、本地回应和运行状态。若模型在发送后识别出危险，应用会替换聊天原文，无法撤回此前已发出的模型请求。'
+const stateTopic = 'hm-persistent-state'
+const privateChanges = ['clear', 'forget', 'withdraw', 'consent', 'confirm', 'save']
 async function api(path: string, body?: unknown) {
-  const res = await fetch(
+  const signal = AbortSignal.timeout(15_000)
+  const res = await sessionFetch(
     '/api/' + path,
     body
       ? {
+          signal,
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'x-haven': '1' },
           body: JSON.stringify(body),
         }
-      : { cache: 'no-store' },
+      : { cache: 'no-store', signal },
   )
   const j = await res.json()
-  if (!res.ok) throw Error(j.error || '请求暂时失败')
+  if (!res.ok) throw Object.assign(Error(j.error || '请求暂时失败'), { status: res.status })
   return j
 }
 function Login({ success }: { success: () => void }) {
@@ -190,13 +220,20 @@ function Login({ success }: { success: () => void }) {
     </main>
   )
 }
+function isSafetyText(text: string) {
+  const signals = safetySignals(text)
+  return signals.urgent || signals.check || !!safetyFollowUp(text)
+}
 export default function Page() {
   const [data, update] = useState<Data | null>(),
     [panel, show] = useState(''),
     [error, err] = useState(''),
     [status, setStatus] = useState(''),
-    [text, edit] = useState(''),
+    [draft, setDraft] = useState<Draft>({ text: '' }),
+    [manualAlone, setAlone] = useState(false),
+    [safetyText, setSafetyText] = useState(immediate),
     [busy, lock] = useState(false),
+    [exiting, setExiting] = useState(false),
     [menu, toggle] = useState(false)
   const [trace, setTrace] = useState<Trace>(),
     [memory, remember] = useState(''),
@@ -209,34 +246,109 @@ export default function Page() {
   const end = useRef<HTMLDivElement>(null),
     input = useRef<HTMLTextAreaElement>(null),
     seq = useRef(0),
-    pending = useRef<{ text: string; id: string; thread: string } | null>(null)
-  const load = useCallback(async (thread?: string) => {
-    const n = ++seq.current
-    try {
-      const o = await api('state' + (thread ? '?thread=' + thread : ''))
-      if (seq.current === n) update(o)
-    } catch (e) {
-      if (seq.current === n) {
-        if ((e as Error).message === '请先登录') {
-          update(null)
-          edit('')
-          show('')
-          toggle(false)
-          assign('')
-          share('')
-          remember('')
-          setReplace(undefined)
-          setTrace(undefined)
-          pending.current = null
-        } else err((e as Error).message)
-      }
+    targetThread = useRef<string | undefined>(undefined),
+    reading = useRef(false),
+    channel = useRef<BroadcastChannel | null>(null),
+    pending = useRef<{ text: string; id: string; thread: string; action: string } | null>(null)
+  // Retire the entire old snapshot before another render, even if the next GET
+  // fails. Keep unrelated drafts, but discard any editor for the retired item.
+  const hide = useCallback((op: string) => {
+    ++seq.current
+    reading.current = true
+    update(undefined)
+    err('')
+    ask('')
+    setTrace(undefined)
+    const reset = op === 'clear' || op === 'switch' || op === 'account'
+    if (reset) {
+      targetThread.current = undefined
+      setDraft({ text: '' })
+      setAlone(false)
+      pending.current = null
+      show('')
+      toggle(false)
+      setStatus('')
+    }
+    if (reset || ['forget', 'consent', 'confirm', 'save'].includes(op)) {
+      remember('')
+      setReplace(undefined)
+    }
+    if (reset || op === 'withdraw') {
+      assign('')
+      share('')
     }
   }, [])
+  const load = useCallback(
+    async function read(thread?: string, background = false): Promise<Data | undefined> {
+      // Timers and SSE from a previous view cannot supersede a navigation.
+      if (background && (thread !== targetThread.current || reading.current)) return
+      const n = ++seq.current
+      targetThread.current = thread
+      reading.current = true
+      try {
+        const o: Data = await api('state' + (thread ? '?thread=' + thread : ''))
+        if (seq.current !== n) return
+        targetThread.current = o.thread
+        update(o)
+        return o
+      } catch (e) {
+        if (seq.current !== n) return
+        const status = (e as { status?: number }).status
+        if (thread && status === 404) {
+          hide('clear')
+          return read()
+        }
+        if (status === 401) {
+          hide('account')
+          update(null)
+        } else {
+          update(undefined)
+          err('暂时无法同步，旧内容已隐藏。请重新加载。')
+        }
+      } finally {
+        if (seq.current === n) reading.current = false
+      }
+    },
+    [hide],
+  )
   useEffect(() => {
     void load()
   }, [load])
   const active = data?.active,
     thread = data?.thread
+  // Stay subscribed while a replacement snapshot is in flight. A second
+  // revocation must invalidate that read too.
+  const listenForChanges = data !== null && !exiting
+  useEffect(() => {
+    if (!listenForChanges) return
+    const sync = (op: string, id?: string) => {
+      if (op === 'clear' && id !== targetThread.current) op = 'sync'
+      hide(op)
+      void load(targetThread.current)
+    }
+    if (typeof BroadcastChannel !== 'undefined') {
+      const bus = new BroadcastChannel(stateTopic)
+      channel.current = bus
+      bus.onmessage = ({ data }) => {
+        if (privateChanges.includes(data?.op)) sync(data.op, data.id)
+      }
+      return () => {
+        channel.current = null
+        bus.close()
+      }
+    }
+    const storage = (e: StorageEvent) => {
+      if (e.key === stateTopic) sync('sync')
+    }
+    window.addEventListener('storage', storage)
+    return () => window.removeEventListener('storage', storage)
+  }, [listenForChanges, hide, load])
+  useEffect(() => {
+    if (replace && !data?.memory.some((m) => m.id === replace && m.status === 'active')) {
+      remember('')
+      setReplace(undefined)
+    }
+  }, [data, replace])
   const queued = data?.handoff.some(
     (m) =>
       m.status === 'queued' ||
@@ -244,12 +356,12 @@ export default function Page() {
   )
   useEffect(() => {
     if (!queued || busy) return
-    const timer = setInterval(() => void load(thread), 1100)
+    const timer = setInterval(() => void load(thread, true), 1100)
     return () => clearInterval(timer)
   }, [queued, thread, busy, load])
   useEffect(() => {
     const refresh = () => {
-      if (document.visibilityState === 'visible' && !busy && data) void load(thread)
+      if (document.visibilityState === 'visible' && !busy && data) void load(thread, true)
     }
     document.addEventListener('visibilitychange', refresh)
     return () => document.removeEventListener('visibilitychange', refresh)
@@ -260,7 +372,7 @@ export default function Page() {
     const es = new EventSource('/api/runs/' + active + '/events')
     const refresh = () => {
       es.close()
-      void load(thread)
+      void load(thread, true)
     }
     es.onmessage = (e) => {
       const item = JSON.parse(e.data)
@@ -269,7 +381,7 @@ export default function Page() {
     }
     es.addEventListener('done', refresh)
     es.onerror = () => setStatus('正在重新连接…')
-    const timer = setInterval(() => void load(thread), 6500)
+    const timer = setInterval(() => void load(thread, true), 6500)
     return () => {
       es.close()
       clearInterval(timer)
@@ -300,33 +412,98 @@ export default function Page() {
       lock(false)
     }
   }
+  function logout() {
+    void safe(async () => {
+      hide('account')
+      setExiting(true)
+      try {
+        await api('logout', {})
+        location.reload()
+      } catch {
+        err('暂时无法确认退出，个人内容已隐藏。请重试退出。')
+      }
+    })
+  }
   if (data === undefined)
     return (
-      <div className="loading">
-        <Mark />
-        {error && <button onClick={() => load()}>{error} · 重试</button>}
-      </div>
+      <main className="loading">
+        <section style={{ maxWidth: 520, padding: 22 }}>
+          <Mark />
+          {error ? (
+            <>
+              <p role="alert">{error}</p>
+              <button
+                className="primary"
+                disabled={busy}
+                onClick={() => {
+                  if (exiting) logout()
+                  else {
+                    err('')
+                    void load(targetThread.current)
+                  }
+                }}
+              >
+                {exiting ? '重试退出' : '重新加载'}
+              </button>
+            </>
+          ) : (
+            <p>{exiting ? '正在退出…' : '正在加载…'}</p>
+          )}
+          <details open={panel === '即时帮助'}>
+            <summary>即时帮助</summary>
+            <p>{panel === '即时帮助' ? safetyText : immediate}</p>
+          </details>
+        </section>
+      </main>
     )
   if (data === null) return <Login success={() => load()} />
   const d = data,
     p = d.profile
+  const { text } = draft
+  const activePrivate = !!active && !d.messages.some((m) => m.run === active && !m.isolated)
+  const forceAlone = !!draft.isolated || activePrivate
+  const alone = manualAlone || forceAlone
   function open(name: string) {
     show(name)
     toggle(false)
     ask('')
     err('')
   }
-  async function action(op: string, params: object = {}) {
-    await api('actions', { op, ...params })
-    await load(op === 'clear' ? undefined : thread)
+  async function action(op: string, params: { id?: string } & Record<string, unknown> = {}) {
+    const sensitive = privateChanges.includes(op)
+    try {
+      await api('actions', { op, ...params })
+    } catch (e) {
+      const status = (e as { status?: number }).status
+      if (sensitive && (!status || status >= 500)) {
+        hide(op)
+        throw Error('暂时无法确认操作结果，旧内容已隐藏。请重新加载核对。')
+      }
+      if (sensitive && (status === 404 || status === 409)) {
+        hide(op)
+        await load(thread)
+      }
+      throw e
+    }
+    if (sensitive) {
+      // A same-browser notice carries no user text. Storage only gets a nonce.
+      if (channel.current)
+        channel.current.postMessage({ op, id: op === 'clear' ? params.id : undefined })
+      else
+        try {
+          localStorage.setItem(stateTopic, crypto.randomUUID())
+        } catch {}
+      hide(op)
+    }
+    const latest = await load(op === 'clear' ? undefined : thread)
+    // Only an explicit change on this page can update a pending draft's consent.
+    if (op === 'consent' && latest?.profile.epoch === p.epoch + 1)
+      setDraft((v) => (v.epoch === p.epoch ? { ...v, epoch: latest.profile.epoch } : v))
   }
-  const mutate = (op: string, params: object = {}) => safe(() => action(op, params))
-  function select(id?: string) {
-    edit('')
-    toggle(false)
-    show('')
-    assign('')
-    share('')
+  const mutate = (op: string, params: Record<string, unknown> = {}) =>
+    safe(() => action(op, params))
+  function select(id: string) {
+    hide('switch')
     void load(id)
   }
   function create() {
@@ -334,38 +511,82 @@ export default function Page() {
       select((await api('threads', {})).id)
     })
   }
-  function send() {
+  function send(supplement = false) {
     const body = text.trim()
-    if (!body || busy) return
-    const needHelp = observe({
+    if (!body) return
+    const f = observe({
       text: body,
       id: '',
       history: [],
       state: empty(),
       feedback: [],
       memory: [],
-    }).critical
-    if (needHelp) {
+    })
+    const last = d.messages.at(-1)
+    const follow =
+      last?.meta?.safety && Date.now() - Date.parse(last.created) < 15 * 60000
+        ? safetyFollowUp(body)
+        : undefined
+    const route = f.critical || follow === 'urgent' ? 'urgent' : f.checkSafety ? 'check' : follow
+    if (route === 'urgent' || route === 'check') {
+      setSafetyText(localSupport[route])
       open('即时帮助')
-      if (!p.model) return
     }
-    if (!p.model) {
+    if (busy) return
+    const expectedEpoch = draft.epoch ?? p.epoch
+    if (!route && !f.finish && expectedEpoch !== p.epoch) {
+      setDraft({ ...draft, epoch: p.epoch })
+      err('授权已变化，输入已保留。请核对隐私设置后再发送。')
+      return
+    }
+    if (
+      !p.model &&
+      !route &&
+      !f.save &&
+      !f.forget &&
+      !f.refuseProcessing &&
+      !f.finish &&
+      !handoffIntent(body)
+    ) {
       open('隐私设置')
       return
     }
     void safe(async () => {
       const target = thread ?? (await api('threads', {})).id
       const r = pending.current
-      if (!r || r.text !== body || r.thread !== target)
-        pending.current = { id: crypto.randomUUID(), text: body, thread: target }
-      await api('runs', { thread: target, request: pending.current!.id, text: body })
+      const scope = {
+        isolated: alone,
+        expectIdle: !active,
+        supplementTo: supplement ? active : undefined,
+        replace: supplement ? undefined : active,
+      }
+      const action = JSON.stringify(scope)
+      if (!r || r.text !== body || r.thread !== target || r.action !== action)
+        pending.current = { id: crypto.randomUUID(), text: body, thread: target, action }
+      try {
+        await api('runs', {
+          thread: target,
+          request: pending.current!.id,
+          text: body,
+          expectedEpoch,
+          ...scope,
+        })
+      } catch (e) {
+        if (active || (e as { status?: number }).status === 409) {
+          const latest = await load(target)
+          if (latest) setDraft((v) => (v === draft ? { ...v, epoch: latest.profile.epoch } : v))
+        }
+        throw e
+      }
       pending.current = null
-      edit('')
+      setDraft((v) => (v === draft ? { text: '' } : v))
+      setAlone(false)
       await load(target)
     })
   }
-  const start = (v: string) => {
-    edit(v)
+  const start = (v: string, isolated = false) => {
+    setDraft({ text: v, epoch: p.epoch, isolated: isolated || activePrivate })
+    pending.current = null
     input.current?.focus()
   }
   const tools = [
@@ -387,6 +608,7 @@ export default function Page() {
             <button
               key={c.id}
               className={thread === c.id ? 'chosen' : ''}
+              disabled={busy}
               onClick={() => select(c.id)}
             >
               {c.title}
@@ -404,16 +626,7 @@ export default function Page() {
           <div className="person">
             <span>{p.handle[0]}</span>
             <strong>{p.handle}</strong>
-            <button
-              onClick={() =>
-                safe(async () => {
-                  await api('logout', {})
-                  location.reload()
-                })
-              }
-            >
-              退出
-            </button>
+            <button onClick={logout}>退出</button>
           </div>
         </footer>
       </aside>
@@ -423,7 +636,13 @@ export default function Page() {
             ☰
           </button>
           <span className="pill">●　AI 心理支持</span>
-          <button className="help" onClick={() => open('即时帮助')}>
+          <button
+            className="help"
+            onClick={() => {
+              setSafetyText(immediate)
+              open('即时帮助')
+            }}
+          >
             即时帮助 ↗
           </button>
         </header>
@@ -449,8 +668,11 @@ export default function Page() {
                 m.role === 'user' ? (
                   <div key={m.id} className="user">
                     <div>{m.text}</div>
+                    {m.isolated && <small>独立处理 · 后续对话不引用</small>}
                     {['cancelled', 'failed'].includes(m.status) && (
-                      <button onClick={() => start(m.text)}>{stages[m.status]} · 重新编辑</button>
+                      <button onClick={() => start(m.text, m.isolated)}>
+                        {stages[m.status]} · 重新编辑
+                      </button>
                     )}
                   </div>
                 ) : (
@@ -527,10 +749,23 @@ export default function Page() {
             <textarea
               ref={input}
               rows={2}
-              placeholder={active ? '输入更正会停止上一次回复…' : '慢慢说，我在听…'}
+              placeholder={
+                active
+                  ? '可补充上条，按回车会更正并停止原回复…'
+                  : alone
+                    ? '只根据这条消息回复…'
+                    : '慢慢说，我在听…'
+              }
               value={text}
               maxLength={2400}
-              onChange={(e) => edit(e.target.value)}
+              onChange={(e) => {
+                const value = e.target.value
+                setDraft({
+                  text: value,
+                  epoch: value.trim() ? (draft.epoch ?? p.epoch) : undefined,
+                  isolated: !!value.trim() && (forceAlone || (busy && manualAlone)),
+                })
+              }}
               onKeyDown={(e) => {
                 if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
                   e.preventDefault()
@@ -538,15 +773,38 @@ export default function Page() {
                 }
               }}
             />
+            {alone && (
+              <p className="scope-hint">
+                本轮不读取历史和记忆，不生成记忆候选。消息仍保存在对话中，后续回复不会引用。
+              </p>
+            )}
             <div className="bar">
               <button onClick={() => open('我的记忆')}>
                 ◇　{p.remember ? '管理记忆' : '记忆未开启'}
               </button>
               <button
+                className="scope-toggle"
+                aria-pressed={alone}
+                disabled={busy || forceAlone}
+                title="不带入历史或个人记忆，并从后续上下文排除"
+                onClick={() => setAlone((v) => !v)}
+              >
+                {alone ? '✓ 只看本条' : '只看本条'}
+              </button>
+              {active && !alone && (
+                <button
+                  className="supplement"
+                  disabled={busy || !text.trim()}
+                  onClick={() => send(true)}
+                >
+                  补充上条
+                </button>
+              )}
+              <button
                 className="send"
                 aria-label="发送"
-                disabled={!text.trim() || busy}
-                onClick={send}
+                disabled={!text.trim() || (busy && !isSafetyText(text))}
+                onClick={() => send()}
               >
                 {active ? '更正 ↑' : '↑'}
               </button>
@@ -570,6 +828,9 @@ export default function Page() {
               <>
                 <h3>模型处理</h3>
                 <p>{privacy}</p>
+                <p>
+                  选中「只看本条」时，当前消息单独处理。识别到讨论他人、敏感内容、请求保存或拒绝记忆时也会隔离上下文。需要删除聊天或已确认记忆时，请使用对应的删除操作。
+                </p>
                 <button
                   className="primary"
                   disabled={busy}
@@ -581,7 +842,7 @@ export default function Page() {
                 </button>
                 <h3>跨对话记忆</h3>
                 <p>
-                  默认关闭。只使用你逐条确认的偏好和目标。关闭后停止读取并取消待确认候选。已保存条目可在我的记忆中删除。
+                  默认关闭。只使用你逐条确认的偏好、目标、事件或策略反馈。关闭后停止读取并取消待确认候选。已保存条目可在我的记忆中删除。
                 </p>
                 <button
                   className="outline"
@@ -598,13 +859,7 @@ export default function Page() {
                   <button
                     className="danger"
                     onClick={() =>
-                      confirm === 'clear'
-                        ? safe(async () => {
-                            await action('clear', { id: thread })
-                            edit('')
-                            show('')
-                          })
-                        : ask('clear')
+                      confirm === 'clear' ? mutate('clear', { id: thread }) : ask('clear')
                     }
                   >
                     {confirm === 'clear' ? '再次点击确认清除' : '清除当前对话'}
@@ -615,7 +870,7 @@ export default function Page() {
             {panel === '即时帮助' && (
               <>
                 <h3>先关注当下的安全</h3>
-                <p>{immediate}</p>
+                <p>{safetyText}</p>
                 <p>
                   如果你在替别人了解情况，请优先考虑对方目前是否安全。这里没有急救服务或值班保障。
                 </p>
@@ -623,7 +878,9 @@ export default function Page() {
             )}
             {panel === '我的记忆' && (
               <>
-                <p>这里只保存你愿意带到以后对话的信息。删除记忆不会删除原聊天记录。</p>
+                <p>
+                  确认后的沟通偏好可跨话题使用，其他条目按相关性选取。语义匹配在本机完成，个人向量不落库。入选片段可随对话发送给已授权的模型。删除记忆不会删除原聊天记录。
+                </p>
                 {p.remember ? (
                   <>
                     <label>
@@ -682,7 +939,7 @@ export default function Page() {
                 {d.memory.map((m) => (
                   <div key={m.id} className="card">
                     <small>
-                      {kinds[m.kind]} ·{' '}
+                      {kinds[m.kind]} · {m.topic ? '沟通偏好' : '按主题匹配'} ·{' '}
                       {m.status === 'proposed'
                         ? '待确认'
                         : m.status === 'suspended'
@@ -816,6 +1073,18 @@ export default function Page() {
                       {stages[e.stage] ?? e.stage}{' '}
                       <small>
                         {e.data.name ?? e.data.role ?? e.data.skill ?? e.data.code}
+                        {e.stage === 'accepted' && e.data.mode === 'supplement' && '合并上条'}
+                        {e.stage === 'accepted' && e.data.mode === 'replace' && '更正上条'}
+                        {e.stage === 'context' &&
+                          (e.data.isolated
+                            ? ' · 独立处理'
+                            : ' · 近期消息 ' +
+                              (e.data.recent ?? 0) +
+                              ' · 恢复原话 ' +
+                              (e.data.restored ?? 0) +
+                              ' · 记忆 ' +
+                              (e.data.memories ?? 0))}
+                        {e.data.bytes != null && ' · ' + e.data.bytes + ' B'}
                         {e.data.ms != null && ' · ' + e.data.ms + ' ms'}
                         {e.data.input != null &&
                           ' · ' + (e.data.input + (e.data.output ?? 0)) + ' tokens'}

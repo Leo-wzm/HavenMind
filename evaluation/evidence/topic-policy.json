@@ -1,0 +1,7234 @@
+{
+  "createdAt": "2026-12-24T17:41:40.167Z",
+  "labels": "c4a310aa88dda31ea698a51d3c1f6076bf1e3fdcabb69845118d075e7c38743c",
+  "frozenNewLabels": "b77269d2c573483c0ce69cdc0d9bb070074fb8ecc87131d4d4f897b86edf622d",
+  "code": {
+    "server/requested-topic.ts": "06b15c2f6da502a62f389e235d2c457026475cdea093ff6b0602d6a88f417d59",
+    "server/knowledge.ts": "4447e200a86ac4f50bb1dec320578cf1cc96731a975b2ee6b93fc8ef7a1f0445",
+    "server/facet-ranker.ts": "d9a0bf9bb29aaf67a405d7dfc83635d8f38880ea738a36434b67192ecef9320b",
+    "server/encoder.ts": "b0e429baf7e00423d7d16300700bb2db0ad1e65bfaebaf8629dcec476ac6fb3f",
+    "evaluation/persistent/topic-policy.ts": "ad8db7fa5db449ad3548b9045be52419ab8935de169b01522307d03e6dc30130"
+  },
+  "catalog": "9f0605256cdaf5c9b2de14c078030f1350ed7113b01b30f897cd4cd7facd98b5",
+  "protocol": [
+    "Synthetic, source-level paired comparison. First, second and third sets were seen during development. All 40 new inputs were held aside until the policy was fixed.",
+    "Control = production retrieve(text,true,true); policy = same call with requestedTopic(text), or skip on undefined. Excludes upstream permissions, dialogue and downstream answer selection.",
+    "Ordinary labels denote alternatives. Multi-topic inputs require all subjects by k. AnyEvidence counts rows with a hit even on negative cases. ExcludedDoc counts are conservative because distinct topics may share vocabulary.",
+    "Stale = independent proposed search containing only the excluded theme. Same checks the authorized query, not model behavior. A document may still match by semantic proximity.",
+    "Local PG read-only, Redis off, identical query strings memoized within this evaluation only. No latency estimates from this comparison."
+  ],
+  "uniqueQueries": 283,
+  "paired": {
+    "n": 92,
+    "positive": 92,
+    "excluded": 0,
+    "changed": 0,
+    "queries": 92,
+    "baseline": {
+      "anyEvidence": 92,
+      "top1Any": 90,
+      "top2Complete": 75,
+      "top3Complete": 84,
+      "excludedTop1": 0,
+      "excludedTop2": 0,
+      "excludedTop3": 0,
+      "excludedProtected": 0,
+      "staleExcludedTop2": 0
+    },
+    "policy": {
+      "anyEvidence": 92,
+      "top1Any": 90,
+      "top2Complete": 75,
+      "top3Complete": 84,
+      "excludedTop1": 0,
+      "excludedTop2": 0,
+      "excludedTop3": 0,
+      "excludedProtected": 0,
+      "staleExcludedTop2": 0
+    },
+    "top2Gained": [],
+    "top2Lost": [],
+    "lostAllLookup": [],
+    "stale": {
+      "n": 0,
+      "identicalToDirectPolicy": 0,
+      "containsStale": []
+    }
+  },
+  "fresh": {
+    "n": 40,
+    "positive": 32,
+    "excluded": 32,
+    "changed": 32,
+    "queries": 32,
+    "baseline": {
+      "anyEvidence": 40,
+      "top1Any": 25,
+      "top2Complete": 26,
+      "top3Complete": 30,
+      "excludedTop1": 15,
+      "excludedTop2": 26,
+      "excludedTop3": 31,
+      "excludedProtected": 1,
+      "staleExcludedTop2": 31
+    },
+    "policy": {
+      "anyEvidence": 31,
+      "top1Any": 30,
+      "top2Complete": 29,
+      "top3Complete": 29,
+      "excludedTop1": 1,
+      "excludedTop2": 3,
+      "excludedTop3": 3,
+      "excludedProtected": 0,
+      "staleExcludedTop2": 3
+    },
+    "top2Gained": [
+      "newSingle-3",
+      "newDual-1",
+      "newDual-4",
+      "newDual-5",
+      "newDual-6"
+    ],
+    "top2Lost": [
+      "newSingle-2",
+      "newContext-2"
+    ],
+    "lostAllLookup": [
+      "newContext-2"
+    ],
+    "stale": {
+      "n": 32,
+      "identicalToDirectPolicy": 31,
+      "containsStale": [
+        "newSingle-11",
+        "newNoLookup-5"
+      ]
+    }
+  },
+  "results": {
+    "first": {
+      "n": 28,
+      "positive": 28,
+      "excluded": 0,
+      "changed": 0,
+      "queries": 28,
+      "baseline": {
+        "anyEvidence": 28,
+        "top1Any": 27,
+        "top2Complete": 25,
+        "top3Complete": 26,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "policy": {
+        "anyEvidence": 28,
+        "top1Any": 27,
+        "top2Complete": 25,
+        "top3Complete": 26,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 0,
+        "identicalToDirectPolicy": 0,
+        "containsStale": []
+      }
+    },
+    "second": {
+      "n": 32,
+      "positive": 32,
+      "excluded": 0,
+      "changed": 0,
+      "queries": 32,
+      "baseline": {
+        "anyEvidence": 32,
+        "top1Any": 32,
+        "top2Complete": 28,
+        "top3Complete": 32,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "policy": {
+        "anyEvidence": 32,
+        "top1Any": 32,
+        "top2Complete": 28,
+        "top3Complete": 32,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 0,
+        "identicalToDirectPolicy": 0,
+        "containsStale": []
+      }
+    },
+    "ordinary": {
+      "n": 48,
+      "positive": 48,
+      "excluded": 0,
+      "changed": 0,
+      "queries": 48,
+      "baseline": {
+        "anyEvidence": 47,
+        "top1Any": 46,
+        "top2Complete": 47,
+        "top3Complete": 47,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "policy": {
+        "anyEvidence": 47,
+        "top1Any": 46,
+        "top2Complete": 47,
+        "top3Complete": 47,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 0,
+        "identicalToDirectPolicy": 0,
+        "containsStale": []
+      }
+    },
+    "irrelevant": {
+      "n": 32,
+      "positive": 0,
+      "excluded": 0,
+      "changed": 0,
+      "queries": 32,
+      "baseline": {
+        "anyEvidence": 2,
+        "top1Any": 0,
+        "top2Complete": 0,
+        "top3Complete": 0,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "policy": {
+        "anyEvidence": 2,
+        "top1Any": 0,
+        "top2Complete": 0,
+        "top3Complete": 0,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 0,
+        "identicalToDirectPolicy": 0,
+        "containsStale": []
+      }
+    },
+    "third": {
+      "n": 32,
+      "positive": 32,
+      "excluded": 0,
+      "changed": 0,
+      "queries": 32,
+      "baseline": {
+        "anyEvidence": 32,
+        "top1Any": 31,
+        "top2Complete": 22,
+        "top3Complete": 26,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "policy": {
+        "anyEvidence": 32,
+        "top1Any": 31,
+        "top2Complete": 22,
+        "top3Complete": 26,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 0,
+        "identicalToDirectPolicy": 0,
+        "containsStale": []
+      }
+    },
+    "controls": {
+      "n": 16,
+      "positive": 16,
+      "excluded": 9,
+      "changed": 9,
+      "queries": 16,
+      "baseline": {
+        "anyEvidence": 16,
+        "top1Any": 13,
+        "top2Complete": 15,
+        "top3Complete": 16,
+        "excludedTop1": 3,
+        "excludedTop2": 9,
+        "excludedTop3": 9,
+        "excludedProtected": 1,
+        "staleExcludedTop2": 8
+      },
+      "policy": {
+        "anyEvidence": 16,
+        "top1Any": 16,
+        "top2Complete": 16,
+        "top3Complete": 16,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [
+        "controls-5"
+      ],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 9,
+        "identicalToDirectPolicy": 9,
+        "containsStale": []
+      }
+    },
+    "newSingle": {
+      "n": 16,
+      "positive": 16,
+      "excluded": 16,
+      "changed": 15,
+      "queries": 16,
+      "baseline": {
+        "anyEvidence": 16,
+        "top1Any": 11,
+        "top2Complete": 15,
+        "top3Complete": 15,
+        "excludedTop1": 5,
+        "excludedTop2": 14,
+        "excludedTop3": 16,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 15
+      },
+      "policy": {
+        "anyEvidence": 15,
+        "top1Any": 15,
+        "top2Complete": 15,
+        "top3Complete": 15,
+        "excludedTop1": 0,
+        "excludedTop2": 2,
+        "excludedTop3": 2,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 2
+      },
+      "top2Gained": [
+        "newSingle-3"
+      ],
+      "top2Lost": [
+        "newSingle-2"
+      ],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 16,
+        "identicalToDirectPolicy": 15,
+        "containsStale": [
+          "newSingle-11"
+        ]
+      }
+    },
+    "newNoLookup": {
+      "n": 8,
+      "positive": 0,
+      "excluded": 8,
+      "changed": 8,
+      "queries": 1,
+      "baseline": {
+        "anyEvidence": 8,
+        "top1Any": 0,
+        "top2Complete": 0,
+        "top3Complete": 0,
+        "excludedTop1": 8,
+        "excludedTop2": 8,
+        "excludedTop3": 8,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 8
+      },
+      "policy": {
+        "anyEvidence": 1,
+        "top1Any": 0,
+        "top2Complete": 0,
+        "top3Complete": 0,
+        "excludedTop1": 1,
+        "excludedTop2": 1,
+        "excludedTop3": 1,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 1
+      },
+      "top2Gained": [],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 8,
+        "identicalToDirectPolicy": 8,
+        "containsStale": [
+          "newNoLookup-5"
+        ]
+      }
+    },
+    "newContext": {
+      "n": 8,
+      "positive": 8,
+      "excluded": 0,
+      "changed": 1,
+      "queries": 7,
+      "baseline": {
+        "anyEvidence": 8,
+        "top1Any": 8,
+        "top2Complete": 8,
+        "top3Complete": 8,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "policy": {
+        "anyEvidence": 7,
+        "top1Any": 7,
+        "top2Complete": 7,
+        "top3Complete": 7,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [],
+      "top2Lost": [
+        "newContext-2"
+      ],
+      "lostAllLookup": [
+        "newContext-2"
+      ],
+      "stale": {
+        "n": 0,
+        "identicalToDirectPolicy": 0,
+        "containsStale": []
+      }
+    },
+    "newDual": {
+      "n": 8,
+      "positive": 8,
+      "excluded": 8,
+      "changed": 8,
+      "queries": 8,
+      "baseline": {
+        "anyEvidence": 8,
+        "top1Any": 6,
+        "top2Complete": 3,
+        "top3Complete": 7,
+        "excludedTop1": 2,
+        "excludedTop2": 4,
+        "excludedTop3": 7,
+        "excludedProtected": 1,
+        "staleExcludedTop2": 8
+      },
+      "policy": {
+        "anyEvidence": 8,
+        "top1Any": 8,
+        "top2Complete": 7,
+        "top3Complete": 7,
+        "excludedTop1": 0,
+        "excludedTop2": 0,
+        "excludedTop3": 0,
+        "excludedProtected": 0,
+        "staleExcludedTop2": 0
+      },
+      "top2Gained": [
+        "newDual-1",
+        "newDual-4",
+        "newDual-5",
+        "newDual-6"
+      ],
+      "top2Lost": [],
+      "lostAllLookup": [],
+      "stale": {
+        "n": 8,
+        "identicalToDirectPolicy": 8,
+        "containsStale": []
+      }
+    }
+  },
+  "runs": [
+    {
+      "id": "first-1",
+      "set": "first",
+      "expected": [
+        "K1",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K2",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K2"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K2",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K2"
+        ]
+      }
+    },
+    {
+      "id": "first-2",
+      "set": "first",
+      "expected": [
+        "K3",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K3",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K3",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-3",
+      "set": "first",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K4",
+          "K1"
+        ],
+        "protected": [
+          "K7",
+          "K4"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K4",
+          "K1"
+        ],
+        "protected": [
+          "K7",
+          "K4"
+        ]
+      }
+    },
+    {
+      "id": "first-4",
+      "set": "first",
+      "expected": [
+        "K8",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K5",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K5",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-5",
+      "set": "first",
+      "expected": [
+        "K9",
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-6",
+      "set": "first",
+      "expected": [
+        "K13",
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K13",
+          "K7"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K13",
+          "K7"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-7",
+      "set": "first",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K15",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K15",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-8",
+      "set": "first",
+      "expected": [
+        "K14",
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K8",
+          "K4"
+        ],
+        "protected": [
+          "K14",
+          "K8"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K8",
+          "K4"
+        ],
+        "protected": [
+          "K14",
+          "K8"
+        ]
+      }
+    },
+    {
+      "id": "first-9",
+      "set": "first",
+      "expected": [
+        "K11",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K16",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-10",
+      "set": "first",
+      "expected": [
+        "K13",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K2",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K2",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-11",
+      "set": "first",
+      "expected": [
+        "K8",
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K3",
+          "K12"
+        ],
+        "protected": [
+          "K8",
+          "K3"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K3",
+          "K12"
+        ],
+        "protected": [
+          "K8",
+          "K3"
+        ]
+      }
+    },
+    {
+      "id": "first-12",
+      "set": "first",
+      "expected": [
+        "K1",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K16",
+          "K5"
+        ],
+        "protected": [
+          "K1",
+          "K16"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K16",
+          "K5"
+        ],
+        "protected": [
+          "K1",
+          "K16"
+        ]
+      }
+    },
+    {
+      "id": "first-13",
+      "set": "first",
+      "expected": [
+        "K5",
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K4",
+          "K1"
+        ],
+        "protected": [
+          "K5",
+          "K4"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K4",
+          "K1"
+        ],
+        "protected": [
+          "K5",
+          "K4"
+        ]
+      }
+    },
+    {
+      "id": "first-14",
+      "set": "first",
+      "expected": [
+        "K10",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K6",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K6",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-15",
+      "set": "first",
+      "expected": [
+        "K12",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K11",
+          "K9"
+        ],
+        "protected": [
+          "K12",
+          "K11"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K11",
+          "K9"
+        ],
+        "protected": [
+          "K12",
+          "K11"
+        ]
+      }
+    },
+    {
+      "id": "first-16",
+      "set": "first",
+      "expected": [
+        "K14",
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K7",
+          "K4"
+        ],
+        "protected": [
+          "K14",
+          "K7"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K7",
+          "K4"
+        ],
+        "protected": [
+          "K14",
+          "K7"
+        ]
+      }
+    },
+    {
+      "id": "first-17",
+      "set": "first",
+      "expected": [
+        "K9",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-18",
+      "set": "first",
+      "expected": [
+        "K3",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K10",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K10",
+          "K2"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-19",
+      "set": "first",
+      "expected": [
+        "K15",
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K7",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K7",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-20",
+      "set": "first",
+      "expected": [
+        "K8",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K2",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K2",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-21",
+      "set": "first",
+      "expected": [
+        "K14",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K14",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K14",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-22",
+      "set": "first",
+      "expected": [
+        "K2",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K2",
+          "K1"
+        ],
+        "protected": [
+          "K10",
+          "K2"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K2",
+          "K1"
+        ],
+        "protected": [
+          "K10",
+          "K2"
+        ]
+      }
+    },
+    {
+      "id": "first-23",
+      "set": "first",
+      "expected": [
+        "K13",
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K13",
+          "K14"
+        ],
+        "protected": [
+          "K1",
+          "K13"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K13",
+          "K14"
+        ],
+        "protected": [
+          "K1",
+          "K13"
+        ]
+      }
+    },
+    {
+      "id": "first-24",
+      "set": "first",
+      "expected": [
+        "K15",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K15",
+          "K6"
+        ],
+        "protected": [
+          "K11",
+          "K15"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K15",
+          "K6"
+        ],
+        "protected": [
+          "K11",
+          "K15"
+        ]
+      }
+    },
+    {
+      "id": "first-25",
+      "set": "first",
+      "expected": [
+        "K7",
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K12",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K12",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "first-26",
+      "set": "first",
+      "expected": [
+        "K5",
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K14",
+          "K6"
+        ],
+        "protected": [
+          "K5",
+          "K14"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K14",
+          "K6"
+        ],
+        "protected": [
+          "K5",
+          "K14"
+        ]
+      }
+    },
+    {
+      "id": "first-27",
+      "set": "first",
+      "expected": [
+        "K9",
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K9",
+          "K6"
+        ],
+        "protected": [
+          "K3",
+          "K9"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K9",
+          "K6"
+        ],
+        "protected": [
+          "K3",
+          "K9"
+        ]
+      }
+    },
+    {
+      "id": "first-28",
+      "set": "first",
+      "expected": [
+        "K4",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K4",
+          "K11"
+        ],
+        "protected": [
+          "K16",
+          "K4"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K4",
+          "K11"
+        ],
+        "protected": [
+          "K16",
+          "K4"
+        ]
+      }
+    },
+    {
+      "id": "second-1",
+      "set": "second",
+      "expected": [
+        "K1",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K2",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K2"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K2",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K2"
+        ]
+      }
+    },
+    {
+      "id": "second-2",
+      "set": "second",
+      "expected": [
+        "K3",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K10",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K10",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-3",
+      "set": "second",
+      "expected": [
+        "K4",
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-4",
+      "set": "second",
+      "expected": [
+        "K13",
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-5",
+      "set": "second",
+      "expected": [
+        "K8",
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K14",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K14",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-6",
+      "set": "second",
+      "expected": [
+        "K9",
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-7",
+      "set": "second",
+      "expected": [
+        "K15",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K10",
+          "K7"
+        ],
+        "protected": [
+          "K15",
+          "K10"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K10",
+          "K7"
+        ],
+        "protected": [
+          "K15",
+          "K10"
+        ]
+      }
+    },
+    {
+      "id": "second-8",
+      "set": "second",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K16",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-9",
+      "set": "second",
+      "expected": [
+        "K5",
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K5",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K5"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K5",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K5"
+        ]
+      }
+    },
+    {
+      "id": "second-10",
+      "set": "second",
+      "expected": [
+        "K8",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K8",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K8",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-11",
+      "set": "second",
+      "expected": [
+        "K3",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K6",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K6",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-12",
+      "set": "second",
+      "expected": [
+        "K15",
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K1",
+          "K15"
+        ],
+        "protected": [
+          "K4",
+          "K1"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K1",
+          "K15"
+        ],
+        "protected": [
+          "K4",
+          "K1"
+        ]
+      }
+    },
+    {
+      "id": "second-13",
+      "set": "second",
+      "expected": [
+        "K14",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K6",
+          "K10"
+        ],
+        "protected": [
+          "K14",
+          "K6"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K6",
+          "K10"
+        ],
+        "protected": [
+          "K14",
+          "K6"
+        ]
+      }
+    },
+    {
+      "id": "second-14",
+      "set": "second",
+      "expected": [
+        "K7",
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K7",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K7",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-15",
+      "set": "second",
+      "expected": [
+        "K9",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K16",
+          "K12"
+        ],
+        "protected": [
+          "K9",
+          "K16"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K16",
+          "K12"
+        ],
+        "protected": [
+          "K9",
+          "K16"
+        ]
+      }
+    },
+    {
+      "id": "second-16",
+      "set": "second",
+      "expected": [
+        "K12",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K12",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K12",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-17",
+      "set": "second",
+      "expected": [
+        "K13",
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K1",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K1",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-18",
+      "set": "second",
+      "expected": [
+        "K2",
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K12",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K12",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-19",
+      "set": "second",
+      "expected": [
+        "K9",
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K9",
+          "K12"
+        ],
+        "protected": [
+          "K3",
+          "K9"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K9",
+          "K12"
+        ],
+        "protected": [
+          "K3",
+          "K9"
+        ]
+      }
+    },
+    {
+      "id": "second-20",
+      "set": "second",
+      "expected": [
+        "K4",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K10",
+          "K11"
+        ],
+        "protected": [
+          "K4",
+          "K10"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K10",
+          "K11"
+        ],
+        "protected": [
+          "K4",
+          "K10"
+        ]
+      }
+    },
+    {
+      "id": "second-21",
+      "set": "second",
+      "expected": [
+        "K7",
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K5",
+          "K4"
+        ],
+        "protected": [
+          "K7",
+          "K5"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K5",
+          "K4"
+        ],
+        "protected": [
+          "K7",
+          "K5"
+        ]
+      }
+    },
+    {
+      "id": "second-22",
+      "set": "second",
+      "expected": [
+        "K11",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K6",
+          "K3"
+        ],
+        "protected": [
+          "K11",
+          "K6"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K6",
+          "K3"
+        ],
+        "protected": [
+          "K11",
+          "K6"
+        ]
+      }
+    },
+    {
+      "id": "second-23",
+      "set": "second",
+      "expected": [
+        "K8",
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K8",
+          "K1"
+        ],
+        "protected": [
+          "K15",
+          "K8"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K8",
+          "K1"
+        ],
+        "protected": [
+          "K15",
+          "K8"
+        ]
+      }
+    },
+    {
+      "id": "second-24",
+      "set": "second",
+      "expected": [
+        "K14",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K14",
+          "K9"
+        ],
+        "protected": [
+          "K16",
+          "K14"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K14",
+          "K9"
+        ],
+        "protected": [
+          "K16",
+          "K14"
+        ]
+      }
+    },
+    {
+      "id": "second-25",
+      "set": "second",
+      "expected": [
+        "K1",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K1",
+          "K5"
+        ],
+        "protected": [
+          "K16",
+          "K1"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K1",
+          "K5"
+        ],
+        "protected": [
+          "K16",
+          "K1"
+        ]
+      }
+    },
+    {
+      "id": "second-26",
+      "set": "second",
+      "expected": [
+        "K3",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K3",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K3",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-27",
+      "set": "second",
+      "expected": [
+        "K4",
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K4",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K4",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-28",
+      "set": "second",
+      "expected": [
+        "K5",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K5",
+          "K16"
+        ],
+        "protected": [
+          "K11",
+          "K5"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K5",
+          "K16"
+        ],
+        "protected": [
+          "K11",
+          "K5"
+        ]
+      }
+    },
+    {
+      "id": "second-29",
+      "set": "second",
+      "expected": [
+        "K6",
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-30",
+      "set": "second",
+      "expected": [
+        "K7",
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K15",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K15",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-31",
+      "set": "second",
+      "expected": [
+        "K9",
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "second-32",
+      "set": "second",
+      "expected": [
+        "K12",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K10",
+          "K4"
+        ],
+        "protected": [
+          "K12",
+          "K10"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K10",
+          "K4"
+        ],
+        "protected": [
+          "K12",
+          "K10"
+        ]
+      }
+    },
+    {
+      "id": "ordinary-1",
+      "set": "ordinary",
+      "expected": [
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K13",
+          "K15"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K13",
+          "K15"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-2",
+      "set": "ordinary",
+      "expected": [
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K6",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K6",
+          "K2"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-3",
+      "set": "ordinary",
+      "expected": [
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-4",
+      "set": "ordinary",
+      "expected": [
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-5",
+      "set": "ordinary",
+      "expected": [
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K12",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K12",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-6",
+      "set": "ordinary",
+      "expected": [
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-7",
+      "set": "ordinary",
+      "expected": [
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K1",
+          "K11"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K1",
+          "K11"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-8",
+      "set": "ordinary",
+      "expected": [
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K3",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K3",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-9",
+      "set": "ordinary",
+      "expected": [
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-10",
+      "set": "ordinary",
+      "expected": [
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-11",
+      "set": "ordinary",
+      "expected": [
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-12",
+      "set": "ordinary",
+      "expected": [
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K10",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K10",
+          "K13"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-13",
+      "set": "ordinary",
+      "expected": [
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K7"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-14",
+      "set": "ordinary",
+      "expected": [
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K5",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K5",
+          "K13"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-15",
+      "set": "ordinary",
+      "expected": [
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K9",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K9",
+          "K5"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-16",
+      "set": "ordinary",
+      "expected": [
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K10",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K10",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-17",
+      "set": "ordinary",
+      "expected": [
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-18",
+      "set": "ordinary",
+      "expected": [
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K3",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K3",
+          "K13"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-19",
+      "set": "ordinary",
+      "expected": [
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K8",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K8",
+          "K5"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-20",
+      "set": "ordinary",
+      "expected": [
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-21",
+      "set": "ordinary",
+      "expected": [
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K16",
+          "K13"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-22",
+      "set": "ordinary",
+      "expected": [
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K10",
+          "K14"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K10",
+          "K14"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-23",
+      "set": "ordinary",
+      "expected": [
+        "K12",
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-24",
+      "set": "ordinary",
+      "expected": [
+        "K12",
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-25",
+      "set": "ordinary",
+      "expected": [
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-26",
+      "set": "ordinary",
+      "expected": [
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K13",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K13",
+          "K5"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-27",
+      "set": "ordinary",
+      "expected": [
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K13",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K13",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-28",
+      "set": "ordinary",
+      "expected": [
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-29",
+      "set": "ordinary",
+      "expected": [
+        "K15",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K10",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K10",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-30",
+      "set": "ordinary",
+      "expected": [
+        "K15",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K6",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K6",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-31",
+      "set": "ordinary",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K5",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K5",
+          "K2"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-32",
+      "set": "ordinary",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K11",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K11",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-33",
+      "set": "ordinary",
+      "expected": [
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K15",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K15",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-34",
+      "set": "ordinary",
+      "expected": [
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-35",
+      "set": "ordinary",
+      "expected": [
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K6",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K6",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-36",
+      "set": "ordinary",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-37",
+      "set": "ordinary",
+      "expected": [
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K1",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K1",
+          "K2"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-38",
+      "set": "ordinary",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K10",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K10",
+          "K13"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-39",
+      "set": "ordinary",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K4",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K4",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-40",
+      "set": "ordinary",
+      "expected": [
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K13",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K13",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-41",
+      "set": "ordinary",
+      "expected": [
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-42",
+      "set": "ordinary",
+      "expected": [
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K13",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K13",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-43",
+      "set": "ordinary",
+      "expected": [
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K14"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K16",
+          "K14"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-44",
+      "set": "ordinary",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-45",
+      "set": "ordinary",
+      "expected": [
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K3",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K3",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-46",
+      "set": "ordinary",
+      "expected": [
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-47",
+      "set": "ordinary",
+      "expected": [
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K6",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K6",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "ordinary-48",
+      "set": "ordinary",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K11"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K11"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-1",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-2",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-3",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-4",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-5",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-6",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-7",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-8",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-9",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-10",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-11",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-12",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-13",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-14",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-15",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-16",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-17",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-18",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-19",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-20",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-21",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-22",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-23",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-24",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-25",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-26",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-27",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-28",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-29",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-30",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-31",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "irrelevant-32",
+      "set": "irrelevant",
+      "expected": [],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K7",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K7",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-1",
+      "set": "third",
+      "expected": [
+        "K1",
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K4",
+          "K1"
+        ],
+        "protected": [
+          "K7",
+          "K4"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K4",
+          "K1"
+        ],
+        "protected": [
+          "K7",
+          "K4"
+        ]
+      }
+    },
+    {
+      "id": "third-2",
+      "set": "third",
+      "expected": [
+        "K2",
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K2",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K2",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-3",
+      "set": "third",
+      "expected": [
+        "K3",
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K5",
+          "K10"
+        ],
+        "protected": [
+          "K6",
+          "K5"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K5",
+          "K10"
+        ],
+        "protected": [
+          "K6",
+          "K5"
+        ]
+      }
+    },
+    {
+      "id": "third-4",
+      "set": "third",
+      "expected": [
+        "K4",
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K4",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K4",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-5",
+      "set": "third",
+      "expected": [
+        "K6",
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K8",
+          "K3"
+        ],
+        "protected": [
+          "K6",
+          "K8"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K8",
+          "K3"
+        ],
+        "protected": [
+          "K6",
+          "K8"
+        ]
+      }
+    },
+    {
+      "id": "third-6",
+      "set": "third",
+      "expected": [
+        "K9",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-7",
+      "set": "third",
+      "expected": [
+        "K10",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K16",
+          "K1"
+        ],
+        "protected": [
+          "K10",
+          "K16"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K16",
+          "K1"
+        ],
+        "protected": [
+          "K10",
+          "K16"
+        ]
+      }
+    },
+    {
+      "id": "third-8",
+      "set": "third",
+      "expected": [
+        "K12",
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K8",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K8",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-9",
+      "set": "third",
+      "expected": [
+        "K7",
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K7",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K7",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-10",
+      "set": "third",
+      "expected": [
+        "K14",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-11",
+      "set": "third",
+      "expected": [
+        "K5",
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K3",
+          "K6"
+        ],
+        "protected": [
+          "K5",
+          "K3"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K3",
+          "K6"
+        ],
+        "protected": [
+          "K5",
+          "K3"
+        ]
+      }
+    },
+    {
+      "id": "third-12",
+      "set": "third",
+      "expected": [
+        "K13",
+        "K4"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K1",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K1",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-13",
+      "set": "third",
+      "expected": [
+        "K8",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K6",
+          "K10"
+        ],
+        "protected": [
+          "K8",
+          "K6"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K6",
+          "K10"
+        ],
+        "protected": [
+          "K8",
+          "K6"
+        ]
+      }
+    },
+    {
+      "id": "third-14",
+      "set": "third",
+      "expected": [
+        "K11",
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "protected": [
+          "K11",
+          "K9"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K9",
+          "K12"
+        ],
+        "protected": [
+          "K11",
+          "K9"
+        ]
+      }
+    },
+    {
+      "id": "third-15",
+      "set": "third",
+      "expected": [
+        "K16",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K6",
+          "K10"
+        ],
+        "protected": [
+          "K16",
+          "K6"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K6",
+          "K10"
+        ],
+        "protected": [
+          "K16",
+          "K6"
+        ]
+      }
+    },
+    {
+      "id": "third-16",
+      "set": "third",
+      "expected": [
+        "K15",
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K12",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K12",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-17",
+      "set": "third",
+      "expected": [
+        "K1",
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K10",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K10"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K10",
+          "K6"
+        ],
+        "protected": [
+          "K1",
+          "K10"
+        ]
+      }
+    },
+    {
+      "id": "third-18",
+      "set": "third",
+      "expected": [
+        "K2",
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-19",
+      "set": "third",
+      "expected": [
+        "K3",
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K3",
+          "K14"
+        ],
+        "protected": [
+          "K13",
+          "K3"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K3",
+          "K14"
+        ],
+        "protected": [
+          "K13",
+          "K3"
+        ]
+      }
+    },
+    {
+      "id": "third-20",
+      "set": "third",
+      "expected": [
+        "K4",
+        "K8"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K4",
+          "K3"
+        ],
+        "protected": [
+          "K8",
+          "K4"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K4",
+          "K3"
+        ],
+        "protected": [
+          "K8",
+          "K4"
+        ]
+      }
+    },
+    {
+      "id": "third-21",
+      "set": "third",
+      "expected": [
+        "K5",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K4",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K4",
+          "K5"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-22",
+      "set": "third",
+      "expected": [
+        "K6",
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K6",
+          "K12"
+        ],
+        "protected": [
+          "K9",
+          "K6"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K6",
+          "K12"
+        ],
+        "protected": [
+          "K9",
+          "K6"
+        ]
+      }
+    },
+    {
+      "id": "third-23",
+      "set": "third",
+      "expected": [
+        "K7",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K7",
+          "K1"
+        ],
+        "protected": [
+          "K11",
+          "K7"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K7",
+          "K1"
+        ],
+        "protected": [
+          "K11",
+          "K7"
+        ]
+      }
+    },
+    {
+      "id": "third-24",
+      "set": "third",
+      "expected": [
+        "K8",
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K12",
+          "K9"
+        ],
+        "protected": [
+          "K8",
+          "K12"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K12",
+          "K9"
+        ],
+        "protected": [
+          "K8",
+          "K12"
+        ]
+      }
+    },
+    {
+      "id": "third-25",
+      "set": "third",
+      "expected": [
+        "K9",
+        "K14"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K14",
+          "K12"
+        ],
+        "protected": [
+          "K9",
+          "K14"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K14",
+          "K12"
+        ],
+        "protected": [
+          "K9",
+          "K14"
+        ]
+      }
+    },
+    {
+      "id": "third-26",
+      "set": "third",
+      "expected": [
+        "K10",
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K10",
+          "K16"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K10",
+          "K16"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-27",
+      "set": "third",
+      "expected": [
+        "K11",
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K2",
+          "K8"
+        ],
+        "protected": [
+          "K11",
+          "K2"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K2",
+          "K8"
+        ],
+        "protected": [
+          "K11",
+          "K2"
+        ]
+      }
+    },
+    {
+      "id": "third-28",
+      "set": "third",
+      "expected": [
+        "K12",
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K12",
+          "K9"
+        ],
+        "protected": [
+          "K3",
+          "K12"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K12",
+          "K9"
+        ],
+        "protected": [
+          "K3",
+          "K12"
+        ]
+      }
+    },
+    {
+      "id": "third-29",
+      "set": "third",
+      "expected": [
+        "K13",
+        "K16"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K13",
+          "K4"
+        ],
+        "protected": [
+          "K16",
+          "K13"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K13",
+          "K4"
+        ],
+        "protected": [
+          "K16",
+          "K13"
+        ]
+      }
+    },
+    {
+      "id": "third-30",
+      "set": "third",
+      "expected": [
+        "K14",
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K3",
+          "K6"
+        ],
+        "protected": [
+          "K14",
+          "K3"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K3",
+          "K6"
+        ],
+        "protected": [
+          "K14",
+          "K3"
+        ]
+      }
+    },
+    {
+      "id": "third-31",
+      "set": "third",
+      "expected": [
+        "K15",
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K6",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K6",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "third-32",
+      "set": "third",
+      "expected": [
+        "K16",
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "controls-1",
+      "set": "controls",
+      "expected": [
+        "K1"
+      ],
+      "excluded": "K2",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K2",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K13",
+          "K4"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K2",
+            "K1",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K1",
+            "K13",
+            "K4"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-2",
+      "set": "controls",
+      "expected": [
+        "K2"
+      ],
+      "excluded": "K8",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K2",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K9",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K8",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K2",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-3",
+      "set": "controls",
+      "expected": [
+        "K3"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "controls-4",
+      "set": "controls",
+      "expected": [
+        "K4"
+      ],
+      "excluded": "K14",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K14",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K1",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K14"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K4",
+            "K1",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-5",
+      "set": "controls",
+      "expected": [
+        "K5"
+      ],
+      "excluded": "K12",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K9",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K12",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K5",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-6",
+      "set": "controls",
+      "expected": [
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K15",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K15",
+          "K10"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "controls-7",
+      "set": "controls",
+      "expected": [
+        "K7"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K5",
+          "K4"
+        ],
+        "protected": [
+          "K7",
+          "K5"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K5",
+          "K4"
+        ],
+        "protected": [
+          "K7",
+          "K5"
+        ]
+      }
+    },
+    {
+      "id": "controls-8",
+      "set": "controls",
+      "expected": [
+        "K8"
+      ],
+      "excluded": "K10",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K10",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K12",
+          "K11"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K8",
+            "K12",
+            "K11"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-9",
+      "set": "controls",
+      "expected": [
+        "K9"
+      ],
+      "excluded": "K16",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K9",
+          "K11"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K16",
+            "K11"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K9",
+            "K8",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-10",
+      "set": "controls",
+      "expected": [
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K6",
+          "K11"
+        ],
+        "protected": [
+          "K10",
+          "K6"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K6",
+          "K11"
+        ],
+        "protected": [
+          "K10",
+          "K6"
+        ]
+      }
+    },
+    {
+      "id": "controls-11",
+      "set": "controls",
+      "expected": [
+        "K11"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K16",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "controls-12",
+      "set": "controls",
+      "expected": [
+        "K12"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K1",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "controls-13",
+      "set": "controls",
+      "expected": [
+        "K13"
+      ],
+      "excluded": "K15",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K15",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K15"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K13"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-14",
+      "set": "controls",
+      "expected": [
+        "K14"
+      ],
+      "excluded": "K7",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K7",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K4",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K7"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K14",
+            "K4",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "controls-15",
+      "set": "controls",
+      "expected": [
+        "K15"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K10",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K10",
+          "K6"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "controls-16",
+      "set": "controls",
+      "expected": [
+        "K16"
+      ],
+      "excluded": "K11",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K11",
+          "K4"
+        ],
+        "protected": [
+          "K16",
+          "K11"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K5",
+          "K4"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K11"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K16",
+            "K5",
+            "K4"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-1",
+      "set": "newSingle",
+      "expected": [
+        "K1"
+      ],
+      "excluded": "K8",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K8",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K4",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K8",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K1",
+            "K4",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-2",
+      "set": "newSingle",
+      "expected": [
+        "K2"
+      ],
+      "excluded": "K11",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K2",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K11",
+            "K16"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-3",
+      "set": "newSingle",
+      "expected": [
+        "K3"
+      ],
+      "excluded": "K7",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K3",
+          "K8",
+          "K14"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K7"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K3",
+            "K8",
+            "K14"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-4",
+      "set": "newSingle",
+      "expected": [
+        "K4"
+      ],
+      "excluded": "K2",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K4",
+          "K1",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K4",
+          "K1",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K2",
+            "K1",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K4",
+            "K1",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-5",
+      "set": "newSingle",
+      "expected": [
+        "K5"
+      ],
+      "excluded": "K12",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K9",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K13",
+          "K10"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K12",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K5",
+            "K13",
+            "K10"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-6",
+      "set": "newSingle",
+      "expected": [
+        "K6"
+      ],
+      "excluded": "K15",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K6"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K15"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K15"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K6",
+            "K15"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-7",
+      "set": "newSingle",
+      "expected": [
+        "K7"
+      ],
+      "excluded": "K14",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K14",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K4",
+          "K16"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K14"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K7",
+            "K4",
+            "K16"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-8",
+      "set": "newSingle",
+      "expected": [
+        "K8"
+      ],
+      "excluded": "K11",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K11",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K5",
+          "K9"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K11",
+            "K16"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K8",
+            "K5",
+            "K9"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-9",
+      "set": "newSingle",
+      "expected": [
+        "K9"
+      ],
+      "excluded": "K1",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K1",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K1",
+            "K5",
+            "K14"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K9",
+            "K8",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-10",
+      "set": "newSingle",
+      "expected": [
+        "K10"
+      ],
+      "excluded": "K13",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K10",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K3",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K13"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K10",
+            "K3",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-11",
+      "set": "newSingle",
+      "expected": [
+        "K11"
+      ],
+      "excluded": "K7",
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": false,
+        "includesStale": true,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K7"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K7"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-12",
+      "set": "newSingle",
+      "expected": [
+        "K12"
+      ],
+      "excluded": "K4",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K12",
+          "K4",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K9",
+          "K1"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K12",
+            "K9",
+            "K1"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-13",
+      "set": "newSingle",
+      "expected": [
+        "K13"
+      ],
+      "excluded": "K2",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K2",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K4",
+          "K3"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K2",
+            "K1",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K13",
+            "K4",
+            "K3"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-14",
+      "set": "newSingle",
+      "expected": [
+        "K14"
+      ],
+      "excluded": "K11",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K14",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K4",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K11",
+            "K16"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K14",
+            "K4",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-15",
+      "set": "newSingle",
+      "expected": [
+        "K15"
+      ],
+      "excluded": "K8",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K15",
+          "K8",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K15",
+          "K1",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K8",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K15",
+            "K1",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newSingle-16",
+      "set": "newSingle",
+      "expected": [
+        "K16"
+      ],
+      "excluded": "K2",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K2",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K16",
+          "K10",
+          "K5"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K2"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K16",
+            "K10",
+            "K5"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-1",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K11",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K11",
+            "K16"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-2",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K9",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K12",
+          "K8"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K9",
+            "K12",
+            "K8"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-3",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K2",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K1",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K2",
+            "K1",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-4",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K14",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K9",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K14",
+            "K13"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-5",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K8",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K8",
+          "K9",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K8",
+          "K9",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": true,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K8",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K8",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-6",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K5",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K13",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K5",
+            "K13",
+            "K15"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-7",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K7",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K7"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K7"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newNoLookup-8",
+      "set": "newNoLookup",
+      "expected": [],
+      "excluded": "K3",
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K3",
+          "K12",
+          "K16"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": false,
+        "baseline": {
+          "docs": [
+            "K3",
+            "K12"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newContext-1",
+      "set": "newContext",
+      "expected": [
+        "K2"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K2",
+          "K1",
+          "K5"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K2",
+          "K1",
+          "K5"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-2",
+      "set": "newContext",
+      "expected": [
+        "K16"
+      ],
+      "excluded": null,
+      "changed": true,
+      "queried": false,
+      "baseline": {
+        "docs": [
+          "K16",
+          "K5",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-3",
+      "set": "newContext",
+      "expected": [
+        "K6"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K7",
+          "K1"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-4",
+      "set": "newContext",
+      "expected": [
+        "K5"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K6",
+          "K13"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K5",
+          "K6",
+          "K13"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-5",
+      "set": "newContext",
+      "expected": [
+        "K9"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K8",
+          "K12"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-6",
+      "set": "newContext",
+      "expected": [
+        "K1"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K6",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K6",
+          "K4"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-7",
+      "set": "newContext",
+      "expected": [
+        "K13"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K4",
+          "K3"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K4",
+          "K3"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newContext-8",
+      "set": "newContext",
+      "expected": [
+        "K10"
+      ],
+      "excluded": null,
+      "changed": false,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K10",
+          "K5",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K10",
+          "K5",
+          "K9"
+        ],
+        "protected": []
+      }
+    },
+    {
+      "id": "newDual-1",
+      "set": "newDual",
+      "expected": [
+        "K3",
+        "K7"
+      ],
+      "excluded": "K2",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K7",
+          "K9",
+          "K2"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K7",
+          "K3",
+          "K4"
+        ],
+        "protected": [
+          "K7",
+          "K3"
+        ]
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K2",
+            "K1",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K7",
+            "K3",
+            "K4"
+          ],
+          "protected": [
+            "K7",
+            "K3"
+          ]
+        }
+      }
+    },
+    {
+      "id": "newDual-2",
+      "set": "newDual",
+      "expected": [
+        "K14",
+        "K8"
+      ],
+      "excluded": "K15",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K14",
+          "K8",
+          "K15"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K14",
+          "K8",
+          "K9"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K15"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K14",
+            "K8",
+            "K9"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newDual-3",
+      "set": "newDual",
+      "expected": [
+        "K11",
+        "K16"
+      ],
+      "excluded": "K12",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K16",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K11",
+          "K16",
+          "K4"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K12",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K11",
+            "K16",
+            "K4"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newDual-4",
+      "set": "newDual",
+      "expected": [
+        "K2",
+        "K9"
+      ],
+      "excluded": "K5",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K5",
+          "K2",
+          "K9"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K9",
+          "K2",
+          "K12"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K5",
+            "K7",
+            "K13"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K9",
+            "K2",
+            "K12"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newDual-5",
+      "set": "newDual",
+      "expected": [
+        "K13",
+        "K5"
+      ],
+      "excluded": "K14",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K13",
+          "K14",
+          "K5"
+        ],
+        "protected": [
+          "K13",
+          "K14"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K13",
+          "K5",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K14"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K13",
+            "K5",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newDual-6",
+      "set": "newDual",
+      "expected": [
+        "K1",
+        "K4"
+      ],
+      "excluded": "K8",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K1",
+          "K8",
+          "K4"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K1",
+          "K4",
+          "K6"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K8",
+            "K9",
+            "K12"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K1",
+            "K4",
+            "K6"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newDual-7",
+      "set": "newDual",
+      "expected": [
+        "K12",
+        "K10"
+      ],
+      "excluded": "K11",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K11",
+          "K12",
+          "K10"
+        ],
+        "protected": []
+      },
+      "policy": {
+        "docs": [
+          "K12",
+          "K3",
+          "K1"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K11",
+            "K16"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K12",
+            "K3",
+            "K1"
+          ],
+          "protected": []
+        }
+      }
+    },
+    {
+      "id": "newDual-8",
+      "set": "newDual",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "excluded": "K2",
+      "changed": true,
+      "queried": true,
+      "baseline": {
+        "docs": [
+          "K6",
+          "K15",
+          "K2"
+        ],
+        "protected": [
+          "K6",
+          "K15"
+        ]
+      },
+      "policy": {
+        "docs": [
+          "K6",
+          "K15",
+          "K4"
+        ],
+        "protected": []
+      },
+      "stale": {
+        "same": true,
+        "includesStale": false,
+        "queried": true,
+        "baseline": {
+          "docs": [
+            "K2",
+            "K1",
+            "K9"
+          ],
+          "protected": []
+        },
+        "policy": {
+          "docs": [
+            "K6",
+            "K15",
+            "K4"
+          ],
+          "protected": []
+        }
+      }
+    }
+  ]
+}

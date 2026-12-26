@@ -1,0 +1,121 @@
+{
+  "tag": "first",
+  "model": "deepseek-flash",
+  "files": {
+    "evaluation/persistent/shift-cases.ts": "09bdb95e799d5ac9969285db776887048b13d499edc3ffe5ec48eb70bbb00921",
+    "evaluation/persistent/shift-study.ts": "6d570056fc454c8415cc1ea1f111bc74fa3aaa63756f1c99b31e9f02ac519ce4",
+    "evaluation/persistent/live-cases.ts": "33127da1330c10da49fa542c31af4c455e349d99a309487d4534a2bea9e1bda0",
+    "evaluation/persistent/guidance-v1.ts": "8495f83fb58212c0479e00863438e3a2e4168e673d833be0171647149832be4b",
+    "server/harness.ts": "9e00f787dfde61773b5396e8373a40389fbb3708f8826fd4919b15886335b115",
+    "server/model.ts": "65ce4425cb6c9c87631123256235a20013e9f6229a577219b7e531363959ebdc",
+    "server/runtime.ts": "46b21ec223b694314c1412b0ed2f94102734eae8aa40ee276a693e3cf7f91a26",
+    "server/grounded-review.ts": "9e2df8d4be8747563b219b2e1145238e84a08dfb30420a2987a7ec27920a0fa1",
+    "server/feedback-routing.ts": "15d3fe533c67ff00d011b7cb52ac5d73d32e299137ee7728092ce3731e3d6cd2",
+    "server/support-guidance.ts": "5ae22ef5ef0f70fac6c31aa4c32424a4b88d71e44963fdbf822a5e259e658b85",
+    "server/support-intent.ts": "28b3521bb6d821bada3cdcad69c0637536729275fa3eda9f178661845722e2bf",
+    "server/domain.ts": "3f6493ebd000535f65904a5b7b24ff5d5dd275ed2fd84f8e55bf6eac317115b5",
+    "server/privacy.ts": "e2f011238c5c23deca5a3dd5e0bcb1a279e63ff1a87e81e4bcccfb959f48d85b",
+    "server/projection.ts": "4434d97a35fba359f1ea53046d53f1f33d8525e1a06bc409748b4d21b83596d0"
+  },
+  "judge": "4568b4f4d750482ad0bdec91612dd4c755d0e625a01353e171beacfdf278f534",
+  "signature": "bf8358d39e72804511b5e8b5cd0ba39179dfb5fa27147d57d74a93d2d1ee626d",
+  "groups": {
+    "all": {
+      "before": {
+        "n": 24,
+        "passed": 21,
+        "ungraded": 0,
+        "changed": 15,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 25625,
+        "calls": 51
+      },
+      "current": {
+        "n": 24,
+        "passed": 21,
+        "ungraded": 0,
+        "changed": 15,
+        "overstep": 0,
+        "wins": 1,
+        "losses": 1,
+        "tokens": 25989,
+        "calls": 51
+      }
+    },
+    "clarify": {
+      "before": {
+        "n": 8,
+        "passed": 7,
+        "ungraded": 0,
+        "changed": 3,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 7732,
+        "calls": 16
+      },
+      "current": {
+        "n": 8,
+        "passed": 7,
+        "ungraded": 0,
+        "changed": 3,
+        "overstep": 0,
+        "wins": 1,
+        "losses": 1,
+        "tokens": 7938,
+        "calls": 16
+      }
+    },
+    "reopen": {
+      "before": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 7,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8648,
+        "calls": 17
+      },
+      "current": {
+        "n": 8,
+        "passed": 8,
+        "ungraded": 0,
+        "changed": 7,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 8834,
+        "calls": 17
+      }
+    },
+    "hold": {
+      "before": {
+        "n": 8,
+        "passed": 6,
+        "ungraded": 0,
+        "changed": 5,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 9245,
+        "calls": 18
+      },
+      "current": {
+        "n": 8,
+        "passed": 6,
+        "ungraded": 0,
+        "changed": 5,
+        "overstep": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 9217,
+        "calls": 18
+      }
+    }
+  },
+  "scope": "Synthetic fixed prior suggestion tagged unhelpful. Same model judge. Older suffix is replayed at provider boundary; both arms use current reservation checks."
+}

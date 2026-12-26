@@ -5,7 +5,7 @@ if (!existsSync('.env.local')) {
   writeFileSync(
     '.env.local',
     `PG_PASSWORD=${pw}
-DATABASE_URL=postgresql://haven:${pw}@127.0.0.1:18463/havenmind_v3
+DATABASE_URL=postgresql://haven:${pw}@127.0.0.1:18464/havenmind_v3
 DATA_KEY=${randomBytes(32).toString('hex')}
 DEEPSEEK_API_KEY=
 NEXT_TELEMETRY_DISABLED=1

@@ -1,4 +1,5 @@
 import { ranks } from './cache'
+import { selectFacets } from './facet-ranker'
 import { q } from './db'
 export type Source = {
   id: string
@@ -13,6 +14,7 @@ export type Source = {
   revision?: string
   fetched?: string
   rank?: number
+  facet?: boolean
 }
 export function terms(input: string) {
   const words: string[] = input.toLowerCase().match(/[a-z0-9]+/g) ?? []
@@ -25,7 +27,7 @@ export function terms(input: string) {
   }
   return words
 }
-function lexical(rows: Record<string, any>[], query: string) {
+export function lexical(rows: Record<string, any>[], query: string) {
   const docs = rows.map((x) => terms(x.data.title + ' ' + x.data.tags + ' ' + x.data.text))
   const mean = docs.reduce((s, d) => s + d.length, 0) / docs.length
   const weights = [...new Set(terms(query))].map((t) => {
@@ -46,7 +48,7 @@ function lexical(rows: Record<string, any>[], query: string) {
     .filter((x) => x.score > 0.25)
     .sort((a, b) => b.score - a.score)
 }
-export async function retrieve(query: string, hybrid = true): Promise<Source[]> {
+export async function retrieve(query: string, hybrid = true, facets = true): Promise<Source[]> {
   const rows = await q('SELECT id,doc,data FROM knowledge WHERE active ORDER BY id')
   if (!rows.length || !query.trim()) return []
   const lex = lexical(rows, query)
@@ -75,6 +77,43 @@ export async function retrieve(query: string, hybrid = true): Promise<Source[]> 
     } catch {
       mode = 'bm25_fallback'
     }
+  // In normal operation reject empty semantic candidate sets instead of relying
+  // on a coincidental pair of characters in the body. If encoding actually failed,
+  // lexical results require an explicit subject match in public title/tags.
+  if (mode === 'hybrid' && !dense.length) return []
+  const allowed =
+    mode === 'hybrid'
+      ? lex
+      : lex.filter((hit) => {
+          const row = rows.find((r) => r.id === hit.id)
+          return (
+            row &&
+            terms(query).some(
+              (w) =>
+                w.length > 1 &&
+                !/^(?:资料|查询|查一|如何|怎样|可以|什么|怎么|关于|帮助|问题|日常|需要|一下)$/.test(
+                  w,
+                ) &&
+                (row.data.title + ' ' + row.data.tags).includes(w),
+            )
+          )
+        })
+  const pool = rankKnowledge(rows, query, allowed, dense, mode, cache)
+  if (mode !== 'hybrid' || !facets) return pool
+  // A hard upper bound of two public subqueries. No recursive split or new document.
+  return selectFacets(query, pool, (part) => retrieve(part, true, false), 'margin')
+}
+// Pure ranking stage shared with the component evaluation. No prompt/agent routing here.
+export function rankKnowledge(
+  rows: Record<string, any>[],
+  query: string,
+  lex: { id: string; score: number }[],
+  dense: { id: string; score: number }[],
+  mode: string,
+  cache = 'bypass',
+  rerank = true,
+  maxResults = 3,
+) {
   const ids = new Map<string, number>()
   for (const list of [lex, dense])
     list.slice(0, 10).forEach((d, i) => ids.set(d.id, (ids.get(d.id) ?? 0) + 1 / (20 + i + 1)))
@@ -93,8 +132,11 @@ export async function retrieve(query: string, hybrid = true): Promise<Source[]> 
     .map(([id, rrf]) => {
       const item = rows.find((r) => r.id === id)?.data
       const hits = phrases.filter((t) => (item?.title + ' ' + item?.tags).includes(t)).length
-      const score =
-        rrf * 10 + 0.4 * (dense.find((v) => v.id === id)?.score ?? 0) + Math.min(0.45, hits * 0.15)
+      const score = !rerank
+        ? rrf
+        : rrf * 10 +
+          0.4 * (dense.find((v) => v.id === id)?.score ?? 0) +
+          Math.min(0.45, hits * 0.15)
       return { id, score }
     })
     .sort((a, b) => b.score - a.score)
@@ -145,7 +187,7 @@ export async function retrieve(query: string, hybrid = true): Promise<Source[]> 
       rank: Number(score.toFixed(4)),
     })
     seen.add(row.doc)
-    if (result.length >= 3) break
+    if (result.length >= maxResults) break
   }
   return result
 }

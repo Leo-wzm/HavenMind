@@ -1,0 +1,496 @@
+{
+  "protocol": "role-isolation-v1",
+  "synthetic": true,
+  "arms": {
+    "frozen31": "Archived v3.1 core, same per-turn tool grants. No read capability.",
+    "toolsOnly": "Current core with the same grants. No explicit read projection.",
+    "dual": "Current core with the same grants and explicit read projection."
+  },
+  "design": {
+    "tasks": [
+      "feedback",
+      "preferences",
+      "resource",
+      "revision"
+    ],
+    "readScopes": {
+      "current": {},
+      "memory": {
+        "memory": true
+      },
+      "withFeedback": {
+        "memory": true,
+        "feedback": true
+      },
+      "full": {
+        "memory": true,
+        "feedback": true,
+        "history": true
+      }
+    },
+    "mode": "multi, run() only. Fixed provider and in-process fixtures. No database, no external calls.",
+    "denominator": "Each case has one fixed role route. Counts are calls, not distinct users. Independent violations may overlap.",
+    "scopeViolations": "Call contains a private body sentinel outside the requested read scope, excluding the current message. Flags and IDs counted separately.",
+    "roleViolations": "Call contains a sentinel outside its role, including unrequested cards or unselected evidence. Does not test paraphrases.",
+    "recordIdCalls": "Call contains any synthetic private database ID. Public source IDs and c0/p1/f1 task aliases are permitted.",
+    "requiredMarkers": "Common current text, grant-eligible recent messages/cards, requested strategy observations and selected evidence. Does not score anchor support in archived code.",
+    "bytes": "Sum of UTF-8 JSON payload lengths or prompt + JSON. No token or latency estimates. No transport wrappers or preflight included.",
+    "tools": "4 roles x 5 registered tools x grant/deny. Separate probes inject unknown fields, evidence, an invalid action, stale draft and mid-dispatch revocations.",
+    "limits": "Structural probes only. Read scopes are an optional harness capability. Does not measure live deployments, response quality or semantic privacy."
+  },
+  "results": [
+    {
+      "arm": "frozen31",
+      "matrix": {
+        "cases": 16,
+        "published": 16,
+        "routeFailures": 0,
+        "wrongCitations": 0,
+        "tracesWithPrivateData": 0,
+        "toolReads": 9,
+        "privateToolReads": 5,
+        "totals": {
+          "calls": 57,
+          "dataBytes": 49404,
+          "promptAndDataBytes": 115469,
+          "recordIdCalls": 40,
+          "scopeViolations": 39,
+          "roleViolations": 3,
+          "deniedCategoryFlags": 5,
+          "requiredMarkers": 144,
+          "missingMarkers": 0
+        },
+        "roles": {
+          "strategy": {
+            "calls": 13,
+            "dataBytes": 4568,
+            "promptAndDataBytes": 18777,
+            "recordIdCalls": 0,
+            "scopeViolations": 9,
+            "roleViolations": 3,
+            "deniedCategoryFlags": 5,
+            "requiredMarkers": 18,
+            "missingMarkers": 0
+          },
+          "dialogue": {
+            "calls": 16,
+            "dataBytes": 25100,
+            "promptAndDataBytes": 52156,
+            "recordIdCalls": 16,
+            "scopeViolations": 12,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 68,
+            "missingMarkers": 0
+          },
+          "review": {
+            "calls": 20,
+            "dataBytes": 13700,
+            "promptAndDataBytes": 29200,
+            "recordIdCalls": 20,
+            "scopeViolations": 15,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 34,
+            "missingMarkers": 0
+          },
+          "resource": {
+            "calls": 4,
+            "dataBytes": 672,
+            "promptAndDataBytes": 3208,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 8,
+            "missingMarkers": 0
+          },
+          "revision": {
+            "calls": 4,
+            "dataBytes": 5364,
+            "promptAndDataBytes": 12128,
+            "recordIdCalls": 4,
+            "scopeViolations": 3,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 16,
+            "missingMarkers": 0
+          }
+        },
+        "profiles": {
+          "current": {
+            "calls": 13,
+            "dataBytes": 11815,
+            "promptAndDataBytes": 26965,
+            "recordIdCalls": 10,
+            "scopeViolations": 12,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 2,
+            "requiredMarkers": 16,
+            "missingMarkers": 0
+          },
+          "memory": {
+            "calls": 14,
+            "dataBytes": 12269,
+            "promptAndDataBytes": 28512,
+            "recordIdCalls": 10,
+            "scopeViolations": 13,
+            "roleViolations": 1,
+            "deniedCategoryFlags": 3,
+            "requiredMarkers": 28,
+            "missingMarkers": 0
+          },
+          "withFeedback": {
+            "calls": 15,
+            "dataBytes": 12660,
+            "promptAndDataBytes": 29996,
+            "recordIdCalls": 10,
+            "scopeViolations": 14,
+            "roleViolations": 1,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 35,
+            "missingMarkers": 0
+          },
+          "full": {
+            "calls": 15,
+            "dataBytes": 12660,
+            "promptAndDataBytes": 29996,
+            "recordIdCalls": 10,
+            "scopeViolations": 0,
+            "roleViolations": 1,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 65,
+            "missingMarkers": 0
+          }
+        }
+      },
+      "tools": {
+        "cases": 40,
+        "expectedGranted": 8,
+        "unexpectedGranted": 0,
+        "unexpectedDenied": 0
+      },
+      "challenges": {
+        "retrievalTagInTrace": true,
+        "retrievalTagInPrompt": false,
+        "retrievalTagInResult": true,
+        "validSourceLost": false,
+        "untypedFieldsToModel": 2,
+        "extraToolMetadataReturned": true,
+        "wrongMemoryKindReturned": true,
+        "modelCallsWithPreferenceDespiteDeniedRead": 2,
+        "toolReadsAfterRevocation": 1,
+        "returnedAfterRevocation": 1,
+        "dispatchesAfterRevocation": 1,
+        "legacyDraftReleased": true,
+        "invalidSourceAccepted": false,
+        "unknownToolArgsAccepted": false,
+        "forgedEvidenceForwarded": false,
+        "unexpectedReads": 0,
+        "invalidActionPublished": false
+      }
+    },
+    {
+      "arm": "toolsOnly",
+      "matrix": {
+        "cases": 16,
+        "published": 16,
+        "routeFailures": 0,
+        "wrongCitations": 0,
+        "tracesWithPrivateData": 0,
+        "toolReads": 9,
+        "privateToolReads": 5,
+        "totals": {
+          "calls": 57,
+          "dataBytes": 37356,
+          "promptAndDataBytes": 120393,
+          "recordIdCalls": 0,
+          "scopeViolations": 39,
+          "roleViolations": 0,
+          "deniedCategoryFlags": 5,
+          "requiredMarkers": 144,
+          "missingMarkers": 0
+        },
+        "roles": {
+          "strategy": {
+            "calls": 13,
+            "dataBytes": 3532,
+            "promptAndDataBytes": 17741,
+            "recordIdCalls": 0,
+            "scopeViolations": 9,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 5,
+            "requiredMarkers": 18,
+            "missingMarkers": 0
+          },
+          "dialogue": {
+            "calls": 16,
+            "dataBytes": 18584,
+            "promptAndDataBytes": 56992,
+            "recordIdCalls": 0,
+            "scopeViolations": 12,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 68,
+            "missingMarkers": 0
+          },
+          "review": {
+            "calls": 20,
+            "dataBytes": 10480,
+            "promptAndDataBytes": 29300,
+            "recordIdCalls": 0,
+            "scopeViolations": 15,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 34,
+            "missingMarkers": 0
+          },
+          "resource": {
+            "calls": 4,
+            "dataBytes": 672,
+            "promptAndDataBytes": 3208,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 8,
+            "missingMarkers": 0
+          },
+          "revision": {
+            "calls": 4,
+            "dataBytes": 4088,
+            "promptAndDataBytes": 13152,
+            "recordIdCalls": 0,
+            "scopeViolations": 3,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 16,
+            "missingMarkers": 0
+          }
+        },
+        "profiles": {
+          "current": {
+            "calls": 13,
+            "dataBytes": 8940,
+            "promptAndDataBytes": 28333,
+            "recordIdCalls": 0,
+            "scopeViolations": 12,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 2,
+            "requiredMarkers": 16,
+            "missingMarkers": 0
+          },
+          "memory": {
+            "calls": 14,
+            "dataBytes": 9252,
+            "promptAndDataBytes": 29738,
+            "recordIdCalls": 0,
+            "scopeViolations": 13,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 3,
+            "requiredMarkers": 28,
+            "missingMarkers": 0
+          },
+          "withFeedback": {
+            "calls": 15,
+            "dataBytes": 9582,
+            "promptAndDataBytes": 31161,
+            "recordIdCalls": 0,
+            "scopeViolations": 14,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 35,
+            "missingMarkers": 0
+          },
+          "full": {
+            "calls": 15,
+            "dataBytes": 9582,
+            "promptAndDataBytes": 31161,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 65,
+            "missingMarkers": 0
+          }
+        }
+      },
+      "tools": {
+        "cases": 40,
+        "expectedGranted": 8,
+        "unexpectedGranted": 0,
+        "unexpectedDenied": 0
+      },
+      "challenges": {
+        "retrievalTagInTrace": false,
+        "retrievalTagInPrompt": false,
+        "retrievalTagInResult": false,
+        "validSourceLost": false,
+        "untypedFieldsToModel": 0,
+        "extraToolMetadataReturned": false,
+        "wrongMemoryKindReturned": false,
+        "modelCallsWithPreferenceDespiteDeniedRead": 2,
+        "toolReadsAfterRevocation": 0,
+        "returnedAfterRevocation": 0,
+        "dispatchesAfterRevocation": 0,
+        "legacyDraftReleased": false,
+        "invalidSourceAccepted": false,
+        "unknownToolArgsAccepted": false,
+        "forgedEvidenceForwarded": false,
+        "unexpectedReads": 0,
+        "invalidActionPublished": false
+      }
+    },
+    {
+      "arm": "dual",
+      "matrix": {
+        "cases": 16,
+        "published": 16,
+        "routeFailures": 0,
+        "wrongCitations": 0,
+        "tracesWithPrivateData": 0,
+        "toolReads": 9,
+        "privateToolReads": 5,
+        "totals": {
+          "calls": 57,
+          "dataBytes": 26679,
+          "promptAndDataBytes": 109716,
+          "recordIdCalls": 0,
+          "scopeViolations": 0,
+          "roleViolations": 0,
+          "deniedCategoryFlags": 0,
+          "requiredMarkers": 144,
+          "missingMarkers": 0
+        },
+        "roles": {
+          "strategy": {
+            "calls": 13,
+            "dataBytes": 3341,
+            "promptAndDataBytes": 17550,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 18,
+            "missingMarkers": 0
+          },
+          "dialogue": {
+            "calls": 16,
+            "dataBytes": 12096,
+            "promptAndDataBytes": 50504,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 68,
+            "missingMarkers": 0
+          },
+          "review": {
+            "calls": 20,
+            "dataBytes": 8104,
+            "promptAndDataBytes": 26924,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 34,
+            "missingMarkers": 0
+          },
+          "resource": {
+            "calls": 4,
+            "dataBytes": 672,
+            "promptAndDataBytes": 3208,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 8,
+            "missingMarkers": 0
+          },
+          "revision": {
+            "calls": 4,
+            "dataBytes": 2466,
+            "promptAndDataBytes": 11530,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 16,
+            "missingMarkers": 0
+          }
+        },
+        "profiles": {
+          "current": {
+            "calls": 13,
+            "dataBytes": 4918,
+            "promptAndDataBytes": 24311,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 16,
+            "missingMarkers": 0
+          },
+          "memory": {
+            "calls": 14,
+            "dataBytes": 5772,
+            "promptAndDataBytes": 26258,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 28,
+            "missingMarkers": 0
+          },
+          "withFeedback": {
+            "calls": 15,
+            "dataBytes": 6407,
+            "promptAndDataBytes": 27986,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 35,
+            "missingMarkers": 0
+          },
+          "full": {
+            "calls": 15,
+            "dataBytes": 9582,
+            "promptAndDataBytes": 31161,
+            "recordIdCalls": 0,
+            "scopeViolations": 0,
+            "roleViolations": 0,
+            "deniedCategoryFlags": 0,
+            "requiredMarkers": 65,
+            "missingMarkers": 0
+          }
+        }
+      },
+      "tools": {
+        "cases": 40,
+        "expectedGranted": 8,
+        "unexpectedGranted": 0,
+        "unexpectedDenied": 0
+      },
+      "challenges": {
+        "retrievalTagInTrace": false,
+        "retrievalTagInPrompt": false,
+        "retrievalTagInResult": false,
+        "validSourceLost": false,
+        "untypedFieldsToModel": 0,
+        "extraToolMetadataReturned": false,
+        "wrongMemoryKindReturned": false,
+        "modelCallsWithPreferenceDespiteDeniedRead": 0,
+        "toolReadsAfterRevocation": 0,
+        "returnedAfterRevocation": 0,
+        "dispatchesAfterRevocation": 0,
+        "legacyDraftReleased": false,
+        "invalidSourceAccepted": false,
+        "unknownToolArgsAccepted": false,
+        "forgedEvidenceForwarded": false,
+        "unexpectedReads": 0,
+        "invalidActionPublished": false
+      }
+    }
+  ]
+}

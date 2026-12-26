@@ -1,0 +1,103 @@
+--progress is a global compose flag, better use `docker compose --progress xx build ...
+ Image havenmind_persistent:local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 531B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.v3
+#2 transferring dockerfile: 1.19kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:24-alpine
+#3 DONE 0.1s
+
+#4 [deps 1/4] FROM docker.io/library/node:24-alpine@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+#4 resolve docker.io/library/node:24-alpine@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 37.41kB 0.0s done
+#5 DONE 0.0s
+
+#6 [deps 2/4] WORKDIR /srv
+#6 CACHED
+
+#7 [deps 3/4] COPY package.json package-lock.json ./
+#7 CACHED
+
+#8 [deps 4/4] RUN npm ci --no-audit --no-fund --fetch-retries=3
+#8 CACHED
+
+#9 [app 1/9] COPY app/ ./app/
+#9 CACHED
+
+#10 [app 2/9] COPY server/ ./server/
+#10 DONE 0.1s
+
+#11 [app 3/9] COPY content/ ./content/
+#11 DONE 0.1s
+
+#12 [app 4/9] COPY scripts/cache-check.ts scripts/setup.ts scripts/index.ts scripts/mcp.ts ./scripts/
+#12 DONE 0.1s
+
+#13 [app 5/9] COPY assets/encoder/ ./assets/encoder/
+#13 DONE 0.1s
+
+#14 [app 6/9] COPY knowledge/v3/cards.json ./knowledge/v3/
+#14 DONE 0.1s
+
+#15 [app 7/9] COPY next.config.ts tsconfig.json ./
+#15 DONE 0.2s
+
+#16 [app 8/9] RUN test ! -e app/main.py && test ! -e app/__init__.py && test ! -e knowledge/v3/originals && test ! -e .env.local && test ! -e .runtime.env
+#16 DONE 0.4s
+
+#17 [app 9/9] RUN npm run build && chown -R node:node .next
+#17 0.583 
+#17 0.583 > havenmind@3.2.0 build
+#17 0.583 > next build --webpack
+#17 0.583 
+#17 1.147 ▲ Next.js 16.5.1 (webpack)
+#17 1.287 ✓ Running next.config.ts took 142ms
+#17 1.310 
+#17 1.346   Creating an optimized production build ...
+#17 14.21 ✓ Compiled successfully in 10.0s
+#17 14.21   Running TypeScript ...
+#17 22.85   Finished TypeScript in 8.6s ...
+#17 22.85   Collecting page data using 6 workers ...
+#17 25.64   Generating static pages using 6 workers (0/4) ...
+#17 26.02   Generating static pages using 6 workers (1/4) 
+#17 26.02   Generating static pages using 6 workers (2/4) 
+#17 26.02   Generating static pages using 6 workers (3/4) 
+#17 26.02 ✓ Generating static pages using 6 workers (4/4) in 378ms
+#17 26.97   Finalizing page optimization ...
+#17 26.97   Collecting build traces ...
+#17 29.57 
+#17 29.57 Route (app)
+#17 29.57 ┌ ○ /
+#17 29.57 ├ ○ /_not-found
+#17 29.57 ├ ƒ /api/[...path]
+#17 29.57 └ ○ /inbox
+#17 29.57 
+#17 29.57 
+#17 29.57 ○  (Static)   prerendered as static content
+#17 29.57 ƒ  (Dynamic)  server-rendered on demand
+#17 29.57 
+#17 DONE 29.8s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 2.6s done
+#18 exporting manifest sha256:09e4470fedb567c9a97a88c05fc48b8cc8ea10020ea3b2b8cb65d696ee7e150d 0.0s done
+#18 exporting config sha256:0f184009ba0f37ec30c8c3163c6ec2ed673575953aa7fb480c16ed6a9a45e4a0 0.0s done
+#18 exporting attestation manifest sha256:c7c565a6c44e9c7c5f1864ae16b5f5ef8de205031e658b684dad87796e16efa4
+#18 exporting attestation manifest sha256:c7c565a6c44e9c7c5f1864ae16b5f5ef8de205031e658b684dad87796e16efa4 0.0s done
+#18 exporting manifest list sha256:b1d6f0797eb8b52f23df760cc7cc1b62d3dec79a33124dd3f6cdb152932c4a10 0.0s done
+#18 naming to docker.io/library/havenmind_persistent:local done
+#18 unpacking to docker.io/library/havenmind_persistent:local
+#18 unpacking to docker.io/library/havenmind_persistent:local 0.9s done
+#18 DONE 3.8s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.0s
+ Image havenmind_persistent:local Built 

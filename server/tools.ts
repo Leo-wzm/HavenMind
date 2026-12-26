@@ -43,6 +43,8 @@ export async function invoke<N extends keyof typeof registry>(
   await scope.trace?.('tool', { id, name, role })
   let status = 'failed'
   try {
+    // A trace write is asynchronous. Permissions may have changed while it was pending.
+    await scope.check?.()
     let value: unknown
     if ('query' in input) {
       const rows = await (scope.search ?? retrieve)(mask(input.query))
@@ -53,29 +55,62 @@ export async function invoke<N extends keyof typeof registry>(
         )
       )
         throw Error('INVALID_SOURCES')
-      value = rows
+      // Neither tool-specific metadata nor arbitrary fields may enter events or a response.
+      value = rows.map(
+        ({
+          id,
+          doc,
+          title,
+          source,
+          url,
+          text,
+          sha256,
+          mode,
+          cache,
+          revision,
+          fetched,
+          rank,
+          facet,
+        }) => ({
+          id,
+          doc,
+          title,
+          source,
+          url,
+          text,
+          sha256,
+          mode: ['hybrid', 'bm25', 'bm25_fallback'].includes(mode) ? mode : 'unknown',
+          ...(cache && ['hit', 'miss', 'bypass'].includes(cache) ? { cache } : {}),
+          ...(revision ? { revision } : {}),
+          ...(fetched ? { fetched } : {}),
+          ...(Number.isFinite(rank) ? { rank } : {}),
+          ...(facet === true ? { facet: true } : {}),
+        }),
+      )
     } else if (name === 'care_status' && scope.care) {
+      // Only the trusted local receipt reducer can supply this output.
       value = z
-        .enum([
-          'draft',
-          'queued',
-          'simulated',
-          'demo_acknowledged',
-          'demo_closed',
-          'failed',
-          'withdrawn',
-          'none',
-        ])
+        .string()
+        .min(1)
+        .max(240)
         .parse(await scope.care())
     } else if (name === 'feedback' || name === 'preferences') {
-      const items = name === 'feedback' ? scope.feedback : scope.preferences
-      if (!items?.length) throw Error('DENIED')
-      value = items.slice(0, 3).map((r) => ({ ...r, text: mask(r.text).slice(0, 175) }))
+      const valid =
+        name === 'feedback'
+          ? scope.feedback
+              ?.filter((row) => row.text.length <= 600)
+              .map(({ id, text, value }) => ({ id, text: mask(text), value }))
+          : scope.preferences
+              ?.filter((row) => row.kind === 'preference' && row.text.length <= 240)
+              .map(({ id, text, kind }) => ({ id, text: mask(text), kind }))
+      if (!valid?.length) throw Error('DENIED')
+      value = valid.slice(0, 3)
     } else throw Error('DENIED')
     await scope.check?.()
     status = 'done'
     return value as never
   } finally {
     await scope.trace?.('tool_result', { id, name, role, status, ms: Date.now() - start })
+    if (status === 'done') await scope.check?.()
   }
 }

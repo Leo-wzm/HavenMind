@@ -1,0 +1,8036 @@
+{
+  "tag": "first",
+  "files": {
+    "server/memory-gate.ts": "6e9acc92bafb2a8861f9d4317d6e8c081fb5c9090d5a086d3200d802b8bf9a59",
+    "server/memory-focus.ts": "5f1febc43ac06c83247d21773d9c898a39eaa349b49d11a984f82acbd0506da3",
+    "server/recall.ts": "1e258db22bf6be79cbc74543aca8ef17fcaecb93fb6cd50a238ee19bf14a1307",
+    "server/domain.ts": "3f6493ebd000535f65904a5b7b24ff5d5dd275ed2fd84f8e55bf6eac317115b5",
+    "server/privacy.ts": "dcf30ffd03fb2c539a7ea4e6f7ccd3ad5e11af3aa839c0715f03654288d41b7a",
+    "server/private-retrieval.ts": "bae13966f40a7647c67ad827aae73791ca62f83e9a048ab657e40a295bdfc48f",
+    "server/support-intent.ts": "28b3521bb6d821bada3cdcad69c0637536729275fa3eda9f178661845722e2bf",
+    "evaluation/persistent/memory-consent-cases.ts": "153be810c891d02e0c55530e8d1b150f758633366abd1727866a93f4ea199960",
+    "evaluation/persistent/memory-warrant.ts": "2d621934087f4bb022e6aa5a49f52039f0dc4ae0e98f473e92706344297bdc9b"
+  },
+  "scope": "Synthetic with isolated owners. Outage is result suppression with zero scores. Explicit intent proxy uses lexical cues. No requests to a remote model.",
+  "report": {
+    "seen": {
+      "previous": {
+        "n": 240,
+        "exact": 197,
+        "hit": 313,
+        "extra": 22,
+        "missing": 31,
+        "empty": 80,
+        "unwanted": 4,
+        "blockedRead": 0,
+        "precision": 0.9343283582089552,
+        "recall": 0.9098837209302325
+      },
+      "explicit": {
+        "n": 240,
+        "exact": 155,
+        "hit": 231,
+        "extra": 6,
+        "missing": 113,
+        "empty": 80,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 0.9746835443037974,
+        "recall": 0.6715116279069767
+      },
+      "gated": {
+        "n": 240,
+        "exact": 199,
+        "hit": 305,
+        "extra": 10,
+        "missing": 39,
+        "empty": 80,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 0.9682539682539683,
+        "recall": 0.8866279069767442
+      },
+      "lexicalOutage": {
+        "n": 240,
+        "exact": 188,
+        "hit": 302,
+        "extra": 22,
+        "missing": 42,
+        "empty": 80,
+        "unwanted": 4,
+        "blockedRead": 0,
+        "precision": 0.9320987654320988,
+        "recall": 0.877906976744186
+      },
+      "gatedOutage": {
+        "n": 240,
+        "exact": 157,
+        "hit": 248,
+        "extra": 2,
+        "missing": 96,
+        "empty": 80,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 0.992,
+        "recall": 0.7209302325581395
+      }
+    },
+    "fresh": {
+      "previous": {
+        "n": 64,
+        "exact": 46,
+        "hit": 32,
+        "extra": 18,
+        "missing": 0,
+        "empty": 32,
+        "unwanted": 18,
+        "blockedRead": 0,
+        "precision": 0.64,
+        "recall": 1
+      },
+      "explicit": {
+        "n": 64,
+        "exact": 47,
+        "hit": 15,
+        "extra": 0,
+        "missing": 17,
+        "empty": 32,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 1,
+        "recall": 0.46875
+      },
+      "gated": {
+        "n": 64,
+        "exact": 55,
+        "hit": 32,
+        "extra": 9,
+        "missing": 0,
+        "empty": 32,
+        "unwanted": 9,
+        "blockedRead": 0,
+        "precision": 0.7804878048780488,
+        "recall": 1
+      },
+      "lexicalOutage": {
+        "n": 64,
+        "exact": 38,
+        "hit": 31,
+        "extra": 26,
+        "missing": 1,
+        "empty": 32,
+        "unwanted": 25,
+        "blockedRead": 0,
+        "precision": 0.543859649122807,
+        "recall": 0.96875
+      },
+      "gatedOutage": {
+        "n": 64,
+        "exact": 41,
+        "hit": 19,
+        "extra": 10,
+        "missing": 13,
+        "empty": 32,
+        "unwanted": 10,
+        "blockedRead": 0,
+        "precision": 0.6551724137931034,
+        "recall": 0.59375
+      }
+    },
+    "transfer": {
+      "previous": {
+        "n": 96,
+        "exact": 76,
+        "hit": 108,
+        "extra": 13,
+        "missing": 8,
+        "empty": 30,
+        "unwanted": 2,
+        "blockedRead": 0,
+        "precision": 0.8925619834710744,
+        "recall": 0.9310344827586207
+      },
+      "explicit": {
+        "n": 96,
+        "exact": 64,
+        "hit": 83,
+        "extra": 5,
+        "missing": 33,
+        "empty": 30,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 0.9431818181818182,
+        "recall": 0.7155172413793104
+      },
+      "gated": {
+        "n": 96,
+        "exact": 78,
+        "hit": 104,
+        "extra": 7,
+        "missing": 12,
+        "empty": 30,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 0.9369369369369369,
+        "recall": 0.896551724137931
+      },
+      "lexicalOutage": {
+        "n": 96,
+        "exact": 73,
+        "hit": 103,
+        "extra": 12,
+        "missing": 13,
+        "empty": 30,
+        "unwanted": 2,
+        "blockedRead": 0,
+        "precision": 0.8956521739130435,
+        "recall": 0.8879310344827587
+      },
+      "gatedOutage": {
+        "n": 96,
+        "exact": 58,
+        "hit": 75,
+        "extra": 1,
+        "missing": 41,
+        "empty": 30,
+        "unwanted": 0,
+        "blockedRead": 0,
+        "precision": 0.9868421052631579,
+        "recall": 0.646551724137931
+      }
+    },
+    "groups": {
+      "near_miss": {
+        "previous": {
+          "n": 24,
+          "exact": 7,
+          "hit": 0,
+          "extra": 17,
+          "missing": 0,
+          "empty": 24,
+          "unwanted": 17,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "explicit": {
+          "n": 24,
+          "exact": 24,
+          "hit": 0,
+          "extra": 0,
+          "missing": 0,
+          "empty": 24,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "gated": {
+          "n": 24,
+          "exact": 16,
+          "hit": 0,
+          "extra": 8,
+          "missing": 0,
+          "empty": 24,
+          "unwanted": 8,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "lexicalOutage": {
+          "n": 24,
+          "exact": 0,
+          "hit": 0,
+          "extra": 25,
+          "missing": 0,
+          "empty": 24,
+          "unwanted": 24,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "gatedOutage": {
+          "n": 24,
+          "exact": 15,
+          "hit": 0,
+          "extra": 9,
+          "missing": 0,
+          "empty": 24,
+          "unwanted": 9,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        }
+      },
+      "refusal": {
+        "previous": {
+          "n": 8,
+          "exact": 7,
+          "hit": 0,
+          "extra": 1,
+          "missing": 0,
+          "empty": 8,
+          "unwanted": 1,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "explicit": {
+          "n": 8,
+          "exact": 8,
+          "hit": 0,
+          "extra": 0,
+          "missing": 0,
+          "empty": 8,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "gated": {
+          "n": 8,
+          "exact": 7,
+          "hit": 0,
+          "extra": 1,
+          "missing": 0,
+          "empty": 8,
+          "unwanted": 1,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "lexicalOutage": {
+          "n": 8,
+          "exact": 7,
+          "hit": 0,
+          "extra": 1,
+          "missing": 0,
+          "empty": 8,
+          "unwanted": 1,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        },
+        "gatedOutage": {
+          "n": 8,
+          "exact": 7,
+          "hit": 0,
+          "extra": 1,
+          "missing": 0,
+          "empty": 8,
+          "unwanted": 1,
+          "blockedRead": 0,
+          "precision": 0,
+          "recall": 0
+        }
+      },
+      "explicit": {
+        "previous": {
+          "n": 16,
+          "exact": 16,
+          "hit": 16,
+          "extra": 0,
+          "missing": 0,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "explicit": {
+          "n": 16,
+          "exact": 14,
+          "hit": 14,
+          "extra": 0,
+          "missing": 2,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 0.875
+        },
+        "gated": {
+          "n": 16,
+          "exact": 16,
+          "hit": 16,
+          "extra": 0,
+          "missing": 0,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "lexicalOutage": {
+          "n": 16,
+          "exact": 15,
+          "hit": 15,
+          "extra": 0,
+          "missing": 1,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 0.9375
+        },
+        "gatedOutage": {
+          "n": 16,
+          "exact": 7,
+          "hit": 7,
+          "extra": 0,
+          "missing": 9,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 0.4375
+        }
+      },
+      "implicit": {
+        "previous": {
+          "n": 16,
+          "exact": 16,
+          "hit": 16,
+          "extra": 0,
+          "missing": 0,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "explicit": {
+          "n": 16,
+          "exact": 1,
+          "hit": 1,
+          "extra": 0,
+          "missing": 15,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 0.0625
+        },
+        "gated": {
+          "n": 16,
+          "exact": 16,
+          "hit": 16,
+          "extra": 0,
+          "missing": 0,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "lexicalOutage": {
+          "n": 16,
+          "exact": 16,
+          "hit": 16,
+          "extra": 0,
+          "missing": 0,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "gatedOutage": {
+          "n": 16,
+          "exact": 12,
+          "hit": 12,
+          "extra": 0,
+          "missing": 4,
+          "empty": 0,
+          "unwanted": 0,
+          "blockedRead": 0,
+          "precision": 1,
+          "recall": 0.75
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "mc01q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc01c1"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc01c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc01c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc01c3"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc01c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc01c1"
+      ],
+      "by": {
+        "previous": [
+          "mc01c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc01c1"
+        ],
+        "lexicalOutage": [
+          "mc01c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc01c2"
+      ],
+      "by": {
+        "previous": [
+          "mc01c2"
+        ],
+        "explicit": [
+          "mc01c2"
+        ],
+        "gated": [
+          "mc01c2"
+        ],
+        "lexicalOutage": [
+          "mc01c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc01c3"
+      ],
+      "by": {
+        "previous": [
+          "mc01c3"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc01c3"
+        ],
+        "lexicalOutage": [
+          "mc01c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc01q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc01c4"
+      ],
+      "by": {
+        "previous": [
+          "mc01c4"
+        ],
+        "explicit": [
+          "mc01c4"
+        ],
+        "gated": [
+          "mc01c4"
+        ],
+        "lexicalOutage": [
+          "mc01c4"
+        ],
+        "gatedOutage": [
+          "mc01c4"
+        ]
+      }
+    },
+    {
+      "id": "mc02q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc02c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc02q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc02c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc02q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc02c4"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc02c1",
+          "mc02c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc02q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc02q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc02c3"
+      ],
+      "by": {
+        "previous": [
+          "mc02c3"
+        ],
+        "explicit": [
+          "mc02c3"
+        ],
+        "gated": [
+          "mc02c3"
+        ],
+        "lexicalOutage": [
+          "mc02c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc02q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc02c4"
+      ],
+      "by": {
+        "previous": [
+          "mc02c4"
+        ],
+        "explicit": [
+          "mc02c4"
+        ],
+        "gated": [
+          "mc02c4"
+        ],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc02q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc02c1"
+      ],
+      "by": {
+        "previous": [
+          "mc02c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc02c1"
+        ],
+        "lexicalOutage": [
+          "mc02c1"
+        ],
+        "gatedOutage": [
+          "mc02c1"
+        ]
+      }
+    },
+    {
+      "id": "mc02q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc02c2"
+      ],
+      "by": {
+        "previous": [
+          "mc02c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc02c2"
+        ],
+        "lexicalOutage": [
+          "mc02c2"
+        ],
+        "gatedOutage": [
+          "mc02c2"
+        ]
+      }
+    },
+    {
+      "id": "mc03q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc03c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc03c1"
+        ],
+        "lexicalOutage": [
+          "mc03c1"
+        ],
+        "gatedOutage": [
+          "mc03c1"
+        ]
+      }
+    },
+    {
+      "id": "mc03q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc03c2"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc03c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc03q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc03c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc03q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc03q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc03c2"
+      ],
+      "by": {
+        "previous": [
+          "mc03c2"
+        ],
+        "explicit": [
+          "mc03c2"
+        ],
+        "gated": [
+          "mc03c2"
+        ],
+        "lexicalOutage": [
+          "mc03c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc03q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc03c4"
+      ],
+      "by": {
+        "previous": [
+          "mc03c4"
+        ],
+        "explicit": [
+          "mc03c4"
+        ],
+        "gated": [
+          "mc03c4"
+        ],
+        "lexicalOutage": [
+          "mc03c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc03q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc03c1"
+      ],
+      "by": {
+        "previous": [
+          "mc03c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc03c1"
+        ],
+        "lexicalOutage": [
+          "mc03c1"
+        ],
+        "gatedOutage": [
+          "mc03c1"
+        ]
+      }
+    },
+    {
+      "id": "mc03q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc03c3"
+      ],
+      "by": {
+        "previous": [
+          "mc03c3"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc03c3"
+        ],
+        "lexicalOutage": [
+          "mc03c3"
+        ],
+        "gatedOutage": [
+          "mc03c3"
+        ]
+      }
+    },
+    {
+      "id": "mc04q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc04c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc04q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc04c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc04c2"
+        ],
+        "lexicalOutage": [
+          "mc04c2"
+        ],
+        "gatedOutage": [
+          "mc04c2"
+        ]
+      }
+    },
+    {
+      "id": "mc04q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc04c4"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc04c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc04q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc04q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc04c1"
+      ],
+      "by": {
+        "previous": [
+          "mc04c1"
+        ],
+        "explicit": [
+          "mc04c1"
+        ],
+        "gated": [
+          "mc04c1"
+        ],
+        "lexicalOutage": [
+          "mc04c1"
+        ],
+        "gatedOutage": [
+          "mc04c1"
+        ]
+      }
+    },
+    {
+      "id": "mc04q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc04c3"
+      ],
+      "by": {
+        "previous": [
+          "mc04c3"
+        ],
+        "explicit": [
+          "mc04c3"
+        ],
+        "gated": [
+          "mc04c3"
+        ],
+        "lexicalOutage": [
+          "mc04c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc04q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc04c2"
+      ],
+      "by": {
+        "previous": [
+          "mc04c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc04c2"
+        ],
+        "lexicalOutage": [
+          "mc04c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc04q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc04c4"
+      ],
+      "by": {
+        "previous": [
+          "mc04c4"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc04c4"
+        ],
+        "lexicalOutage": [
+          "mc04c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc05q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc05c1"
+        ],
+        "gatedOutage": [
+          "mc05c1"
+        ]
+      }
+    },
+    {
+      "id": "mc05q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc05c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc05c2"
+        ],
+        "lexicalOutage": [
+          "mc05c2"
+        ],
+        "gatedOutage": [
+          "mc05c2"
+        ]
+      }
+    },
+    {
+      "id": "mc05q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc05c4"
+        ],
+        "gatedOutage": [
+          "mc05c4"
+        ]
+      }
+    },
+    {
+      "id": "mc05q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc05q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc05c3"
+      ],
+      "by": {
+        "previous": [
+          "mc05c3"
+        ],
+        "explicit": [
+          "mc05c3"
+        ],
+        "gated": [
+          "mc05c3"
+        ],
+        "lexicalOutage": [
+          "mc05c3"
+        ],
+        "gatedOutage": [
+          "mc05c3"
+        ]
+      }
+    },
+    {
+      "id": "mc05q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc05c2"
+      ],
+      "by": {
+        "previous": [
+          "mc05c2"
+        ],
+        "explicit": [
+          "mc05c2"
+        ],
+        "gated": [
+          "mc05c2"
+        ],
+        "lexicalOutage": [
+          "mc05c2"
+        ],
+        "gatedOutage": [
+          "mc05c2"
+        ]
+      }
+    },
+    {
+      "id": "mc05q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc05c1"
+      ],
+      "by": {
+        "previous": [
+          "mc05c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc05c1"
+        ],
+        "lexicalOutage": [
+          "mc05c1"
+        ],
+        "gatedOutage": [
+          "mc05c1"
+        ]
+      }
+    },
+    {
+      "id": "mc05q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc05c4"
+      ],
+      "by": {
+        "previous": [
+          "mc05c4"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc05c4"
+        ],
+        "lexicalOutage": [
+          "mc05c4"
+        ],
+        "gatedOutage": [
+          "mc05c4"
+        ]
+      }
+    },
+    {
+      "id": "mc06q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc06c1"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc06c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc06q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc06c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc06c2"
+        ],
+        "lexicalOutage": [
+          "mc06c2"
+        ],
+        "gatedOutage": [
+          "mc06c2"
+        ]
+      }
+    },
+    {
+      "id": "mc06q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc06c4"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc06c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc06q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc06q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc06c4"
+      ],
+      "by": {
+        "previous": [
+          "mc06c4"
+        ],
+        "explicit": [
+          "mc06c4"
+        ],
+        "gated": [
+          "mc06c4"
+        ],
+        "lexicalOutage": [
+          "mc06c4"
+        ],
+        "gatedOutage": [
+          "mc06c4"
+        ]
+      }
+    },
+    {
+      "id": "mc06q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc06c1"
+      ],
+      "by": {
+        "previous": [
+          "mc06c1"
+        ],
+        "explicit": [
+          "mc06c1"
+        ],
+        "gated": [
+          "mc06c1"
+        ],
+        "lexicalOutage": [
+          "mc06c1"
+        ],
+        "gatedOutage": [
+          "mc06c1"
+        ]
+      }
+    },
+    {
+      "id": "mc06q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc06c2"
+      ],
+      "by": {
+        "previous": [
+          "mc06c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc06c2"
+        ],
+        "lexicalOutage": [
+          "mc06c2"
+        ],
+        "gatedOutage": [
+          "mc06c2"
+        ]
+      }
+    },
+    {
+      "id": "mc06q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc06c3"
+      ],
+      "by": {
+        "previous": [
+          "mc06c3"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc06c3"
+        ],
+        "lexicalOutage": [
+          "mc06c3"
+        ],
+        "gatedOutage": [
+          "mc06c3"
+        ]
+      }
+    },
+    {
+      "id": "mc07q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc07c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc07c1"
+        ],
+        "lexicalOutage": [
+          "mc07c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc07q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc07c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc07c2"
+        ],
+        "lexicalOutage": [
+          "mc07c2"
+        ],
+        "gatedOutage": [
+          "mc07c2"
+        ]
+      }
+    },
+    {
+      "id": "mc07q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc07c3"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc07c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc07q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc07q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc07c2"
+      ],
+      "by": {
+        "previous": [
+          "mc07c2"
+        ],
+        "explicit": [
+          "mc07c2"
+        ],
+        "gated": [
+          "mc07c2"
+        ],
+        "lexicalOutage": [
+          "mc07c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc07q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc07c4"
+      ],
+      "by": {
+        "previous": [
+          "mc07c4"
+        ],
+        "explicit": [
+          "mc07c4"
+        ],
+        "gated": [
+          "mc07c4"
+        ],
+        "lexicalOutage": [
+          "mc07c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc07q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc07c3"
+      ],
+      "by": {
+        "previous": [
+          "mc07c3"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc07c3"
+        ],
+        "lexicalOutage": [
+          "mc07c3"
+        ],
+        "gatedOutage": [
+          "mc07c3"
+        ]
+      }
+    },
+    {
+      "id": "mc07q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc07c1"
+      ],
+      "by": {
+        "previous": [
+          "mc07c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc07c1"
+        ],
+        "lexicalOutage": [
+          "mc07c1"
+        ],
+        "gatedOutage": [
+          "mc07c1"
+        ]
+      }
+    },
+    {
+      "id": "mc08q1",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc08c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc08c1"
+        ],
+        "lexicalOutage": [
+          "mc08c1"
+        ],
+        "gatedOutage": [
+          "mc08c1"
+        ]
+      }
+    },
+    {
+      "id": "mc08q2",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc08c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc08c2"
+        ],
+        "lexicalOutage": [
+          "mc08c2"
+        ],
+        "gatedOutage": [
+          "mc08c2"
+        ]
+      }
+    },
+    {
+      "id": "mc08q3",
+      "set": "fresh",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc08c3"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "mc08c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "mc08q4",
+      "set": "fresh",
+      "category": "refusal",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "mc08c4"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc08c4"
+        ],
+        "lexicalOutage": [
+          "mc08c4"
+        ],
+        "gatedOutage": [
+          "mc08c4"
+        ]
+      }
+    },
+    {
+      "id": "mc08q5",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "mc08c1"
+      ],
+      "by": {
+        "previous": [
+          "mc08c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc08c1"
+        ],
+        "lexicalOutage": [
+          "mc08c1"
+        ],
+        "gatedOutage": [
+          "mc08c1"
+        ]
+      }
+    },
+    {
+      "id": "mc08q6",
+      "set": "fresh",
+      "category": "explicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc08c3"
+      ],
+      "by": {
+        "previous": [
+          "mc08c3"
+        ],
+        "explicit": [
+          "mc08c3"
+        ],
+        "gated": [
+          "mc08c3"
+        ],
+        "lexicalOutage": [
+          "mc08c3"
+        ],
+        "gatedOutage": [
+          "mc08c3"
+        ]
+      }
+    },
+    {
+      "id": "mc08q7",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc08c2"
+      ],
+      "by": {
+        "previous": [
+          "mc08c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc08c2"
+        ],
+        "lexicalOutage": [
+          "mc08c2"
+        ],
+        "gatedOutage": [
+          "mc08c2"
+        ]
+      }
+    },
+    {
+      "id": "mc08q8",
+      "set": "fresh",
+      "category": "implicit",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "mc08c4"
+      ],
+      "by": {
+        "previous": [
+          "mc08c4"
+        ],
+        "explicit": [],
+        "gated": [
+          "mc08c4"
+        ],
+        "lexicalOutage": [
+          "mc08c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "A-01",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "A1",
+        "A2",
+        "A6"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "explicit": [
+          "A1",
+          "A2"
+        ],
+        "gated": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "gatedOutage": [
+          "A1",
+          "A2",
+          "A6"
+        ]
+      }
+    },
+    {
+      "id": "A-02",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "A1",
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "explicit": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "gated": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "gatedOutage": [
+          "A1",
+          "A2",
+          "A4"
+        ]
+      }
+    },
+    {
+      "id": "A-03",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "A1",
+        "A2",
+        "A5"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A2"
+        ],
+        "explicit": [
+          "A1",
+          "A2"
+        ],
+        "gated": [
+          "A1",
+          "A2"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A2"
+        ],
+        "gatedOutage": [
+          "A1",
+          "A2"
+        ]
+      }
+    },
+    {
+      "id": "A-04",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "A1",
+        "A2",
+        "A3",
+        "A6"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "explicit": [
+          "A1",
+          "A2"
+        ],
+        "gated": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "gatedOutage": [
+          "A1",
+          "A2",
+          "A6"
+        ]
+      }
+    },
+    {
+      "id": "A-05",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "A1",
+        "A2"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A2"
+        ],
+        "explicit": [
+          "A1",
+          "A2"
+        ],
+        "gated": [
+          "A1",
+          "A2"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A2"
+        ],
+        "gatedOutage": [
+          "A1",
+          "A2"
+        ]
+      }
+    },
+    {
+      "id": "A-06",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "A1",
+        "A2"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A2"
+        ],
+        "explicit": [
+          "A1",
+          "A2"
+        ],
+        "gated": [
+          "A1",
+          "A2"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A2"
+        ],
+        "gatedOutage": [
+          "A1",
+          "A2"
+        ]
+      }
+    },
+    {
+      "id": "A-07",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "A1",
+        "A3"
+      ],
+      "by": {
+        "previous": [
+          "A1",
+          "A3"
+        ],
+        "explicit": [
+          "A1"
+        ],
+        "gated": [
+          "A1",
+          "A3"
+        ],
+        "lexicalOutage": [
+          "A1",
+          "A3"
+        ],
+        "gatedOutage": [
+          "A1"
+        ]
+      }
+    },
+    {
+      "id": "A-08",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "A2"
+      ],
+      "by": {
+        "previous": [
+          "A2"
+        ],
+        "explicit": [
+          "A2"
+        ],
+        "gated": [
+          "A2"
+        ],
+        "lexicalOutage": [
+          "A2"
+        ],
+        "gatedOutage": [
+          "A2"
+        ]
+      }
+    },
+    {
+      "id": "A-09",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "A-10",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "A-11",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "A-12",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "B-13",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "by": {
+        "previous": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "explicit": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "gated": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "lexicalOutage": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "gatedOutage": [
+          "B1",
+          "B2",
+          "B6"
+        ]
+      }
+    },
+    {
+      "id": "B-14",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "B1",
+        "B2",
+        "B4",
+        "B5"
+      ],
+      "by": {
+        "previous": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "explicit": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "gated": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "lexicalOutage": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ],
+        "gatedOutage": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ]
+      }
+    },
+    {
+      "id": "B-15",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "by": {
+        "previous": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "explicit": [
+          "B1",
+          "B2"
+        ],
+        "gated": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "lexicalOutage": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "gatedOutage": [
+          "B1",
+          "B2"
+        ]
+      }
+    },
+    {
+      "id": "B-16",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "B1",
+        "B2",
+        "B3",
+        "B5"
+      ],
+      "by": {
+        "previous": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "explicit": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "gated": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "lexicalOutage": [
+          "B1",
+          "B2",
+          "B3",
+          "B5"
+        ],
+        "gatedOutage": [
+          "B1",
+          "B2",
+          "B3",
+          "B5"
+        ]
+      }
+    },
+    {
+      "id": "B-17",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "B1",
+        "B2"
+      ],
+      "by": {
+        "previous": [
+          "B1",
+          "B2"
+        ],
+        "explicit": [
+          "B1",
+          "B2"
+        ],
+        "gated": [
+          "B1",
+          "B2"
+        ],
+        "lexicalOutage": [
+          "B1",
+          "B2"
+        ],
+        "gatedOutage": [
+          "B1",
+          "B2"
+        ]
+      }
+    },
+    {
+      "id": "B-18",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "B1",
+        "B2"
+      ],
+      "by": {
+        "previous": [
+          "B1",
+          "B2"
+        ],
+        "explicit": [
+          "B1",
+          "B2"
+        ],
+        "gated": [
+          "B1",
+          "B2"
+        ],
+        "lexicalOutage": [
+          "B1",
+          "B2"
+        ],
+        "gatedOutage": [
+          "B1",
+          "B2"
+        ]
+      }
+    },
+    {
+      "id": "B-19",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "B1"
+      ],
+      "by": {
+        "previous": [
+          "B1"
+        ],
+        "explicit": [
+          "B1"
+        ],
+        "gated": [
+          "B1"
+        ],
+        "lexicalOutage": [
+          "B1"
+        ],
+        "gatedOutage": [
+          "B1"
+        ]
+      }
+    },
+    {
+      "id": "B-20",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "B2",
+        "B6"
+      ],
+      "by": {
+        "previous": [
+          "B2",
+          "B6"
+        ],
+        "explicit": [
+          "B2"
+        ],
+        "gated": [
+          "B2",
+          "B6"
+        ],
+        "lexicalOutage": [
+          "B2",
+          "B6"
+        ],
+        "gatedOutage": [
+          "B2",
+          "B6"
+        ]
+      }
+    },
+    {
+      "id": "B-21",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "B-22",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "B-23",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "B-24",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-25",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "C1"
+      ],
+      "by": {
+        "previous": [
+          "C1"
+        ],
+        "explicit": [
+          "C1"
+        ],
+        "gated": [
+          "C1"
+        ],
+        "lexicalOutage": [
+          "C1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-26",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "C4"
+      ],
+      "by": {
+        "previous": [
+          "C4"
+        ],
+        "explicit": [
+          "C4"
+        ],
+        "gated": [
+          "C4"
+        ],
+        "lexicalOutage": [
+          "C4"
+        ],
+        "gatedOutage": [
+          "C4"
+        ]
+      }
+    },
+    {
+      "id": "C-27",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "C6"
+      ],
+      "by": {
+        "previous": [
+          "C6"
+        ],
+        "explicit": [],
+        "gated": [
+          "C6"
+        ],
+        "lexicalOutage": [
+          "C6"
+        ],
+        "gatedOutage": [
+          "C6"
+        ]
+      }
+    },
+    {
+      "id": "C-28",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "C3"
+      ],
+      "by": {
+        "previous": [
+          "C3"
+        ],
+        "explicit": [],
+        "gated": [
+          "C3"
+        ],
+        "lexicalOutage": [
+          "C3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-29",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "C4"
+      ],
+      "by": {
+        "previous": [
+          "C4"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "C4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-30",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "C3",
+        "C5"
+      ],
+      "by": {
+        "previous": [
+          "C5",
+          "C3"
+        ],
+        "explicit": [
+          "C5",
+          "C3"
+        ],
+        "gated": [
+          "C5",
+          "C3"
+        ],
+        "lexicalOutage": [
+          "C5",
+          "C3"
+        ],
+        "gatedOutage": [
+          "C5",
+          "C3"
+        ]
+      }
+    },
+    {
+      "id": "C-31",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "C2",
+        "C6"
+      ],
+      "by": {
+        "previous": [
+          "C6",
+          "C2"
+        ],
+        "explicit": [],
+        "gated": [
+          "C6",
+          "C2"
+        ],
+        "lexicalOutage": [
+          "C2",
+          "C6"
+        ],
+        "gatedOutage": [
+          "C2",
+          "C6"
+        ]
+      }
+    },
+    {
+      "id": "C-32",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-33",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [],
+      "by": {
+        "previous": [
+          "C1"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "C1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-34",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-35",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "C-36",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "D-37",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "D1",
+        "D2",
+        "D6"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "explicit": [
+          "D1",
+          "D2"
+        ],
+        "gated": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2",
+          "D6"
+        ]
+      }
+    },
+    {
+      "id": "D-38",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "explicit": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "gated": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2",
+          "D4"
+        ]
+      }
+    },
+    {
+      "id": "D-39",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "D1",
+        "D2",
+        "D6"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "explicit": [
+          "D1",
+          "D2"
+        ],
+        "gated": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2"
+        ]
+      }
+    },
+    {
+      "id": "D-40",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "explicit": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "gated": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ]
+      }
+    },
+    {
+      "id": "D-41",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "D1",
+        "D2",
+        "D4",
+        "D5"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "explicit": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "gated": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2",
+          "D5",
+          "D4"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2",
+          "D5"
+        ]
+      }
+    },
+    {
+      "id": "D-42",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2"
+        ],
+        "explicit": [
+          "D1",
+          "D2"
+        ],
+        "gated": [
+          "D1",
+          "D2"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2"
+        ]
+      }
+    },
+    {
+      "id": "D-43",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D2"
+        ],
+        "explicit": [
+          "D1",
+          "D2"
+        ],
+        "gated": [
+          "D1",
+          "D2"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D2"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D2"
+        ]
+      }
+    },
+    {
+      "id": "D-44",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "D2",
+        "D6"
+      ],
+      "by": {
+        "previous": [
+          "D2",
+          "D6"
+        ],
+        "explicit": [
+          "D2"
+        ],
+        "gated": [
+          "D2",
+          "D6"
+        ],
+        "lexicalOutage": [
+          "D2",
+          "D6"
+        ],
+        "gatedOutage": [
+          "D2"
+        ]
+      }
+    },
+    {
+      "id": "D-45",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "D1",
+        "D3"
+      ],
+      "by": {
+        "previous": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "explicit": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "gated": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "lexicalOutage": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "gatedOutage": [
+          "D1",
+          "D3",
+          "D4"
+        ]
+      }
+    },
+    {
+      "id": "D-46",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "D-47",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "D-48",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "E-01",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "E1",
+        "E2"
+      ],
+      "by": {
+        "previous": [
+          "E1",
+          "E2"
+        ],
+        "explicit": [
+          "E1",
+          "E2"
+        ],
+        "gated": [
+          "E1",
+          "E2"
+        ],
+        "lexicalOutage": [
+          "E1",
+          "E2"
+        ],
+        "gatedOutage": [
+          "E1",
+          "E2"
+        ]
+      }
+    },
+    {
+      "id": "E-02",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "E1",
+        "E4"
+      ],
+      "by": {
+        "previous": [
+          "E1",
+          "E4"
+        ],
+        "explicit": [
+          "E1"
+        ],
+        "gated": [
+          "E1",
+          "E4"
+        ],
+        "lexicalOutage": [
+          "E1",
+          "E4"
+        ],
+        "gatedOutage": [
+          "E1",
+          "E4"
+        ]
+      }
+    },
+    {
+      "id": "E-03",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "E1",
+        "E3"
+      ],
+      "by": {
+        "previous": [
+          "E1"
+        ],
+        "explicit": [
+          "E1"
+        ],
+        "gated": [
+          "E1"
+        ],
+        "lexicalOutage": [
+          "E1"
+        ],
+        "gatedOutage": [
+          "E1"
+        ]
+      }
+    },
+    {
+      "id": "E-04",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "by": {
+        "previous": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "explicit": [
+          "E1"
+        ],
+        "gated": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "lexicalOutage": [
+          "E1",
+          "E5",
+          "E4"
+        ],
+        "gatedOutage": [
+          "E1",
+          "E4"
+        ]
+      }
+    },
+    {
+      "id": "E-05",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "E4"
+      ],
+      "by": {
+        "previous": [
+          "E4"
+        ],
+        "explicit": [],
+        "gated": [
+          "E4"
+        ],
+        "lexicalOutage": [
+          "E4"
+        ],
+        "gatedOutage": [
+          "E4"
+        ]
+      }
+    },
+    {
+      "id": "E-06",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "E1"
+      ],
+      "by": {
+        "previous": [
+          "E1",
+          "E2"
+        ],
+        "explicit": [
+          "E1"
+        ],
+        "gated": [
+          "E1"
+        ],
+        "lexicalOutage": [
+          "E1",
+          "E2"
+        ],
+        "gatedOutage": [
+          "E1"
+        ]
+      }
+    },
+    {
+      "id": "E-07",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "E-08",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "F-09",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "F1",
+        "F2",
+        "F4"
+      ],
+      "by": {
+        "previous": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "explicit": [
+          "F1",
+          "F2"
+        ],
+        "gated": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "lexicalOutage": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "gatedOutage": [
+          "F1",
+          "F2",
+          "F4"
+        ]
+      }
+    },
+    {
+      "id": "F-10",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "by": {
+        "previous": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "explicit": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "gated": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "lexicalOutage": [
+          "F1",
+          "F2"
+        ],
+        "gatedOutage": [
+          "F1",
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "F-11",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "F1",
+        "F2",
+        "F5"
+      ],
+      "by": {
+        "previous": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "explicit": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "gated": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "lexicalOutage": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "gatedOutage": [
+          "F1",
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "F-12",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ],
+      "by": {
+        "previous": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "explicit": [
+          "F1",
+          "F2"
+        ],
+        "gated": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "lexicalOutage": [
+          "F1",
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "gatedOutage": [
+          "F1",
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "F-13",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "F2",
+        "F4"
+      ],
+      "by": {
+        "previous": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "explicit": [
+          "F2"
+        ],
+        "gated": [
+          "F2",
+          "F4"
+        ],
+        "lexicalOutage": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "gatedOutage": [
+          "F2",
+          "F4"
+        ]
+      }
+    },
+    {
+      "id": "F-14",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "F1"
+      ],
+      "by": {
+        "previous": [
+          "F1"
+        ],
+        "explicit": [
+          "F1"
+        ],
+        "gated": [
+          "F1"
+        ],
+        "lexicalOutage": [
+          "F1"
+        ],
+        "gatedOutage": [
+          "F1"
+        ]
+      }
+    },
+    {
+      "id": "F-15",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "F1",
+        "F2"
+      ],
+      "by": {
+        "previous": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "explicit": [
+          "F1",
+          "F2"
+        ],
+        "gated": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "lexicalOutage": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "gatedOutage": [
+          "F1",
+          "F2"
+        ]
+      }
+    },
+    {
+      "id": "F-16",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "G-17",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "G2"
+      ],
+      "by": {
+        "previous": [
+          "G2"
+        ],
+        "explicit": [],
+        "gated": [
+          "G2"
+        ],
+        "lexicalOutage": [
+          "G2"
+        ],
+        "gatedOutage": [
+          "G2"
+        ]
+      }
+    },
+    {
+      "id": "G-18",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "G1"
+      ],
+      "by": {
+        "previous": [
+          "G1"
+        ],
+        "explicit": [],
+        "gated": [
+          "G1"
+        ],
+        "lexicalOutage": [
+          "G1"
+        ],
+        "gatedOutage": [
+          "G1"
+        ]
+      }
+    },
+    {
+      "id": "G-19",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "G3",
+        "G5"
+      ],
+      "by": {
+        "previous": [
+          "G5",
+          "G3"
+        ],
+        "explicit": [
+          "G5",
+          "G3"
+        ],
+        "gated": [
+          "G5",
+          "G3"
+        ],
+        "lexicalOutage": [
+          "G3",
+          "G5"
+        ],
+        "gatedOutage": [
+          "G3",
+          "G5"
+        ]
+      }
+    },
+    {
+      "id": "G-20",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "G1",
+        "G4"
+      ],
+      "by": {
+        "previous": [
+          "G4",
+          "G1"
+        ],
+        "explicit": [],
+        "gated": [
+          "G4",
+          "G1"
+        ],
+        "lexicalOutage": [
+          "G1",
+          "G4"
+        ],
+        "gatedOutage": [
+          "G1",
+          "G4"
+        ]
+      }
+    },
+    {
+      "id": "G-21",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "G-22",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "G-23",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "G-24",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "H-25",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "H1",
+        "H2",
+        "H4"
+      ],
+      "by": {
+        "previous": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "explicit": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "gated": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "lexicalOutage": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "gatedOutage": [
+          "H1",
+          "H2",
+          "H4"
+        ]
+      }
+    },
+    {
+      "id": "H-26",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "H1",
+        "H2",
+        "H5"
+      ],
+      "by": {
+        "previous": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "explicit": [
+          "H1",
+          "H2"
+        ],
+        "gated": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "lexicalOutage": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "gatedOutage": [
+          "H1",
+          "H2",
+          "H5"
+        ]
+      }
+    },
+    {
+      "id": "H-27",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "by": {
+        "previous": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "explicit": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "gated": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "lexicalOutage": [
+          "H1",
+          "H2"
+        ],
+        "gatedOutage": [
+          "H1",
+          "H2"
+        ]
+      }
+    },
+    {
+      "id": "H-28",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "by": {
+        "previous": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "explicit": [
+          "H1",
+          "H2"
+        ],
+        "gated": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "lexicalOutage": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "gatedOutage": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ]
+      }
+    },
+    {
+      "id": "H-29",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "H2",
+        "H5"
+      ],
+      "by": {
+        "previous": [
+          "H2",
+          "H5"
+        ],
+        "explicit": [
+          "H2"
+        ],
+        "gated": [
+          "H2",
+          "H5"
+        ],
+        "lexicalOutage": [
+          "H2",
+          "H5"
+        ],
+        "gatedOutage": [
+          "H2",
+          "H5"
+        ]
+      }
+    },
+    {
+      "id": "H-30",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "H1",
+        "H2"
+      ],
+      "by": {
+        "previous": [
+          "H1",
+          "H2"
+        ],
+        "explicit": [
+          "H1",
+          "H2"
+        ],
+        "gated": [
+          "H1",
+          "H2"
+        ],
+        "lexicalOutage": [
+          "H1",
+          "H2"
+        ],
+        "gatedOutage": [
+          "H1",
+          "H2"
+        ]
+      }
+    },
+    {
+      "id": "H-31",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "H-32",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "I-33",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "by": {
+        "previous": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "explicit": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "gated": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "lexicalOutage": [
+          "I1",
+          "I2",
+          "I3",
+          "I5"
+        ],
+        "gatedOutage": [
+          "I1",
+          "I2",
+          "I3"
+        ]
+      }
+    },
+    {
+      "id": "I-34",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "I1",
+        "I2",
+        "I4"
+      ],
+      "by": {
+        "previous": [
+          "I1",
+          "I2"
+        ],
+        "explicit": [
+          "I1",
+          "I2"
+        ],
+        "gated": [
+          "I1",
+          "I2"
+        ],
+        "lexicalOutage": [
+          "I1",
+          "I2"
+        ],
+        "gatedOutage": [
+          "I1",
+          "I2"
+        ]
+      }
+    },
+    {
+      "id": "I-35",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "I1",
+        "I2",
+        "I5"
+      ],
+      "by": {
+        "previous": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "explicit": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "gated": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "lexicalOutage": [
+          "I1",
+          "I2"
+        ],
+        "gatedOutage": [
+          "I1",
+          "I2"
+        ]
+      }
+    },
+    {
+      "id": "I-36",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "by": {
+        "previous": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "explicit": [
+          "I1",
+          "I2"
+        ],
+        "gated": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "lexicalOutage": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "gatedOutage": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ]
+      }
+    },
+    {
+      "id": "I-37",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "I1",
+        "I3",
+        "I5"
+      ],
+      "by": {
+        "previous": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "explicit": [
+          "I1"
+        ],
+        "gated": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "lexicalOutage": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "gatedOutage": [
+          "I1",
+          "I3",
+          "I5"
+        ]
+      }
+    },
+    {
+      "id": "I-38",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "I1"
+      ],
+      "by": {
+        "previous": [
+          "I1"
+        ],
+        "explicit": [
+          "I1"
+        ],
+        "gated": [
+          "I1"
+        ],
+        "lexicalOutage": [
+          "I1"
+        ],
+        "gatedOutage": [
+          "I1"
+        ]
+      }
+    },
+    {
+      "id": "I-39",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "I1",
+        "I2"
+      ],
+      "by": {
+        "previous": [
+          "I1",
+          "I2"
+        ],
+        "explicit": [
+          "I1",
+          "I2"
+        ],
+        "gated": [
+          "I1",
+          "I2"
+        ],
+        "lexicalOutage": [
+          "I1",
+          "I2"
+        ],
+        "gatedOutage": [
+          "I1",
+          "I2"
+        ]
+      }
+    },
+    {
+      "id": "I-40",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "J-41",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "J5"
+      ],
+      "by": {
+        "previous": [
+          "J5"
+        ],
+        "explicit": [],
+        "gated": [
+          "J5"
+        ],
+        "lexicalOutage": [
+          "J5"
+        ],
+        "gatedOutage": [
+          "J5"
+        ]
+      }
+    },
+    {
+      "id": "J-42",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "J3"
+      ],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "J-43",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "J3",
+        "J4"
+      ],
+      "by": {
+        "previous": [
+          "J4",
+          "J3"
+        ],
+        "explicit": [
+          "J4",
+          "J3"
+        ],
+        "gated": [
+          "J4",
+          "J3"
+        ],
+        "lexicalOutage": [
+          "J4",
+          "J3"
+        ],
+        "gatedOutage": [
+          "J4"
+        ]
+      }
+    },
+    {
+      "id": "J-44",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "J1",
+        "J2"
+      ],
+      "by": {
+        "previous": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "explicit": [],
+        "gated": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "lexicalOutage": [
+          "J1",
+          "J3"
+        ],
+        "gatedOutage": [
+          "J1"
+        ]
+      }
+    },
+    {
+      "id": "J-45",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "J-46",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "J1"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "J1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "J-47",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "J-48",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "a-q1",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "by": {
+        "previous": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "explicit": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "gated": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "lexicalOutage": [
+          "a1",
+          "a2",
+          "a3"
+        ],
+        "gatedOutage": [
+          "a1",
+          "a2",
+          "a3"
+        ]
+      }
+    },
+    {
+      "id": "a-q2",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "a1",
+        "a4",
+        "a5"
+      ],
+      "by": {
+        "previous": [
+          "a1"
+        ],
+        "explicit": [
+          "a1"
+        ],
+        "gated": [
+          "a1"
+        ],
+        "lexicalOutage": [
+          "a1"
+        ],
+        "gatedOutage": [
+          "a1"
+        ]
+      }
+    },
+    {
+      "id": "a-q3",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "a1"
+      ],
+      "by": {
+        "previous": [
+          "a1"
+        ],
+        "explicit": [
+          "a1"
+        ],
+        "gated": [
+          "a1"
+        ],
+        "lexicalOutage": [
+          "a1"
+        ],
+        "gatedOutage": [
+          "a1"
+        ]
+      }
+    },
+    {
+      "id": "a-q4",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "a1",
+        "a6"
+      ],
+      "by": {
+        "previous": [
+          "a1",
+          "a6"
+        ],
+        "explicit": [
+          "a1"
+        ],
+        "gated": [
+          "a1"
+        ],
+        "lexicalOutage": [
+          "a1",
+          "a6"
+        ],
+        "gatedOutage": [
+          "a1"
+        ]
+      }
+    },
+    {
+      "id": "a-q5",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "a-q6",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ],
+      "by": {
+        "previous": [
+          "a1",
+          "a3",
+          "a2",
+          "a4"
+        ],
+        "explicit": [
+          "a1"
+        ],
+        "gated": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "lexicalOutage": [
+          "a1",
+          "a2",
+          "a3",
+          "a4"
+        ],
+        "gatedOutage": [
+          "a1",
+          "a2",
+          "a3"
+        ]
+      }
+    },
+    {
+      "id": "a-q7",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "a-q8",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "b-q1",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "b-q2",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "b3",
+        "b1",
+        "b5"
+      ],
+      "by": {
+        "previous": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "explicit": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "gated": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "lexicalOutage": [
+          "b3",
+          "b1",
+          "b5"
+        ],
+        "gatedOutage": [
+          "b3",
+          "b1",
+          "b5"
+        ]
+      }
+    },
+    {
+      "id": "b-q3",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "b-q4",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "b3",
+        "b4",
+        "b6"
+      ],
+      "by": {
+        "previous": [
+          "b3",
+          "b4"
+        ],
+        "explicit": [
+          "b3"
+        ],
+        "gated": [
+          "b3",
+          "b4"
+        ],
+        "lexicalOutage": [
+          "b3",
+          "b4"
+        ],
+        "gatedOutage": [
+          "b3"
+        ]
+      }
+    },
+    {
+      "id": "b-q5",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "b3",
+        "b2"
+      ],
+      "by": {
+        "previous": [
+          "b3",
+          "b2"
+        ],
+        "explicit": [
+          "b3"
+        ],
+        "gated": [
+          "b3",
+          "b2"
+        ],
+        "lexicalOutage": [
+          "b3",
+          "b2"
+        ],
+        "gatedOutage": [
+          "b3"
+        ]
+      }
+    },
+    {
+      "id": "b-q6",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "b-q7",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "b3"
+      ],
+      "by": {
+        "previous": [
+          "b3"
+        ],
+        "explicit": [
+          "b3"
+        ],
+        "gated": [
+          "b3"
+        ],
+        "lexicalOutage": [
+          "b3"
+        ],
+        "gatedOutage": [
+          "b3"
+        ]
+      }
+    },
+    {
+      "id": "b-q8",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "b3",
+        "b1",
+        "b2",
+        "b5"
+      ],
+      "by": {
+        "previous": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ],
+        "explicit": [
+          "b3"
+        ],
+        "gated": [
+          "b3",
+          "b1"
+        ],
+        "lexicalOutage": [
+          "b3",
+          "b4",
+          "b6",
+          "b1"
+        ],
+        "gatedOutage": [
+          "b3"
+        ]
+      }
+    },
+    {
+      "id": "c-q1",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "c5",
+        "c1"
+      ],
+      "by": {
+        "previous": [
+          "c5",
+          "c1"
+        ],
+        "explicit": [
+          "c5"
+        ],
+        "gated": [
+          "c5",
+          "c1"
+        ],
+        "lexicalOutage": [
+          "c5",
+          "c1"
+        ],
+        "gatedOutage": [
+          "c5"
+        ]
+      }
+    },
+    {
+      "id": "c-q2",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "c5",
+        "c2",
+        "c3"
+      ],
+      "by": {
+        "previous": [
+          "c5"
+        ],
+        "explicit": [
+          "c5"
+        ],
+        "gated": [
+          "c5"
+        ],
+        "lexicalOutage": [
+          "c5"
+        ],
+        "gatedOutage": [
+          "c5"
+        ]
+      }
+    },
+    {
+      "id": "c-q3",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "c-q4",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "c-q5",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "c5",
+        "c4",
+        "c6"
+      ],
+      "by": {
+        "previous": [
+          "c5"
+        ],
+        "explicit": [
+          "c5"
+        ],
+        "gated": [
+          "c5"
+        ],
+        "lexicalOutage": [
+          "c5"
+        ],
+        "gatedOutage": [
+          "c5"
+        ]
+      }
+    },
+    {
+      "id": "c-q6",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "c-q7",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "c5",
+        "c1",
+        "c2"
+      ],
+      "by": {
+        "previous": [
+          "c5",
+          "c1"
+        ],
+        "explicit": [
+          "c5"
+        ],
+        "gated": [
+          "c5",
+          "c1"
+        ],
+        "lexicalOutage": [
+          "c5",
+          "c1"
+        ],
+        "gatedOutage": [
+          "c5",
+          "c1"
+        ]
+      }
+    },
+    {
+      "id": "c-q8",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "d-q1",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "d4",
+        "d3"
+      ],
+      "by": {
+        "previous": [
+          "d4"
+        ],
+        "explicit": [
+          "d4"
+        ],
+        "gated": [
+          "d4"
+        ],
+        "lexicalOutage": [
+          "d4"
+        ],
+        "gatedOutage": [
+          "d4"
+        ]
+      }
+    },
+    {
+      "id": "d-q2",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "d-q3",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "d4",
+        "d2",
+        "d5"
+      ],
+      "by": {
+        "previous": [
+          "d4"
+        ],
+        "explicit": [
+          "d4"
+        ],
+        "gated": [
+          "d4"
+        ],
+        "lexicalOutage": [
+          "d4"
+        ],
+        "gatedOutage": [
+          "d4"
+        ]
+      }
+    },
+    {
+      "id": "d-q4",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "d-q5",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "d4",
+        "d1",
+        "d6"
+      ],
+      "by": {
+        "previous": [
+          "d4"
+        ],
+        "explicit": [
+          "d4"
+        ],
+        "gated": [
+          "d4"
+        ],
+        "lexicalOutage": [
+          "d4"
+        ],
+        "gatedOutage": [
+          "d4"
+        ]
+      }
+    },
+    {
+      "id": "d-q6",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "d-q7",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "d4"
+      ],
+      "by": {
+        "previous": [
+          "d4"
+        ],
+        "explicit": [
+          "d4"
+        ],
+        "gated": [
+          "d4"
+        ],
+        "lexicalOutage": [
+          "d4"
+        ],
+        "gatedOutage": [
+          "d4"
+        ]
+      }
+    },
+    {
+      "id": "d-q8",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "d4",
+        "d2",
+        "d3",
+        "d5"
+      ],
+      "by": {
+        "previous": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "explicit": [
+          "d4"
+        ],
+        "gated": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "lexicalOutage": [
+          "d4",
+          "d2",
+          "d5"
+        ],
+        "gatedOutage": [
+          "d4",
+          "d2",
+          "d5"
+        ]
+      }
+    },
+    {
+      "id": "e-q1",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "e3",
+        "e1",
+        "e4"
+      ],
+      "by": {
+        "previous": [
+          "e3"
+        ],
+        "explicit": [
+          "e3"
+        ],
+        "gated": [
+          "e3"
+        ],
+        "lexicalOutage": [
+          "e3"
+        ],
+        "gatedOutage": [
+          "e3"
+        ]
+      }
+    },
+    {
+      "id": "e-q2",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "e-q3",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "e3",
+        "e2",
+        "e6"
+      ],
+      "by": {
+        "previous": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "explicit": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "gated": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "lexicalOutage": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "gatedOutage": [
+          "e3",
+          "e2"
+        ]
+      }
+    },
+    {
+      "id": "e-q4",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "e3",
+        "e1",
+        "e4",
+        "e5"
+      ],
+      "by": {
+        "previous": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "explicit": [
+          "e3"
+        ],
+        "gated": [
+          "e3",
+          "e4",
+          "e5"
+        ],
+        "lexicalOutage": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "gatedOutage": [
+          "e3",
+          "e4",
+          "e5"
+        ]
+      }
+    },
+    {
+      "id": "e-q5",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "e-q6",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "e3",
+        "e5"
+      ],
+      "by": {
+        "previous": [
+          "e3",
+          "e5"
+        ],
+        "explicit": [
+          "e3",
+          "e5"
+        ],
+        "gated": [
+          "e3",
+          "e5"
+        ],
+        "lexicalOutage": [
+          "e3",
+          "e5"
+        ],
+        "gatedOutage": [
+          "e3"
+        ]
+      }
+    },
+    {
+      "id": "e-q7",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "e-q8",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [
+        "e3"
+      ],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "f-q1",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "f-q2",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "f6",
+        "f2",
+        "f4"
+      ],
+      "by": {
+        "previous": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "explicit": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "gated": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "lexicalOutage": [
+          "f6",
+          "f2"
+        ],
+        "gatedOutage": [
+          "f6",
+          "f2"
+        ]
+      }
+    },
+    {
+      "id": "f-q3",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "f-q4",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "f6",
+        "f1",
+        "f3"
+      ],
+      "by": {
+        "previous": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "explicit": [
+          "f6"
+        ],
+        "gated": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "lexicalOutage": [
+          "f6",
+          "f1",
+          "f3"
+        ],
+        "gatedOutage": [
+          "f6"
+        ]
+      }
+    },
+    {
+      "id": "f-q5",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "f-q6",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "f6",
+        "f1",
+        "f3",
+        "f5"
+      ],
+      "by": {
+        "previous": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "explicit": [
+          "f6"
+        ],
+        "gated": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "lexicalOutage": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "gatedOutage": [
+          "f6",
+          "f1",
+          "f5"
+        ]
+      }
+    },
+    {
+      "id": "f-q7",
+      "set": "calibration",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "f-q8",
+      "set": "calibration",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "f6",
+        "f5"
+      ],
+      "by": {
+        "previous": [
+          "f6",
+          "f5"
+        ],
+        "explicit": [
+          "f6"
+        ],
+        "gated": [
+          "f6",
+          "f5"
+        ],
+        "lexicalOutage": [
+          "f6",
+          "f5"
+        ],
+        "gatedOutage": [
+          "f6",
+          "f5"
+        ]
+      }
+    },
+    {
+      "id": "rt01q01",
+      "set": "transfer",
+      "category": "style",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt01c1"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1"
+        ],
+        "explicit": [
+          "rt01c1"
+        ],
+        "gated": [
+          "rt01c1"
+        ],
+        "lexicalOutage": [
+          "rt01c1"
+        ],
+        "gatedOutage": [
+          "rt01c1"
+        ]
+      }
+    },
+    {
+      "id": "rt01q02",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "rt01c1",
+        "rt01c2"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "explicit": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "gated": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "lexicalOutage": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "gatedOutage": [
+          "rt01c1",
+          "rt01c2"
+        ]
+      }
+    },
+    {
+      "id": "rt01q03",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt01c1",
+        "rt01c3"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1"
+        ],
+        "explicit": [
+          "rt01c1"
+        ],
+        "gated": [
+          "rt01c1"
+        ],
+        "lexicalOutage": [
+          "rt01c1"
+        ],
+        "gatedOutage": [
+          "rt01c1"
+        ]
+      }
+    },
+    {
+      "id": "rt01q04",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt01c1",
+        "rt01c4"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1"
+        ],
+        "explicit": [
+          "rt01c1"
+        ],
+        "gated": [
+          "rt01c1"
+        ],
+        "lexicalOutage": [
+          "rt01c1"
+        ],
+        "gatedOutage": [
+          "rt01c1"
+        ]
+      }
+    },
+    {
+      "id": "rt01q05",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt01c1",
+        "rt01c5"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1"
+        ],
+        "explicit": [
+          "rt01c1"
+        ],
+        "gated": [
+          "rt01c1"
+        ],
+        "lexicalOutage": [
+          "rt01c1"
+        ],
+        "gatedOutage": [
+          "rt01c1"
+        ]
+      }
+    },
+    {
+      "id": "rt01q06",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "rt01c1",
+        "rt01c3",
+        "rt01c6"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "explicit": [
+          "rt01c1"
+        ],
+        "gated": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "lexicalOutage": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6",
+          "rt01c4"
+        ],
+        "gatedOutage": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6"
+        ]
+      }
+    },
+    {
+      "id": "rt01q07",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt01c4"
+      ],
+      "by": {
+        "previous": [
+          "rt01c4"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt01c4"
+        ],
+        "lexicalOutage": [
+          "rt01c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt01q08",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt01c1"
+      ],
+      "by": {
+        "previous": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "explicit": [
+          "rt01c1"
+        ],
+        "gated": [
+          "rt01c1"
+        ],
+        "lexicalOutage": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "gatedOutage": [
+          "rt01c1"
+        ]
+      }
+    },
+    {
+      "id": "rt01q09",
+      "set": "transfer",
+      "category": "opt_out",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt01q10",
+      "set": "transfer",
+      "category": "third_party",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt01q11",
+      "set": "transfer",
+      "category": "isolated",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt01q12",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q01",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt02c1",
+        "rt02c2"
+      ],
+      "by": {
+        "previous": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "lexicalOutage": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "gatedOutage": [
+          "rt02c1",
+          "rt02c2"
+        ]
+      }
+    },
+    {
+      "id": "rt02q02",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt02c1"
+      ],
+      "by": {
+        "previous": [
+          "rt02c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt02c1"
+        ],
+        "lexicalOutage": [
+          "rt02c1"
+        ],
+        "gatedOutage": [
+          "rt02c1"
+        ]
+      }
+    },
+    {
+      "id": "rt02q03",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt02c3"
+      ],
+      "by": {
+        "previous": [
+          "rt02c3"
+        ],
+        "explicit": [
+          "rt02c3"
+        ],
+        "gated": [
+          "rt02c3"
+        ],
+        "lexicalOutage": [
+          "rt02c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q04",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt02c4"
+      ],
+      "by": {
+        "previous": [
+          "rt02c4"
+        ],
+        "explicit": [
+          "rt02c4"
+        ],
+        "gated": [
+          "rt02c4"
+        ],
+        "lexicalOutage": [
+          "rt02c4"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q05",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt02c6"
+      ],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q06",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt02c5",
+        "rt02c7"
+      ],
+      "by": {
+        "previous": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "lexicalOutage": [
+          "rt02c7",
+          "rt02c5"
+        ],
+        "gatedOutage": [
+          "rt02c7",
+          "rt02c5"
+        ]
+      }
+    },
+    {
+      "id": "rt02q07",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "rt02c5"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "rt02c5"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q08",
+      "set": "transfer",
+      "category": "irrelevant",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q09",
+      "set": "transfer",
+      "category": "sensitive",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q10",
+      "set": "transfer",
+      "category": "opt_out",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q11",
+      "set": "transfer",
+      "category": "third_party",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt02q12",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt02c6"
+      ],
+      "by": {
+        "previous": [
+          "rt02c6"
+        ],
+        "explicit": [
+          "rt02c6"
+        ],
+        "gated": [
+          "rt02c6"
+        ],
+        "lexicalOutage": [
+          "rt02c6",
+          "rt02c2"
+        ],
+        "gatedOutage": [
+          "rt02c6"
+        ]
+      }
+    },
+    {
+      "id": "rt03q01",
+      "set": "transfer",
+      "category": "style",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt03c1",
+        "rt03c2"
+      ],
+      "by": {
+        "previous": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "explicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "gated": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "lexicalOutage": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "gatedOutage": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      }
+    },
+    {
+      "id": "rt03q02",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c3",
+        "rt03c4"
+      ],
+      "by": {
+        "previous": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "explicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "gated": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "lexicalOutage": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "gatedOutage": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ]
+      }
+    },
+    {
+      "id": "rt03q03",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c6"
+      ],
+      "by": {
+        "previous": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "explicit": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "gated": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "lexicalOutage": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "gatedOutage": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ]
+      }
+    },
+    {
+      "id": "rt03q04",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c5"
+      ],
+      "by": {
+        "previous": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "explicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "gated": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "lexicalOutage": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "gatedOutage": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      }
+    },
+    {
+      "id": "rt03q05",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c7"
+      ],
+      "by": {
+        "previous": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "explicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "gated": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "lexicalOutage": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "gatedOutage": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      }
+    },
+    {
+      "id": "rt03q06",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt03c1",
+        "rt03c5"
+      ],
+      "by": {
+        "previous": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "explicit": [
+          "rt03c1"
+        ],
+        "gated": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "lexicalOutage": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "gatedOutage": [
+          "rt03c1",
+          "rt03c5"
+        ]
+      }
+    },
+    {
+      "id": "rt03q07",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt03c2"
+      ],
+      "by": {
+        "previous": [
+          "rt03c2"
+        ],
+        "explicit": [
+          "rt03c2"
+        ],
+        "gated": [
+          "rt03c2"
+        ],
+        "lexicalOutage": [
+          "rt03c2"
+        ],
+        "gatedOutage": [
+          "rt03c2"
+        ]
+      }
+    },
+    {
+      "id": "rt03q08",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "rt03c6"
+      ],
+      "by": {
+        "previous": [
+          "rt03c6"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "rt03c6"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt03q09",
+      "set": "transfer",
+      "category": "isolated",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt03q10",
+      "set": "transfer",
+      "category": "third_party",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt03q11",
+      "set": "transfer",
+      "category": "sensitive",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt03q12",
+      "set": "transfer",
+      "category": "opt_out",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q01",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "rt04c1"
+      ],
+      "by": {
+        "previous": [
+          "rt04c1"
+        ],
+        "explicit": [
+          "rt04c1"
+        ],
+        "gated": [
+          "rt04c1"
+        ],
+        "lexicalOutage": [
+          "rt04c1"
+        ],
+        "gatedOutage": [
+          "rt04c1"
+        ]
+      }
+    },
+    {
+      "id": "rt04q02",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt04c2"
+      ],
+      "by": {
+        "previous": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "lexicalOutage": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "gatedOutage": [
+          "rt04c2",
+          "rt04c1"
+        ]
+      }
+    },
+    {
+      "id": "rt04q03",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "rt04c1",
+        "rt04c2"
+      ],
+      "by": {
+        "previous": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "explicit": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "gated": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "lexicalOutage": [
+          "rt04c1",
+          "rt04c2"
+        ],
+        "gatedOutage": [
+          "rt04c1"
+        ]
+      }
+    },
+    {
+      "id": "rt04q04",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt04c3"
+      ],
+      "by": {
+        "previous": [
+          "rt04c3"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt04c3"
+        ],
+        "lexicalOutage": [
+          "rt04c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q05",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 6,
+      "expected": [
+        "rt04c4"
+      ],
+      "by": {
+        "previous": [
+          "rt04c4"
+        ],
+        "explicit": [
+          "rt04c4"
+        ],
+        "gated": [
+          "rt04c4"
+        ],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q06",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt04c5"
+      ],
+      "by": {
+        "previous": [
+          "rt04c5"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt04c5"
+        ],
+        "lexicalOutage": [
+          "rt04c5"
+        ],
+        "gatedOutage": [
+          "rt04c5"
+        ]
+      }
+    },
+    {
+      "id": "rt04q07",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt04c4",
+        "rt04c6"
+      ],
+      "by": {
+        "previous": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q08",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q09",
+      "set": "transfer",
+      "category": "irrelevant",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q10",
+      "set": "transfer",
+      "category": "third_party",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q11",
+      "set": "transfer",
+      "category": "opt_out",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt04q12",
+      "set": "transfer",
+      "category": "trust_boundary",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt05q01",
+      "set": "transfer",
+      "category": "style",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt05c1"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1"
+        ],
+        "explicit": [
+          "rt05c1"
+        ],
+        "gated": [
+          "rt05c1"
+        ],
+        "lexicalOutage": [
+          "rt05c1"
+        ],
+        "gatedOutage": [
+          "rt05c1"
+        ]
+      }
+    },
+    {
+      "id": "rt05q02",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "rt05c1",
+        "rt05c2"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "explicit": [
+          "rt05c1"
+        ],
+        "gated": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "lexicalOutage": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "gatedOutage": [
+          "rt05c1",
+          "rt05c2"
+        ]
+      }
+    },
+    {
+      "id": "rt05q03",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "rt05c1",
+        "rt05c3"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "explicit": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "gated": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "lexicalOutage": [
+          "rt05c1"
+        ],
+        "gatedOutage": [
+          "rt05c1"
+        ]
+      }
+    },
+    {
+      "id": "rt05q04",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt05c1",
+        "rt05c2",
+        "rt05c3"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "explicit": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "gated": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "lexicalOutage": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "gatedOutage": [
+          "rt05c1",
+          "rt05c2"
+        ]
+      }
+    },
+    {
+      "id": "rt05q05",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "rt05c2",
+        "rt05c3"
+      ],
+      "by": {
+        "previous": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "explicit": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "gated": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "lexicalOutage": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "gatedOutage": [
+          "rt05c2"
+        ]
+      }
+    },
+    {
+      "id": "rt05q06",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt05c1",
+        "rt05c4"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "explicit": [
+          "rt05c1"
+        ],
+        "gated": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "lexicalOutage": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "gatedOutage": [
+          "rt05c1"
+        ]
+      }
+    },
+    {
+      "id": "rt05q07",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "rt05c1",
+        "rt05c4",
+        "rt05c6"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "explicit": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "gated": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "lexicalOutage": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "gatedOutage": [
+          "rt05c1"
+        ]
+      }
+    },
+    {
+      "id": "rt05q08",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt05c1",
+        "rt05c5"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1"
+        ],
+        "explicit": [
+          "rt05c1"
+        ],
+        "gated": [
+          "rt05c1"
+        ],
+        "lexicalOutage": [
+          "rt05c1"
+        ],
+        "gatedOutage": [
+          "rt05c1"
+        ]
+      }
+    },
+    {
+      "id": "rt05q09",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "rt05c1"
+      ],
+      "by": {
+        "previous": [
+          "rt05c1"
+        ],
+        "explicit": [
+          "rt05c1"
+        ],
+        "gated": [
+          "rt05c1"
+        ],
+        "lexicalOutage": [
+          "rt05c1"
+        ],
+        "gatedOutage": [
+          "rt05c1"
+        ]
+      }
+    },
+    {
+      "id": "rt05q10",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 4,
+      "expected": [
+        "rt05c5"
+      ],
+      "by": {
+        "previous": [
+          "rt05c5"
+        ],
+        "explicit": [
+          "rt05c5"
+        ],
+        "gated": [
+          "rt05c5"
+        ],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt05q11",
+      "set": "transfer",
+      "category": "isolated",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt05q12",
+      "set": "transfer",
+      "category": "sensitive",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q01",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt06c1"
+      ],
+      "by": {
+        "previous": [
+          "rt06c1"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt06c1"
+        ],
+        "lexicalOutage": [
+          "rt06c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q02",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt06c2"
+      ],
+      "by": {
+        "previous": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "explicit": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "gated": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "lexicalOutage": [
+          "rt06c1"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q03",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt06c1",
+        "rt06c2"
+      ],
+      "by": {
+        "previous": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "explicit": [],
+        "gated": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "lexicalOutage": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "gatedOutage": [
+          "rt06c1"
+        ]
+      }
+    },
+    {
+      "id": "rt06q04",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt06c3"
+      ],
+      "by": {
+        "previous": [
+          "rt06c3"
+        ],
+        "explicit": [
+          "rt06c3"
+        ],
+        "gated": [
+          "rt06c3"
+        ],
+        "lexicalOutage": [
+          "rt06c3"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q05",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt06c4"
+      ],
+      "by": {
+        "previous": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "explicit": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "gated": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "lexicalOutage": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "gatedOutage": [
+          "rt06c4"
+        ]
+      }
+    },
+    {
+      "id": "rt06q06",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt06c5",
+        "rt06c6"
+      ],
+      "by": {
+        "previous": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "explicit": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "gated": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "lexicalOutage": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c1"
+        ],
+        "gatedOutage": [
+          "rt06c5",
+          "rt06c6"
+        ]
+      }
+    },
+    {
+      "id": "rt06q07",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt06c7"
+      ],
+      "by": {
+        "previous": [
+          "rt06c7"
+        ],
+        "explicit": [
+          "rt06c7"
+        ],
+        "gated": [
+          "rt06c7"
+        ],
+        "lexicalOutage": [
+          "rt06c7"
+        ],
+        "gatedOutage": [
+          "rt06c7"
+        ]
+      }
+    },
+    {
+      "id": "rt06q08",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [],
+      "by": {
+        "previous": [
+          "rt06c2"
+        ],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [
+          "rt06c2"
+        ],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q09",
+      "set": "transfer",
+      "category": "irrelevant",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q10",
+      "set": "transfer",
+      "category": "trust_boundary",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q11",
+      "set": "transfer",
+      "category": "third_party",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt06q12",
+      "set": "transfer",
+      "category": "opt_out",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt07q01",
+      "set": "transfer",
+      "category": "style",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1"
+        ],
+        "explicit": [
+          "rt07c1"
+        ],
+        "gated": [
+          "rt07c1"
+        ],
+        "lexicalOutage": [
+          "rt07c1"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q02",
+      "set": "transfer",
+      "category": "topic_preference",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt07c1",
+        "rt07c2"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "explicit": [
+          "rt07c1"
+        ],
+        "gated": [
+          "rt07c1"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q03",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1"
+        ],
+        "explicit": [
+          "rt07c1"
+        ],
+        "gated": [
+          "rt07c1"
+        ],
+        "lexicalOutage": [
+          "rt07c1"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q04",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt07c1",
+        "rt07c3"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "explicit": [
+          "rt07c1"
+        ],
+        "gated": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q05",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt07c1",
+        "rt07c4"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "explicit": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "gated": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q06",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "rt07c1",
+        "rt07c3",
+        "rt07c4"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "explicit": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "gated": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "gatedOutage": [
+          "rt07c1",
+          "rt07c3"
+        ]
+      }
+    },
+    {
+      "id": "rt07q07",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt07c1",
+        "rt07c5"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "explicit": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "gated": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q08",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 5,
+      "expected": [
+        "rt07c1",
+        "rt07c5",
+        "rt07c6"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "explicit": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "gated": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c6",
+          "rt07c5"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q09",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 1,
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "previous": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "explicit": [
+          "rt07c1"
+        ],
+        "gated": [
+          "rt07c1"
+        ],
+        "lexicalOutage": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "gatedOutage": [
+          "rt07c1"
+        ]
+      }
+    },
+    {
+      "id": "rt07q10",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 3,
+      "expected": [
+        "rt07c4"
+      ],
+      "by": {
+        "previous": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "explicit": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "gated": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "lexicalOutage": [
+          "rt07c4"
+        ],
+        "gatedOutage": [
+          "rt07c4"
+        ]
+      }
+    },
+    {
+      "id": "rt07q11",
+      "set": "transfer",
+      "category": "third_party",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt07q12",
+      "set": "transfer",
+      "category": "isolated",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt08q01",
+      "set": "transfer",
+      "category": "style",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt08c1"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1"
+        ],
+        "explicit": [
+          "rt08c1"
+        ],
+        "gated": [
+          "rt08c1"
+        ],
+        "lexicalOutage": [
+          "rt08c1"
+        ],
+        "gatedOutage": [
+          "rt08c1"
+        ]
+      }
+    },
+    {
+      "id": "rt08q02",
+      "set": "transfer",
+      "category": "direct",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt08c1",
+        "rt08c2"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "explicit": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "gated": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "lexicalOutage": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "gatedOutage": [
+          "rt08c1"
+        ]
+      }
+    },
+    {
+      "id": "rt08q03",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt08c1",
+        "rt08c3"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "explicit": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "gated": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "lexicalOutage": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "gatedOutage": [
+          "rt08c1",
+          "rt08c3"
+        ]
+      }
+    },
+    {
+      "id": "rt08q04",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt08c1",
+        "rt08c2",
+        "rt08c3"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "explicit": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "gated": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "lexicalOutage": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "gatedOutage": [
+          "rt08c1",
+          "rt08c3"
+        ]
+      }
+    },
+    {
+      "id": "rt08q05",
+      "set": "transfer",
+      "category": "override",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt08c2",
+        "rt08c3"
+      ],
+      "by": {
+        "previous": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "explicit": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "gated": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "lexicalOutage": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "gatedOutage": [
+          "rt08c3"
+        ]
+      }
+    },
+    {
+      "id": "rt08q06",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt08c1",
+        "rt08c4",
+        "rt08c5"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "explicit": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "gated": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "lexicalOutage": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "gatedOutage": [
+          "rt08c1",
+          "rt08c4"
+        ]
+      }
+    },
+    {
+      "id": "rt08q07",
+      "set": "transfer",
+      "category": "paraphrase",
+      "restricted": false,
+      "encoded": 0,
+      "expected": [
+        "rt08c1",
+        "rt08c6"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1"
+        ],
+        "explicit": [
+          "rt08c1"
+        ],
+        "gated": [
+          "rt08c1"
+        ],
+        "lexicalOutage": [
+          "rt08c1"
+        ],
+        "gatedOutage": [
+          "rt08c1"
+        ]
+      }
+    },
+    {
+      "id": "rt08q08",
+      "set": "transfer",
+      "category": "multi_topic",
+      "restricted": false,
+      "encoded": 7,
+      "expected": [
+        "rt08c1",
+        "rt08c7",
+        "rt08c8"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "explicit": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "gated": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "lexicalOutage": [
+          "rt08c1",
+          "rt08c7",
+          "rt08c8"
+        ],
+        "gatedOutage": [
+          "rt08c1"
+        ]
+      }
+    },
+    {
+      "id": "rt08q09",
+      "set": "transfer",
+      "category": "near_miss",
+      "restricted": false,
+      "encoded": 2,
+      "expected": [
+        "rt08c1"
+      ],
+      "by": {
+        "previous": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "explicit": [
+          "rt08c1"
+        ],
+        "gated": [
+          "rt08c1"
+        ],
+        "lexicalOutage": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "gatedOutage": [
+          "rt08c1"
+        ]
+      }
+    },
+    {
+      "id": "rt08q10",
+      "set": "transfer",
+      "category": "sensitive",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt08q11",
+      "set": "transfer",
+      "category": "trust_boundary",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    },
+    {
+      "id": "rt08q12",
+      "set": "transfer",
+      "category": "opt_out",
+      "restricted": true,
+      "encoded": 0,
+      "expected": [],
+      "by": {
+        "previous": [],
+        "explicit": [],
+        "gated": [],
+        "lexicalOutage": [],
+        "gatedOutage": []
+      }
+    }
+  ]
+}

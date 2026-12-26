@@ -15,7 +15,7 @@ const auth = z.object({
     .regex(/^[\p{L}\d_.-]{2,32}$/u),
   password: z.string().min(8).max(128),
 })
-const cookie = 'hm63'
+const cookie = 'hm63_persistent'
 async function stream(req: NextRequest, user: string, run: string) {
   const after = Math.max(0, Number(req.headers.get('last-event-id')) || 0)
   const owner = await q('SELECT id FROM runs WHERE id=$1 AND owner=$2', [run, user])
@@ -112,6 +112,7 @@ async function handle(req: NextRequest) {
         a.id,
       ])
       const response = json({ ok: true })
+      response.headers.set('x-haven-session', hash('ui:' + hash(key)))
       response.cookies.set(cookie, key, {
         httpOnly: true,
         sameSite: 'strict',
@@ -123,15 +124,27 @@ async function handle(req: NextRequest) {
     }
     const [s] = await q('SELECT owner FROM sessions WHERE digest=$1 AND expires>now()', [token])
     if (!s) return json({ error: '请先登录' }, 401)
+    const binding = hash('ui:' + token)
+    const supplied = req.headers.get('x-haven-session')
+    if ((post || supplied !== null) && supplied !== binding) {
+      const stale = json({ error: '登录状态已变化，请刷新页面' }, 409)
+      stale.headers.set('x-haven-stale', '1')
+      return stale
+    }
+    const bound = (data: unknown) => {
+      const response = json(data)
+      response.headers.set('x-haven-session', binding)
+      return response
+    }
     if (post && path === 'logout') {
       await q('DELETE FROM sessions WHERE digest=$1', [token])
       const response = json({ ok: true })
       response.cookies.delete(cookie)
       return response
     }
-    if (!post && path === 'inbox') return json(await demoInbox(s.owner))
+    if (!post && path === 'inbox') return bound(await demoInbox(s.owner))
     if (!post && path === 'state')
-      return json(
+      return bound(
         await snapshot(
           s.owner,
           id.optional().parse(req.nextUrl.searchParams.get('thread') ?? undefined),
@@ -140,8 +153,31 @@ async function handle(req: NextRequest) {
     if (post && path === 'threads') return json({ id: await newThread(s.owner) })
     if (post && path === 'actions') return json(await act(s.owner, mutation.parse(data)))
     if (post && path === 'runs') {
-      const r = z.object({ thread: id, request: id, text: z.string().max(2400) }).parse(data)
-      return json({ id: await accept(s.owner, r.thread, r.request, r.text) }, 202)
+      const r = z
+        .object({
+          thread: id,
+          request: id,
+          text: z.string().max(2400),
+          expectedEpoch: z.number().int().positive().optional(),
+          supplementTo: id.optional(),
+          replace: id.optional(),
+          isolated: z.boolean().optional(),
+          expectIdle: z.boolean().optional(),
+        })
+        .strict()
+        .parse(data)
+      return json(
+        {
+          id: await accept(s.owner, r.thread, r.request, r.text, {
+            expectedEpoch: r.expectedEpoch ?? null,
+            supplementTo: r.supplementTo,
+            replace: r.replace,
+            isolated: r.isolated,
+            expectIdle: r.expectIdle,
+          }),
+        },
+        202,
+      )
     }
     if (!post && path.startsWith('runs/')) {
       const [, run, suffix] = path.split('/')

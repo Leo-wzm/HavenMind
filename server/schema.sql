@@ -23,7 +23,9 @@ CREATE TABLE IF NOT EXISTS runs (
  UNIQUE(owner,request_id), FOREIGN KEY(thread,owner) REFERENCES conversations(id,owner) ON DELETE CASCADE
 );
 ALTER TABLE runs ADD COLUMN IF NOT EXISTS excluded boolean NOT NULL DEFAULT false;
+ALTER TABLE runs ADD COLUMN IF NOT EXISTS scope text NOT NULL DEFAULT 'standard' CHECK(scope IN ('standard','private','once'));
 CREATE INDEX IF NOT EXISTS ready ON runs(status,created);
+CREATE INDEX IF NOT EXISTS recent_for_thread ON runs(thread,rev DESC) WHERE NOT excluded;
 CREATE UNIQUE INDEX IF NOT EXISTS active ON runs(thread) WHERE status IN ('queued','running');
 CREATE TABLE IF NOT EXISTS messages (
  id uuid PRIMARY KEY, run uuid NOT NULL REFERENCES runs ON DELETE CASCADE, role text NOT NULL,
@@ -90,3 +92,34 @@ ALTER TABLE handoff ADD COLUMN IF NOT EXISTS recipient uuid REFERENCES accounts 
 ALTER TABLE handoff ADD COLUMN IF NOT EXISTS desk boolean DEFAULT false;
 ALTER TABLE receipts ADD COLUMN IF NOT EXISTS actor uuid REFERENCES accounts ON DELETE SET NULL;
 CREATE TABLE IF NOT EXISTS operators (account uuid PRIMARY KEY REFERENCES accounts ON DELETE CASCADE,enabled boolean NOT NULL DEFAULT true);
+ALTER TABLE operators ADD COLUMN IF NOT EXISTS grant_version integer NOT NULL DEFAULT 1;
+ALTER TABLE handoff ADD COLUMN IF NOT EXISTS grant_version integer;
+-- Also fence direct, local administrative changes. A renewed grant cannot revive old shares.
+-- An authorization identifier is never reused when an operator row is deleted
+-- and re-created. Advance past existing grants on first installation or upgrade.
+CREATE SEQUENCE IF NOT EXISTS operator_grant_ids AS integer;
+SELECT setval('operator_grant_ids',GREATEST(
+ (SELECT last_value FROM operator_grant_ids),
+ COALESCE((SELECT max(grant_version) FROM operators),1),
+ COALESCE((SELECT max(grant_version) FROM handoff),1)
+));
+CREATE OR REPLACE FUNCTION bump_operator_version() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  IF TG_OP='INSERT' OR NEW.enabled IS DISTINCT FROM OLD.enabled THEN
+    NEW.grant_version := nextval('operator_grant_ids');
+  ELSE
+    NEW.grant_version := OLD.grant_version;
+  END IF;
+  RETURN NEW;
+END; $$;
+CREATE OR REPLACE TRIGGER operator_version BEFORE INSERT OR UPDATE OF enabled,grant_version ON operators
+ FOR EACH ROW EXECUTE FUNCTION bump_operator_version();
+CREATE OR REPLACE FUNCTION close_interrupted_tools() RETURNS trigger LANGUAGE plpgsql AS $$
+BEGIN
+  IF OLD.status='running' AND NEW.status IN ('cancelled','failed','fallback','local','published') THEN
+    UPDATE tool_invocations SET status='interrupted' WHERE run=NEW.id AND status='running';
+  END IF;
+  RETURN NEW;
+END; $$;
+CREATE OR REPLACE TRIGGER terminal_tool_status AFTER UPDATE OF status ON runs
+ FOR EACH ROW EXECUTE FUNCTION close_interrupted_tools();

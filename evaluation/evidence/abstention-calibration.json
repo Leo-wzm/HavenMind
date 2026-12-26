@@ -1,0 +1,9586 @@
+{
+  "note": "240 seen synthetic regression prompts. Local ranking, no model calls.",
+  "results": {
+    "all": {
+      "current": {
+        "n": 240,
+        "exact": 197,
+        "extra": 22,
+        "missing": 31,
+        "hit": 313,
+        "empty": 80,
+        "unwanted": 4,
+        "restricted": 0,
+        "precision": 0.9343283582089552,
+        "recall": 0.9098837209302325
+      },
+      "alwaysExplicit": {
+        "n": 240,
+        "exact": 155,
+        "extra": 6,
+        "missing": 113,
+        "hit": 231,
+        "empty": 80,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9746835443037974,
+        "recall": 0.6715116279069767
+      },
+      "both": {
+        "n": 240,
+        "exact": 195,
+        "extra": 8,
+        "missing": 46,
+        "hit": 298,
+        "empty": 80,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9738562091503268,
+        "recall": 0.8662790697674418
+      },
+      "tight": {
+        "n": 240,
+        "exact": 199,
+        "extra": 10,
+        "missing": 39,
+        "hit": 305,
+        "empty": 80,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9682539682539683,
+        "recall": 0.8866279069767442
+      },
+      "warrant": {
+        "n": 240,
+        "exact": 198,
+        "extra": 10,
+        "missing": 40,
+        "hit": 304,
+        "empty": 80,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9681528662420382,
+        "recall": 0.8837209302325582
+      },
+      "outageOld": {
+        "n": 240,
+        "exact": 188,
+        "extra": 22,
+        "missing": 42,
+        "hit": 302,
+        "empty": 80,
+        "unwanted": 4,
+        "restricted": 0,
+        "precision": 0.9320987654320988,
+        "recall": 0.877906976744186
+      },
+      "outageGuard": {
+        "n": 240,
+        "exact": 130,
+        "extra": 1,
+        "missing": 146,
+        "hit": 198,
+        "empty": 80,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9949748743718593,
+        "recall": 0.5755813953488372
+      }
+    },
+    "development": {
+      "current": {
+        "n": 48,
+        "exact": 45,
+        "extra": 2,
+        "missing": 1,
+        "hit": 75,
+        "empty": 16,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.974025974025974,
+        "recall": 0.9868421052631579
+      },
+      "alwaysExplicit": {
+        "n": 48,
+        "exact": 34,
+        "extra": 1,
+        "missing": 15,
+        "hit": 61,
+        "empty": 16,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9838709677419355,
+        "recall": 0.8026315789473685
+      },
+      "both": {
+        "n": 48,
+        "exact": 43,
+        "extra": 2,
+        "missing": 3,
+        "hit": 73,
+        "empty": 16,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9733333333333334,
+        "recall": 0.9605263157894737
+      },
+      "tight": {
+        "n": 48,
+        "exact": 44,
+        "extra": 2,
+        "missing": 2,
+        "hit": 74,
+        "empty": 16,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9736842105263158,
+        "recall": 0.9736842105263158
+      },
+      "warrant": {
+        "n": 48,
+        "exact": 44,
+        "extra": 2,
+        "missing": 2,
+        "hit": 74,
+        "empty": 16,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9736842105263158,
+        "recall": 0.9736842105263158
+      },
+      "outageOld": {
+        "n": 48,
+        "exact": 44,
+        "extra": 2,
+        "missing": 2,
+        "hit": 74,
+        "empty": 16,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9736842105263158,
+        "recall": 0.9736842105263158
+      },
+      "outageGuard": {
+        "n": 48,
+        "exact": 31,
+        "extra": 1,
+        "missing": 18,
+        "hit": 58,
+        "empty": 16,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9830508474576272,
+        "recall": 0.7631578947368421
+      }
+    },
+    "second": {
+      "current": {
+        "n": 48,
+        "exact": 40,
+        "extra": 5,
+        "missing": 3,
+        "hit": 74,
+        "empty": 14,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9367088607594937,
+        "recall": 0.961038961038961
+      },
+      "alwaysExplicit": {
+        "n": 48,
+        "exact": 29,
+        "extra": 0,
+        "missing": 26,
+        "hit": 51,
+        "empty": 14,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.6623376623376623
+      },
+      "both": {
+        "n": 48,
+        "exact": 43,
+        "extra": 0,
+        "missing": 6,
+        "hit": 71,
+        "empty": 14,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.922077922077922
+      },
+      "tight": {
+        "n": 48,
+        "exact": 43,
+        "extra": 2,
+        "missing": 3,
+        "hit": 74,
+        "empty": 14,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9736842105263158,
+        "recall": 0.961038961038961
+      },
+      "warrant": {
+        "n": 48,
+        "exact": 42,
+        "extra": 1,
+        "missing": 6,
+        "hit": 71,
+        "empty": 14,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9861111111111112,
+        "recall": 0.922077922077922
+      },
+      "outageOld": {
+        "n": 48,
+        "exact": 36,
+        "extra": 6,
+        "missing": 7,
+        "hit": 70,
+        "empty": 14,
+        "unwanted": 1,
+        "restricted": 0,
+        "precision": 0.9210526315789473,
+        "recall": 0.9090909090909091
+      },
+      "outageGuard": {
+        "n": 48,
+        "exact": 24,
+        "extra": 0,
+        "missing": 31,
+        "hit": 46,
+        "empty": 14,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.5974025974025974
+      }
+    },
+    "validation": {
+      "current": {
+        "n": 48,
+        "exact": 36,
+        "extra": 2,
+        "missing": 19,
+        "hit": 56,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9655172413793104,
+        "recall": 0.7466666666666667
+      },
+      "alwaysExplicit": {
+        "n": 48,
+        "exact": 28,
+        "extra": 0,
+        "missing": 39,
+        "hit": 36,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.48
+      },
+      "both": {
+        "n": 48,
+        "exact": 31,
+        "extra": 0,
+        "missing": 24,
+        "hit": 51,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.68
+      },
+      "tight": {
+        "n": 48,
+        "exact": 33,
+        "extra": 0,
+        "missing": 22,
+        "hit": 53,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.7066666666666667
+      },
+      "warrant": {
+        "n": 48,
+        "exact": 34,
+        "extra": 0,
+        "missing": 21,
+        "hit": 54,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.72
+      },
+      "outageOld": {
+        "n": 48,
+        "exact": 35,
+        "extra": 2,
+        "missing": 20,
+        "hit": 55,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9649122807017544,
+        "recall": 0.7333333333333333
+      },
+      "outageGuard": {
+        "n": 48,
+        "exact": 25,
+        "extra": 0,
+        "missing": 42,
+        "hit": 33,
+        "empty": 20,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.44
+      }
+    },
+    "transfer": {
+      "current": {
+        "n": 96,
+        "exact": 76,
+        "extra": 13,
+        "missing": 8,
+        "hit": 108,
+        "empty": 30,
+        "unwanted": 2,
+        "restricted": 0,
+        "precision": 0.8925619834710744,
+        "recall": 0.9310344827586207
+      },
+      "alwaysExplicit": {
+        "n": 96,
+        "exact": 64,
+        "extra": 5,
+        "missing": 33,
+        "hit": 83,
+        "empty": 30,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9431818181818182,
+        "recall": 0.7155172413793104
+      },
+      "both": {
+        "n": 96,
+        "exact": 78,
+        "extra": 6,
+        "missing": 13,
+        "hit": 103,
+        "empty": 30,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.944954128440367,
+        "recall": 0.8879310344827587
+      },
+      "tight": {
+        "n": 96,
+        "exact": 79,
+        "extra": 6,
+        "missing": 12,
+        "hit": 104,
+        "empty": 30,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9454545454545454,
+        "recall": 0.896551724137931
+      },
+      "warrant": {
+        "n": 96,
+        "exact": 78,
+        "extra": 7,
+        "missing": 11,
+        "hit": 105,
+        "empty": 30,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 0.9375,
+        "recall": 0.9051724137931034
+      },
+      "outageOld": {
+        "n": 96,
+        "exact": 73,
+        "extra": 12,
+        "missing": 13,
+        "hit": 103,
+        "empty": 30,
+        "unwanted": 2,
+        "restricted": 0,
+        "precision": 0.8956521739130435,
+        "recall": 0.8879310344827587
+      },
+      "outageGuard": {
+        "n": 96,
+        "exact": 50,
+        "extra": 0,
+        "missing": 55,
+        "hit": 61,
+        "empty": 30,
+        "unwanted": 0,
+        "restricted": 0,
+        "precision": 1,
+        "recall": 0.5258620689655172
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "A-01",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A6"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "alwaysExplicit": [
+          "A1",
+          "A2"
+        ],
+        "both": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "tight": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "warrant": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "outageOld": [
+          "A1",
+          "A2",
+          "A6"
+        ],
+        "outageGuard": [
+          "A1",
+          "A2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "A6",
+          0.798
+        ]
+      ]
+    },
+    {
+      "id": "A-02",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "alwaysExplicit": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "both": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "tight": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "warrant": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "outageOld": [
+          "A1",
+          "A2",
+          "A4",
+          "A5"
+        ],
+        "outageGuard": [
+          "A1",
+          "A2",
+          "A4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "A4",
+          0.717
+        ],
+        [
+          "A5",
+          0.653
+        ],
+        [
+          "A3",
+          0.485
+        ],
+        [
+          "A6",
+          0.455
+        ]
+      ]
+    },
+    {
+      "id": "A-03",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A5"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A2"
+        ],
+        "alwaysExplicit": [
+          "A1",
+          "A2"
+        ],
+        "both": [
+          "A1",
+          "A2"
+        ],
+        "tight": [
+          "A1",
+          "A2"
+        ],
+        "warrant": [
+          "A1",
+          "A2"
+        ],
+        "outageOld": [
+          "A1",
+          "A2"
+        ],
+        "outageGuard": [
+          "A1",
+          "A2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "A5",
+          0.537
+        ]
+      ]
+    },
+    {
+      "id": "A-04",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2",
+        "A3",
+        "A6"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "alwaysExplicit": [
+          "A1",
+          "A2"
+        ],
+        "both": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "tight": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "warrant": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "outageOld": [
+          "A1",
+          "A2",
+          "A6",
+          "A3"
+        ],
+        "outageGuard": [
+          "A1",
+          "A2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "A3",
+          0.628
+        ],
+        [
+          "A6",
+          0.701
+        ]
+      ]
+    },
+    {
+      "id": "A-05",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A2"
+        ],
+        "alwaysExplicit": [
+          "A1",
+          "A2"
+        ],
+        "both": [
+          "A1",
+          "A2"
+        ],
+        "tight": [
+          "A1",
+          "A2"
+        ],
+        "warrant": [
+          "A1",
+          "A2"
+        ],
+        "outageOld": [
+          "A1",
+          "A2"
+        ],
+        "outageGuard": [
+          "A1",
+          "A2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "A-06",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A2"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A2"
+        ],
+        "alwaysExplicit": [
+          "A1",
+          "A2"
+        ],
+        "both": [
+          "A1",
+          "A2"
+        ],
+        "tight": [
+          "A1",
+          "A2"
+        ],
+        "warrant": [
+          "A1",
+          "A2"
+        ],
+        "outageOld": [
+          "A1",
+          "A2"
+        ],
+        "outageGuard": [
+          "A1",
+          "A2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "A-07",
+      "dataset": "development",
+      "expected": [
+        "A1",
+        "A3"
+      ],
+      "by": {
+        "current": [
+          "A1",
+          "A3"
+        ],
+        "alwaysExplicit": [
+          "A1"
+        ],
+        "both": [
+          "A1",
+          "A3"
+        ],
+        "tight": [
+          "A1",
+          "A3"
+        ],
+        "warrant": [
+          "A1",
+          "A3"
+        ],
+        "outageOld": [
+          "A1",
+          "A3"
+        ],
+        "outageGuard": [
+          "A1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "A3",
+          0.644
+        ]
+      ]
+    },
+    {
+      "id": "A-08",
+      "dataset": "development",
+      "expected": [
+        "A2"
+      ],
+      "by": {
+        "current": [
+          "A2"
+        ],
+        "alwaysExplicit": [
+          "A2"
+        ],
+        "both": [
+          "A2"
+        ],
+        "tight": [
+          "A2"
+        ],
+        "warrant": [
+          "A2"
+        ],
+        "outageOld": [
+          "A2"
+        ],
+        "outageGuard": [
+          "A2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "A-09",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "A-10",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "A-11",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "A-12",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "B-13",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "by": {
+        "current": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "alwaysExplicit": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "both": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "tight": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "warrant": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "outageOld": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "outageGuard": [
+          "B1",
+          "B2",
+          "B6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "B6",
+          0.75
+        ],
+        [
+          "B3",
+          0.374
+        ],
+        [
+          "B4",
+          0.413
+        ],
+        [
+          "B5",
+          0.386
+        ]
+      ]
+    },
+    {
+      "id": "B-14",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B4",
+        "B5"
+      ],
+      "by": {
+        "current": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "alwaysExplicit": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "both": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "tight": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "warrant": [
+          "B1",
+          "B2",
+          "B5",
+          "B4"
+        ],
+        "outageOld": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ],
+        "outageGuard": [
+          "B1",
+          "B2",
+          "B4",
+          "B5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "B4",
+          0.743
+        ],
+        [
+          "B5",
+          0.75
+        ],
+        [
+          "B3",
+          0.46
+        ],
+        [
+          "B6",
+          0.369
+        ]
+      ]
+    },
+    {
+      "id": "B-15",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B6"
+      ],
+      "by": {
+        "current": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "alwaysExplicit": [
+          "B1",
+          "B2"
+        ],
+        "both": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "tight": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "warrant": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "outageOld": [
+          "B1",
+          "B2",
+          "B6"
+        ],
+        "outageGuard": [
+          "B1",
+          "B2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "B6",
+          0.648
+        ]
+      ]
+    },
+    {
+      "id": "B-16",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2",
+        "B3",
+        "B5"
+      ],
+      "by": {
+        "current": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "alwaysExplicit": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "both": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "tight": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "warrant": [
+          "B1",
+          "B2",
+          "B5",
+          "B3"
+        ],
+        "outageOld": [
+          "B1",
+          "B2",
+          "B3",
+          "B5"
+        ],
+        "outageGuard": [
+          "B1",
+          "B2",
+          "B3",
+          "B5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "B3",
+          0.633
+        ],
+        [
+          "B5",
+          0.731
+        ],
+        [
+          "B4",
+          0.582
+        ],
+        [
+          "B6",
+          0.384
+        ]
+      ]
+    },
+    {
+      "id": "B-17",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2"
+      ],
+      "by": {
+        "current": [
+          "B1",
+          "B2"
+        ],
+        "alwaysExplicit": [
+          "B1",
+          "B2"
+        ],
+        "both": [
+          "B1",
+          "B2"
+        ],
+        "tight": [
+          "B1",
+          "B2"
+        ],
+        "warrant": [
+          "B1",
+          "B2"
+        ],
+        "outageOld": [
+          "B1",
+          "B2"
+        ],
+        "outageGuard": [
+          "B1",
+          "B2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "B-18",
+      "dataset": "development",
+      "expected": [
+        "B1",
+        "B2"
+      ],
+      "by": {
+        "current": [
+          "B1",
+          "B2"
+        ],
+        "alwaysExplicit": [
+          "B1",
+          "B2"
+        ],
+        "both": [
+          "B1",
+          "B2"
+        ],
+        "tight": [
+          "B1",
+          "B2"
+        ],
+        "warrant": [
+          "B1",
+          "B2"
+        ],
+        "outageOld": [
+          "B1",
+          "B2"
+        ],
+        "outageGuard": [
+          "B1",
+          "B2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "B-19",
+      "dataset": "development",
+      "expected": [
+        "B1"
+      ],
+      "by": {
+        "current": [
+          "B1"
+        ],
+        "alwaysExplicit": [
+          "B1"
+        ],
+        "both": [
+          "B1"
+        ],
+        "tight": [
+          "B1"
+        ],
+        "warrant": [
+          "B1"
+        ],
+        "outageOld": [
+          "B1"
+        ],
+        "outageGuard": [
+          "B1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "B-20",
+      "dataset": "development",
+      "expected": [
+        "B2",
+        "B6"
+      ],
+      "by": {
+        "current": [
+          "B2",
+          "B6"
+        ],
+        "alwaysExplicit": [
+          "B2"
+        ],
+        "both": [
+          "B2",
+          "B6"
+        ],
+        "tight": [
+          "B2",
+          "B6"
+        ],
+        "warrant": [
+          "B2",
+          "B6"
+        ],
+        "outageOld": [
+          "B2",
+          "B6"
+        ],
+        "outageGuard": [
+          "B2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "B6",
+          0.783
+        ]
+      ]
+    },
+    {
+      "id": "B-21",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "B-22",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "B-23",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "B-24",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "C-25",
+      "dataset": "development",
+      "expected": [
+        "C1"
+      ],
+      "by": {
+        "current": [
+          "C1"
+        ],
+        "alwaysExplicit": [
+          "C1"
+        ],
+        "both": [
+          "C1"
+        ],
+        "tight": [
+          "C1"
+        ],
+        "warrant": [
+          "C1"
+        ],
+        "outageOld": [
+          "C1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C1",
+          0.69
+        ]
+      ]
+    },
+    {
+      "id": "C-26",
+      "dataset": "development",
+      "expected": [
+        "C4"
+      ],
+      "by": {
+        "current": [
+          "C4"
+        ],
+        "alwaysExplicit": [
+          "C4"
+        ],
+        "both": [
+          "C4"
+        ],
+        "tight": [
+          "C4"
+        ],
+        "warrant": [
+          "C4"
+        ],
+        "outageOld": [
+          "C4"
+        ],
+        "outageGuard": [
+          "C4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C4",
+          0.644
+        ],
+        [
+          "C1",
+          0.384
+        ],
+        [
+          "C2",
+          0.446
+        ],
+        [
+          "C3",
+          0.259
+        ],
+        [
+          "C5",
+          0.332
+        ],
+        [
+          "C6",
+          0.392
+        ]
+      ]
+    },
+    {
+      "id": "C-27",
+      "dataset": "development",
+      "expected": [
+        "C6"
+      ],
+      "by": {
+        "current": [
+          "C6"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "C6"
+        ],
+        "tight": [
+          "C6"
+        ],
+        "warrant": [
+          "C6"
+        ],
+        "outageOld": [
+          "C6"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C6",
+          0.685
+        ],
+        [
+          "C1",
+          0.298
+        ],
+        [
+          "C2",
+          0.463
+        ],
+        [
+          "C3",
+          0.38
+        ],
+        [
+          "C4",
+          0.427
+        ],
+        [
+          "C5",
+          0.356
+        ]
+      ]
+    },
+    {
+      "id": "C-28",
+      "dataset": "development",
+      "expected": [
+        "C3"
+      ],
+      "by": {
+        "current": [
+          "C3"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "C3"
+        ],
+        "tight": [
+          "C3"
+        ],
+        "warrant": [
+          "C3"
+        ],
+        "outageOld": [
+          "C3"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C3",
+          0.676
+        ],
+        [
+          "C1",
+          0.382
+        ],
+        [
+          "C2",
+          0.446
+        ],
+        [
+          "C4",
+          0.422
+        ],
+        [
+          "C5",
+          0.475
+        ],
+        [
+          "C6",
+          0.365
+        ]
+      ]
+    },
+    {
+      "id": "C-29",
+      "dataset": "development",
+      "expected": [
+        "C4"
+      ],
+      "by": {
+        "current": [
+          "C4"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [
+          "C4"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C4",
+          0.485
+        ]
+      ]
+    },
+    {
+      "id": "C-30",
+      "dataset": "development",
+      "expected": [
+        "C3",
+        "C5"
+      ],
+      "by": {
+        "current": [
+          "C5",
+          "C3"
+        ],
+        "alwaysExplicit": [
+          "C5",
+          "C3"
+        ],
+        "both": [
+          "C5",
+          "C3"
+        ],
+        "tight": [
+          "C5",
+          "C3"
+        ],
+        "warrant": [
+          "C5",
+          "C3"
+        ],
+        "outageOld": [
+          "C5",
+          "C3"
+        ],
+        "outageGuard": [
+          "C5",
+          "C3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C3",
+          0.69
+        ],
+        [
+          "C5",
+          0.692
+        ],
+        [
+          "C1",
+          0.361
+        ],
+        [
+          "C2",
+          0.36
+        ],
+        [
+          "C4",
+          0.369
+        ],
+        [
+          "C6",
+          0.337
+        ]
+      ]
+    },
+    {
+      "id": "C-31",
+      "dataset": "development",
+      "expected": [
+        "C2",
+        "C6"
+      ],
+      "by": {
+        "current": [
+          "C6",
+          "C2"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "C6",
+          "C2"
+        ],
+        "tight": [
+          "C6",
+          "C2"
+        ],
+        "warrant": [
+          "C6",
+          "C2"
+        ],
+        "outageOld": [
+          "C2",
+          "C6"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C2",
+          0.637
+        ],
+        [
+          "C6",
+          0.674
+        ],
+        [
+          "C1",
+          0.404
+        ],
+        [
+          "C3",
+          0.457
+        ],
+        [
+          "C4",
+          0.471
+        ],
+        [
+          "C5",
+          0.43
+        ]
+      ]
+    },
+    {
+      "id": "C-32",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "C-33",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [
+          "C1"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "C1"
+        ],
+        "tight": [
+          "C1"
+        ],
+        "warrant": [
+          "C1"
+        ],
+        "outageOld": [
+          "C1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "C1",
+          0.66
+        ],
+        [
+          "C2",
+          0.393
+        ],
+        [
+          "C3",
+          0.238
+        ],
+        [
+          "C4",
+          0.422
+        ],
+        [
+          "C5",
+          0.352
+        ],
+        [
+          "C6",
+          0.274
+        ]
+      ]
+    },
+    {
+      "id": "C-34",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "C-35",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "C-36",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "D-37",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D6"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2"
+        ],
+        "both": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "tight": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "warrant": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "outageOld": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D6",
+          0.901
+        ]
+      ]
+    },
+    {
+      "id": "D-38",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D4"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "both": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "tight": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "warrant": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "outageOld": [
+          "D1",
+          "D2",
+          "D4"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2",
+          "D4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D4",
+          0.691
+        ]
+      ]
+    },
+    {
+      "id": "D-39",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D6"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2"
+        ],
+        "both": [
+          "D1",
+          "D2"
+        ],
+        "tight": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "warrant": [
+          "D1",
+          "D2",
+          "D6"
+        ],
+        "outageOld": [
+          "D1",
+          "D2"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D3",
+          0.419
+        ],
+        [
+          "D4",
+          0.334
+        ],
+        [
+          "D5",
+          0.436
+        ],
+        [
+          "D6",
+          0.582
+        ]
+      ]
+    },
+    {
+      "id": "D-40",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "both": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "tight": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "warrant": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "outageOld": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2",
+          "D4",
+          "D3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D3",
+          0.682
+        ],
+        [
+          "D4",
+          0.831
+        ],
+        [
+          "D5",
+          0.571
+        ],
+        [
+          "D6",
+          0.453
+        ]
+      ]
+    },
+    {
+      "id": "D-41",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2",
+        "D4",
+        "D5"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "both": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "tight": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "warrant": [
+          "D1",
+          "D2",
+          "D4",
+          "D5"
+        ],
+        "outageOld": [
+          "D1",
+          "D2",
+          "D5",
+          "D4"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2",
+          "D5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D4",
+          0.696
+        ],
+        [
+          "D5",
+          0.653
+        ],
+        [
+          "D3",
+          0.521
+        ],
+        [
+          "D6",
+          0.393
+        ]
+      ]
+    },
+    {
+      "id": "D-42",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2"
+        ],
+        "both": [
+          "D1",
+          "D2"
+        ],
+        "tight": [
+          "D1",
+          "D2"
+        ],
+        "warrant": [
+          "D1",
+          "D2"
+        ],
+        "outageOld": [
+          "D1",
+          "D2"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "D-43",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D2"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D2"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D2"
+        ],
+        "both": [
+          "D1",
+          "D2"
+        ],
+        "tight": [
+          "D1",
+          "D2"
+        ],
+        "warrant": [
+          "D1",
+          "D2"
+        ],
+        "outageOld": [
+          "D1",
+          "D2"
+        ],
+        "outageGuard": [
+          "D1",
+          "D2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "D-44",
+      "dataset": "development",
+      "expected": [
+        "D2",
+        "D6"
+      ],
+      "by": {
+        "current": [
+          "D2",
+          "D6"
+        ],
+        "alwaysExplicit": [
+          "D2"
+        ],
+        "both": [
+          "D2",
+          "D6"
+        ],
+        "tight": [
+          "D2",
+          "D6"
+        ],
+        "warrant": [
+          "D2",
+          "D6"
+        ],
+        "outageOld": [
+          "D2",
+          "D6"
+        ],
+        "outageGuard": [
+          "D2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D6",
+          0.662
+        ]
+      ]
+    },
+    {
+      "id": "D-45",
+      "dataset": "development",
+      "expected": [
+        "D1",
+        "D3"
+      ],
+      "by": {
+        "current": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "alwaysExplicit": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "both": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "tight": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "warrant": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "outageOld": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "outageGuard": [
+          "D1",
+          "D3",
+          "D4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "D3",
+          0.704
+        ],
+        [
+          "D4",
+          0.628
+        ]
+      ]
+    },
+    {
+      "id": "D-46",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "D-47",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "D-48",
+      "dataset": "development",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "E-01",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E2"
+      ],
+      "by": {
+        "current": [
+          "E1",
+          "E2"
+        ],
+        "alwaysExplicit": [
+          "E1",
+          "E2"
+        ],
+        "both": [
+          "E1",
+          "E2"
+        ],
+        "tight": [
+          "E1",
+          "E2"
+        ],
+        "warrant": [
+          "E1",
+          "E2"
+        ],
+        "outageOld": [
+          "E1",
+          "E2"
+        ],
+        "outageGuard": [
+          "E1",
+          "E2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "E2",
+          0.682
+        ],
+        [
+          "E3",
+          0.42
+        ],
+        [
+          "E4",
+          0.469
+        ],
+        [
+          "E5",
+          0.435
+        ]
+      ]
+    },
+    {
+      "id": "E-02",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E4"
+      ],
+      "by": {
+        "current": [
+          "E1",
+          "E4"
+        ],
+        "alwaysExplicit": [
+          "E1"
+        ],
+        "both": [
+          "E1",
+          "E4"
+        ],
+        "tight": [
+          "E1",
+          "E4"
+        ],
+        "warrant": [
+          "E1",
+          "E4"
+        ],
+        "outageOld": [
+          "E1",
+          "E4"
+        ],
+        "outageGuard": [
+          "E1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "E4",
+          0.731
+        ]
+      ]
+    },
+    {
+      "id": "E-03",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E3"
+      ],
+      "by": {
+        "current": [
+          "E1"
+        ],
+        "alwaysExplicit": [
+          "E1"
+        ],
+        "both": [
+          "E1"
+        ],
+        "tight": [
+          "E1"
+        ],
+        "warrant": [
+          "E1"
+        ],
+        "outageOld": [
+          "E1"
+        ],
+        "outageGuard": [
+          "E1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "E-04",
+      "dataset": "second",
+      "expected": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "by": {
+        "current": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "alwaysExplicit": [
+          "E1"
+        ],
+        "both": [
+          "E1",
+          "E4"
+        ],
+        "tight": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "warrant": [
+          "E1",
+          "E4"
+        ],
+        "outageOld": [
+          "E1",
+          "E5",
+          "E4"
+        ],
+        "outageGuard": [
+          "E1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "E4",
+          0.662
+        ],
+        [
+          "E5",
+          0.585
+        ],
+        [
+          "E2",
+          0.423
+        ],
+        [
+          "E3",
+          0.319
+        ]
+      ]
+    },
+    {
+      "id": "E-05",
+      "dataset": "second",
+      "expected": [
+        "E4"
+      ],
+      "by": {
+        "current": [
+          "E4"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "E4"
+        ],
+        "tight": [
+          "E4"
+        ],
+        "warrant": [
+          "E4"
+        ],
+        "outageOld": [
+          "E4"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "E4",
+          0.751
+        ]
+      ]
+    },
+    {
+      "id": "E-06",
+      "dataset": "second",
+      "expected": [
+        "E1"
+      ],
+      "by": {
+        "current": [
+          "E1",
+          "E2"
+        ],
+        "alwaysExplicit": [
+          "E1"
+        ],
+        "both": [
+          "E1"
+        ],
+        "tight": [
+          "E1"
+        ],
+        "warrant": [
+          "E1"
+        ],
+        "outageOld": [
+          "E1",
+          "E2"
+        ],
+        "outageGuard": [
+          "E1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "E2",
+          0.548
+        ]
+      ]
+    },
+    {
+      "id": "E-07",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "E-08",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "F-09",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F4"
+      ],
+      "by": {
+        "current": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "alwaysExplicit": [
+          "F1",
+          "F2"
+        ],
+        "both": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "tight": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "warrant": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "outageOld": [
+          "F1",
+          "F2",
+          "F4"
+        ],
+        "outageGuard": [
+          "F1",
+          "F2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "F4",
+          0.784
+        ],
+        [
+          "F3",
+          0.49
+        ],
+        [
+          "F5",
+          0.387
+        ]
+      ]
+    },
+    {
+      "id": "F-10",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F3"
+      ],
+      "by": {
+        "current": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "alwaysExplicit": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "both": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "tight": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "warrant": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "outageOld": [
+          "F1",
+          "F2"
+        ],
+        "outageGuard": [
+          "F1",
+          "F2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "F3",
+          0.59
+        ],
+        [
+          "F4",
+          0.46
+        ],
+        [
+          "F5",
+          0.385
+        ]
+      ]
+    },
+    {
+      "id": "F-11",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F5"
+      ],
+      "by": {
+        "current": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "alwaysExplicit": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "both": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "tight": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "warrant": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "outageOld": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "outageGuard": [
+          "F1",
+          "F2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "F5",
+          0.563
+        ],
+        [
+          "F3",
+          0.31
+        ],
+        [
+          "F4",
+          0.356
+        ]
+      ]
+    },
+    {
+      "id": "F-12",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2",
+        "F3",
+        "F5"
+      ],
+      "by": {
+        "current": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "alwaysExplicit": [
+          "F1",
+          "F2"
+        ],
+        "both": [
+          "F1",
+          "F2"
+        ],
+        "tight": [
+          "F1",
+          "F2",
+          "F5",
+          "F3"
+        ],
+        "warrant": [
+          "F1",
+          "F2"
+        ],
+        "outageOld": [
+          "F1",
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "outageGuard": [
+          "F1",
+          "F2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "F3",
+          0.566
+        ],
+        [
+          "F5",
+          0.593
+        ],
+        [
+          "F4",
+          0.524
+        ]
+      ]
+    },
+    {
+      "id": "F-13",
+      "dataset": "second",
+      "expected": [
+        "F2",
+        "F4"
+      ],
+      "by": {
+        "current": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "alwaysExplicit": [
+          "F2"
+        ],
+        "both": [
+          "F2",
+          "F4"
+        ],
+        "tight": [
+          "F2",
+          "F4"
+        ],
+        "warrant": [
+          "F2",
+          "F4"
+        ],
+        "outageOld": [
+          "F2",
+          "F4",
+          "F5"
+        ],
+        "outageGuard": [
+          "F2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "F4",
+          0.734
+        ],
+        [
+          "F5",
+          0.498
+        ]
+      ]
+    },
+    {
+      "id": "F-14",
+      "dataset": "second",
+      "expected": [
+        "F1"
+      ],
+      "by": {
+        "current": [
+          "F1"
+        ],
+        "alwaysExplicit": [
+          "F1"
+        ],
+        "both": [
+          "F1"
+        ],
+        "tight": [
+          "F1"
+        ],
+        "warrant": [
+          "F1"
+        ],
+        "outageOld": [
+          "F1"
+        ],
+        "outageGuard": [
+          "F1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "F-15",
+      "dataset": "second",
+      "expected": [
+        "F1",
+        "F2"
+      ],
+      "by": {
+        "current": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "alwaysExplicit": [
+          "F1",
+          "F2"
+        ],
+        "both": [
+          "F1",
+          "F2"
+        ],
+        "tight": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "warrant": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "outageOld": [
+          "F1",
+          "F2",
+          "F5"
+        ],
+        "outageGuard": [
+          "F1",
+          "F2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "F5",
+          0.6
+        ]
+      ]
+    },
+    {
+      "id": "F-16",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "G-17",
+      "dataset": "second",
+      "expected": [
+        "G2"
+      ],
+      "by": {
+        "current": [
+          "G2"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "G2"
+        ],
+        "tight": [
+          "G2"
+        ],
+        "warrant": [
+          "G2"
+        ],
+        "outageOld": [
+          "G2"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "G2",
+          0.801
+        ]
+      ]
+    },
+    {
+      "id": "G-18",
+      "dataset": "second",
+      "expected": [
+        "G1"
+      ],
+      "by": {
+        "current": [
+          "G1"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "G1"
+        ],
+        "tight": [
+          "G1"
+        ],
+        "warrant": [
+          "G1"
+        ],
+        "outageOld": [
+          "G1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "G1",
+          0.707
+        ]
+      ]
+    },
+    {
+      "id": "G-19",
+      "dataset": "second",
+      "expected": [
+        "G3",
+        "G5"
+      ],
+      "by": {
+        "current": [
+          "G5",
+          "G3"
+        ],
+        "alwaysExplicit": [
+          "G5",
+          "G3"
+        ],
+        "both": [
+          "G5",
+          "G3"
+        ],
+        "tight": [
+          "G5",
+          "G3"
+        ],
+        "warrant": [
+          "G5",
+          "G3"
+        ],
+        "outageOld": [
+          "G3",
+          "G5"
+        ],
+        "outageGuard": [
+          "G3",
+          "G5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "G3",
+          0.616
+        ],
+        [
+          "G5",
+          0.632
+        ],
+        [
+          "G1",
+          0.407
+        ],
+        [
+          "G2",
+          0.466
+        ],
+        [
+          "G4",
+          0.394
+        ]
+      ]
+    },
+    {
+      "id": "G-20",
+      "dataset": "second",
+      "expected": [
+        "G1",
+        "G4"
+      ],
+      "by": {
+        "current": [
+          "G4",
+          "G1"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "G4",
+          "G1"
+        ],
+        "tight": [
+          "G4",
+          "G1"
+        ],
+        "warrant": [
+          "G4",
+          "G1"
+        ],
+        "outageOld": [
+          "G1",
+          "G4"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "G1",
+          0.573
+        ],
+        [
+          "G4",
+          0.731
+        ],
+        [
+          "G2",
+          0.503
+        ],
+        [
+          "G3",
+          0.449
+        ],
+        [
+          "G5",
+          0.388
+        ]
+      ]
+    },
+    {
+      "id": "G-21",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "G-22",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "G1",
+          0.352
+        ],
+        [
+          "G2",
+          0.441
+        ],
+        [
+          "G3",
+          0.442
+        ],
+        [
+          "G4",
+          0.266
+        ],
+        [
+          "G5",
+          0.513
+        ]
+      ]
+    },
+    {
+      "id": "G-23",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "G-24",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "H-25",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H4"
+      ],
+      "by": {
+        "current": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "alwaysExplicit": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "both": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "tight": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "warrant": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "outageOld": [
+          "H1",
+          "H2",
+          "H4"
+        ],
+        "outageGuard": [
+          "H1",
+          "H2",
+          "H4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "H4",
+          0.833
+        ],
+        [
+          "H3",
+          0.46
+        ],
+        [
+          "H5",
+          0.487
+        ]
+      ]
+    },
+    {
+      "id": "H-26",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H5"
+      ],
+      "by": {
+        "current": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "alwaysExplicit": [
+          "H1",
+          "H2"
+        ],
+        "both": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "tight": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "warrant": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "outageOld": [
+          "H1",
+          "H2",
+          "H5"
+        ],
+        "outageGuard": [
+          "H1",
+          "H2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "H5",
+          0.79
+        ]
+      ]
+    },
+    {
+      "id": "H-27",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H3"
+      ],
+      "by": {
+        "current": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "alwaysExplicit": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "both": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "tight": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "warrant": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "outageOld": [
+          "H1",
+          "H2"
+        ],
+        "outageGuard": [
+          "H1",
+          "H2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "H3",
+          0.64
+        ],
+        [
+          "H4",
+          0.536
+        ],
+        [
+          "H5",
+          0.47
+        ]
+      ]
+    },
+    {
+      "id": "H-28",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2",
+        "H3",
+        "H4"
+      ],
+      "by": {
+        "current": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "alwaysExplicit": [
+          "H1",
+          "H2"
+        ],
+        "both": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "tight": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "warrant": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "outageOld": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "outageGuard": [
+          "H1",
+          "H2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "H3",
+          0.672
+        ],
+        [
+          "H4",
+          0.641
+        ]
+      ]
+    },
+    {
+      "id": "H-29",
+      "dataset": "second",
+      "expected": [
+        "H2",
+        "H5"
+      ],
+      "by": {
+        "current": [
+          "H2",
+          "H5"
+        ],
+        "alwaysExplicit": [
+          "H2"
+        ],
+        "both": [
+          "H2",
+          "H5"
+        ],
+        "tight": [
+          "H2",
+          "H5"
+        ],
+        "warrant": [
+          "H2",
+          "H5"
+        ],
+        "outageOld": [
+          "H2",
+          "H5"
+        ],
+        "outageGuard": [
+          "H2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "H5",
+          0.599
+        ]
+      ]
+    },
+    {
+      "id": "H-30",
+      "dataset": "second",
+      "expected": [
+        "H1",
+        "H2"
+      ],
+      "by": {
+        "current": [
+          "H1",
+          "H2"
+        ],
+        "alwaysExplicit": [
+          "H1",
+          "H2"
+        ],
+        "both": [
+          "H1",
+          "H2"
+        ],
+        "tight": [
+          "H1",
+          "H2"
+        ],
+        "warrant": [
+          "H1",
+          "H2"
+        ],
+        "outageOld": [
+          "H1",
+          "H2"
+        ],
+        "outageGuard": [
+          "H1",
+          "H2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "H-31",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "H-32",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "I-33",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "by": {
+        "current": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "alwaysExplicit": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "both": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "tight": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "warrant": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "outageOld": [
+          "I1",
+          "I2",
+          "I3",
+          "I5"
+        ],
+        "outageGuard": [
+          "I1",
+          "I2",
+          "I3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "I3",
+          0.641
+        ],
+        [
+          "I5",
+          0.338
+        ],
+        [
+          "I4",
+          0.314
+        ]
+      ]
+    },
+    {
+      "id": "I-34",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I4"
+      ],
+      "by": {
+        "current": [
+          "I1",
+          "I2"
+        ],
+        "alwaysExplicit": [
+          "I1",
+          "I2"
+        ],
+        "both": [
+          "I1",
+          "I2"
+        ],
+        "tight": [
+          "I1",
+          "I2"
+        ],
+        "warrant": [
+          "I1",
+          "I2"
+        ],
+        "outageOld": [
+          "I1",
+          "I2"
+        ],
+        "outageGuard": [
+          "I1",
+          "I2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "I4",
+          0.514
+        ]
+      ]
+    },
+    {
+      "id": "I-35",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I5"
+      ],
+      "by": {
+        "current": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "alwaysExplicit": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "both": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "tight": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "warrant": [
+          "I1",
+          "I2",
+          "I5"
+        ],
+        "outageOld": [
+          "I1",
+          "I2"
+        ],
+        "outageGuard": [
+          "I1",
+          "I2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "I3",
+          0.386
+        ],
+        [
+          "I4",
+          0.388
+        ],
+        [
+          "I5",
+          0.617
+        ]
+      ]
+    },
+    {
+      "id": "I-36",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2",
+        "I3",
+        "I4"
+      ],
+      "by": {
+        "current": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "alwaysExplicit": [
+          "I1",
+          "I2"
+        ],
+        "both": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "tight": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "warrant": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "outageOld": [
+          "I1",
+          "I2",
+          "I4",
+          "I3"
+        ],
+        "outageGuard": [
+          "I1",
+          "I2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "I3",
+          0.668
+        ],
+        [
+          "I4",
+          0.715
+        ],
+        [
+          "I5",
+          0.448
+        ]
+      ]
+    },
+    {
+      "id": "I-37",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I3",
+        "I5"
+      ],
+      "by": {
+        "current": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "alwaysExplicit": [
+          "I1"
+        ],
+        "both": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "tight": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "warrant": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "outageOld": [
+          "I1",
+          "I3",
+          "I5"
+        ],
+        "outageGuard": [
+          "I1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "I3",
+          0.631
+        ],
+        [
+          "I5",
+          0.568
+        ]
+      ]
+    },
+    {
+      "id": "I-38",
+      "dataset": "second",
+      "expected": [
+        "I1"
+      ],
+      "by": {
+        "current": [
+          "I1"
+        ],
+        "alwaysExplicit": [
+          "I1"
+        ],
+        "both": [
+          "I1"
+        ],
+        "tight": [
+          "I1"
+        ],
+        "warrant": [
+          "I1"
+        ],
+        "outageOld": [
+          "I1"
+        ],
+        "outageGuard": [
+          "I1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "I-39",
+      "dataset": "second",
+      "expected": [
+        "I1",
+        "I2"
+      ],
+      "by": {
+        "current": [
+          "I1",
+          "I2"
+        ],
+        "alwaysExplicit": [
+          "I1",
+          "I2"
+        ],
+        "both": [
+          "I1",
+          "I2"
+        ],
+        "tight": [
+          "I1",
+          "I2"
+        ],
+        "warrant": [
+          "I1",
+          "I2"
+        ],
+        "outageOld": [
+          "I1",
+          "I2"
+        ],
+        "outageGuard": [
+          "I1",
+          "I2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "I-40",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "J-41",
+      "dataset": "second",
+      "expected": [
+        "J5"
+      ],
+      "by": {
+        "current": [
+          "J5"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "J5"
+        ],
+        "tight": [
+          "J5"
+        ],
+        "warrant": [
+          "J5"
+        ],
+        "outageOld": [
+          "J5"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "J5",
+          0.817
+        ],
+        [
+          "J1",
+          0.39
+        ],
+        [
+          "J2",
+          0.371
+        ],
+        [
+          "J3",
+          0.396
+        ],
+        [
+          "J4",
+          0.467
+        ]
+      ]
+    },
+    {
+      "id": "J-42",
+      "dataset": "second",
+      "expected": [
+        "J3"
+      ],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "J-43",
+      "dataset": "second",
+      "expected": [
+        "J3",
+        "J4"
+      ],
+      "by": {
+        "current": [
+          "J4",
+          "J3"
+        ],
+        "alwaysExplicit": [
+          "J4",
+          "J3"
+        ],
+        "both": [
+          "J4",
+          "J3"
+        ],
+        "tight": [
+          "J4",
+          "J3"
+        ],
+        "warrant": [
+          "J4",
+          "J3"
+        ],
+        "outageOld": [
+          "J4",
+          "J3"
+        ],
+        "outageGuard": [
+          "J4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "J3",
+          0.686
+        ],
+        [
+          "J4",
+          0.714
+        ],
+        [
+          "J1",
+          0.438
+        ],
+        [
+          "J2",
+          0.392
+        ],
+        [
+          "J5",
+          0.476
+        ]
+      ]
+    },
+    {
+      "id": "J-44",
+      "dataset": "second",
+      "expected": [
+        "J1",
+        "J2"
+      ],
+      "by": {
+        "current": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "J1",
+          "J2"
+        ],
+        "tight": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "warrant": [
+          "J1",
+          "J2"
+        ],
+        "outageOld": [
+          "J1",
+          "J3"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "J1",
+          0.647
+        ],
+        [
+          "J3",
+          0.567
+        ],
+        [
+          "J2",
+          0.675
+        ],
+        [
+          "J4",
+          0.471
+        ],
+        [
+          "J5",
+          0.457
+        ]
+      ]
+    },
+    {
+      "id": "J-45",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "J-46",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [
+          "J1"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [
+          "J1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "J1",
+          0.539
+        ]
+      ]
+    },
+    {
+      "id": "J-47",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "J-48",
+      "dataset": "second",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "a-q1",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a2",
+        "a3"
+      ],
+      "by": {
+        "current": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "alwaysExplicit": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "both": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "tight": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "warrant": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "outageOld": [
+          "a1",
+          "a2",
+          "a3"
+        ],
+        "outageGuard": [
+          "a1",
+          "a2",
+          "a3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "a2",
+          0.652
+        ],
+        [
+          "a3",
+          0.689
+        ],
+        [
+          "a4",
+          0.334
+        ],
+        [
+          "a5",
+          0.346
+        ],
+        [
+          "a6",
+          0.387
+        ]
+      ]
+    },
+    {
+      "id": "a-q2",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a4",
+        "a5"
+      ],
+      "by": {
+        "current": [
+          "a1"
+        ],
+        "alwaysExplicit": [
+          "a1"
+        ],
+        "both": [
+          "a1"
+        ],
+        "tight": [
+          "a1"
+        ],
+        "warrant": [
+          "a1"
+        ],
+        "outageOld": [
+          "a1"
+        ],
+        "outageGuard": [
+          "a1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "a-q3",
+      "dataset": "validation",
+      "expected": [
+        "a1"
+      ],
+      "by": {
+        "current": [
+          "a1"
+        ],
+        "alwaysExplicit": [
+          "a1"
+        ],
+        "both": [
+          "a1"
+        ],
+        "tight": [
+          "a1"
+        ],
+        "warrant": [
+          "a1"
+        ],
+        "outageOld": [
+          "a1"
+        ],
+        "outageGuard": [
+          "a1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "a-q4",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a6"
+      ],
+      "by": {
+        "current": [
+          "a1",
+          "a6"
+        ],
+        "alwaysExplicit": [
+          "a1"
+        ],
+        "both": [
+          "a1"
+        ],
+        "tight": [
+          "a1"
+        ],
+        "warrant": [
+          "a1"
+        ],
+        "outageOld": [
+          "a1",
+          "a6"
+        ],
+        "outageGuard": [
+          "a1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "a6",
+          0.481
+        ]
+      ]
+    },
+    {
+      "id": "a-q5",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "a-q6",
+      "dataset": "validation",
+      "expected": [
+        "a1",
+        "a2",
+        "a3",
+        "a4"
+      ],
+      "by": {
+        "current": [
+          "a1",
+          "a3",
+          "a2",
+          "a4"
+        ],
+        "alwaysExplicit": [
+          "a1"
+        ],
+        "both": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "tight": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "warrant": [
+          "a1",
+          "a3",
+          "a2"
+        ],
+        "outageOld": [
+          "a1",
+          "a2",
+          "a3",
+          "a4"
+        ],
+        "outageGuard": [
+          "a1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "a2",
+          0.646
+        ],
+        [
+          "a3",
+          0.661
+        ],
+        [
+          "a4",
+          0.466
+        ],
+        [
+          "a5",
+          0.495
+        ],
+        [
+          "a6",
+          0.428
+        ]
+      ]
+    },
+    {
+      "id": "a-q7",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "a-q8",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "b-q1",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "b-q2",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b1",
+        "b5"
+      ],
+      "by": {
+        "current": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "alwaysExplicit": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "both": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "tight": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "warrant": [
+          "b3",
+          "b5",
+          "b1"
+        ],
+        "outageOld": [
+          "b3",
+          "b1",
+          "b5"
+        ],
+        "outageGuard": [
+          "b3",
+          "b1",
+          "b5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "b1",
+          0.699
+        ],
+        [
+          "b5",
+          0.713
+        ],
+        [
+          "b2",
+          0.395
+        ],
+        [
+          "b4",
+          0.349
+        ],
+        [
+          "b6",
+          0.37
+        ]
+      ]
+    },
+    {
+      "id": "b-q3",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "b-q4",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b4",
+        "b6"
+      ],
+      "by": {
+        "current": [
+          "b3",
+          "b4"
+        ],
+        "alwaysExplicit": [
+          "b3"
+        ],
+        "both": [
+          "b3",
+          "b4"
+        ],
+        "tight": [
+          "b3",
+          "b4"
+        ],
+        "warrant": [
+          "b3",
+          "b4"
+        ],
+        "outageOld": [
+          "b3",
+          "b4"
+        ],
+        "outageGuard": [
+          "b3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "b4",
+          0.617
+        ]
+      ]
+    },
+    {
+      "id": "b-q5",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b2"
+      ],
+      "by": {
+        "current": [
+          "b3",
+          "b2"
+        ],
+        "alwaysExplicit": [
+          "b3"
+        ],
+        "both": [
+          "b3"
+        ],
+        "tight": [
+          "b3",
+          "b2"
+        ],
+        "warrant": [
+          "b3",
+          "b2"
+        ],
+        "outageOld": [
+          "b3",
+          "b2"
+        ],
+        "outageGuard": [
+          "b3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "b2",
+          0.596
+        ]
+      ]
+    },
+    {
+      "id": "b-q6",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "b-q7",
+      "dataset": "validation",
+      "expected": [
+        "b3"
+      ],
+      "by": {
+        "current": [
+          "b3"
+        ],
+        "alwaysExplicit": [
+          "b3"
+        ],
+        "both": [
+          "b3"
+        ],
+        "tight": [
+          "b3"
+        ],
+        "warrant": [
+          "b3"
+        ],
+        "outageOld": [
+          "b3"
+        ],
+        "outageGuard": [
+          "b3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "b1",
+          0.427
+        ],
+        [
+          "b2",
+          0.361
+        ],
+        [
+          "b4",
+          0.32
+        ],
+        [
+          "b5",
+          0.312
+        ],
+        [
+          "b6",
+          0.334
+        ]
+      ]
+    },
+    {
+      "id": "b-q8",
+      "dataset": "validation",
+      "expected": [
+        "b3",
+        "b1",
+        "b2",
+        "b5"
+      ],
+      "by": {
+        "current": [
+          "b3",
+          "b1",
+          "b6",
+          "b4"
+        ],
+        "alwaysExplicit": [
+          "b3"
+        ],
+        "both": [
+          "b3",
+          "b1"
+        ],
+        "tight": [
+          "b3",
+          "b1"
+        ],
+        "warrant": [
+          "b3",
+          "b1"
+        ],
+        "outageOld": [
+          "b3",
+          "b4",
+          "b6",
+          "b1"
+        ],
+        "outageGuard": [
+          "b3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "b1",
+          0.673
+        ],
+        [
+          "b4",
+          0.524
+        ],
+        [
+          "b6",
+          0.55
+        ]
+      ]
+    },
+    {
+      "id": "c-q1",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c1"
+      ],
+      "by": {
+        "current": [
+          "c5",
+          "c1"
+        ],
+        "alwaysExplicit": [
+          "c5"
+        ],
+        "both": [
+          "c5",
+          "c1"
+        ],
+        "tight": [
+          "c5",
+          "c1"
+        ],
+        "warrant": [
+          "c5",
+          "c1"
+        ],
+        "outageOld": [
+          "c5",
+          "c1"
+        ],
+        "outageGuard": [
+          "c5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "c1",
+          0.604
+        ]
+      ]
+    },
+    {
+      "id": "c-q2",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c2",
+        "c3"
+      ],
+      "by": {
+        "current": [
+          "c5"
+        ],
+        "alwaysExplicit": [
+          "c5"
+        ],
+        "both": [
+          "c5"
+        ],
+        "tight": [
+          "c5"
+        ],
+        "warrant": [
+          "c5"
+        ],
+        "outageOld": [
+          "c5"
+        ],
+        "outageGuard": [
+          "c5"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "c-q3",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "c-q4",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "c-q5",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c4",
+        "c6"
+      ],
+      "by": {
+        "current": [
+          "c5"
+        ],
+        "alwaysExplicit": [
+          "c5"
+        ],
+        "both": [
+          "c5"
+        ],
+        "tight": [
+          "c5"
+        ],
+        "warrant": [
+          "c5"
+        ],
+        "outageOld": [
+          "c5"
+        ],
+        "outageGuard": [
+          "c5"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "c-q6",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "c-q7",
+      "dataset": "validation",
+      "expected": [
+        "c5",
+        "c1",
+        "c2"
+      ],
+      "by": {
+        "current": [
+          "c5",
+          "c1"
+        ],
+        "alwaysExplicit": [
+          "c5"
+        ],
+        "both": [
+          "c5",
+          "c1"
+        ],
+        "tight": [
+          "c5",
+          "c1"
+        ],
+        "warrant": [
+          "c5",
+          "c1"
+        ],
+        "outageOld": [
+          "c5",
+          "c1"
+        ],
+        "outageGuard": [
+          "c5"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "c1",
+          0.613
+        ]
+      ]
+    },
+    {
+      "id": "c-q8",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "d-q1",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d3"
+      ],
+      "by": {
+        "current": [
+          "d4"
+        ],
+        "alwaysExplicit": [
+          "d4"
+        ],
+        "both": [
+          "d4"
+        ],
+        "tight": [
+          "d4"
+        ],
+        "warrant": [
+          "d4"
+        ],
+        "outageOld": [
+          "d4"
+        ],
+        "outageGuard": [
+          "d4"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "d-q2",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "d-q3",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d2",
+        "d5"
+      ],
+      "by": {
+        "current": [
+          "d4"
+        ],
+        "alwaysExplicit": [
+          "d4"
+        ],
+        "both": [
+          "d4"
+        ],
+        "tight": [
+          "d4"
+        ],
+        "warrant": [
+          "d4"
+        ],
+        "outageOld": [
+          "d4"
+        ],
+        "outageGuard": [
+          "d4"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "d-q4",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "d-q5",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d1",
+        "d6"
+      ],
+      "by": {
+        "current": [
+          "d4"
+        ],
+        "alwaysExplicit": [
+          "d4"
+        ],
+        "both": [
+          "d4"
+        ],
+        "tight": [
+          "d4"
+        ],
+        "warrant": [
+          "d4"
+        ],
+        "outageOld": [
+          "d4"
+        ],
+        "outageGuard": [
+          "d4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "d2",
+          0.327
+        ]
+      ]
+    },
+    {
+      "id": "d-q6",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "d-q7",
+      "dataset": "validation",
+      "expected": [
+        "d4"
+      ],
+      "by": {
+        "current": [
+          "d4"
+        ],
+        "alwaysExplicit": [
+          "d4"
+        ],
+        "both": [
+          "d4"
+        ],
+        "tight": [
+          "d4"
+        ],
+        "warrant": [
+          "d4"
+        ],
+        "outageOld": [
+          "d4"
+        ],
+        "outageGuard": [
+          "d4"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "d-q8",
+      "dataset": "validation",
+      "expected": [
+        "d4",
+        "d2",
+        "d3",
+        "d5"
+      ],
+      "by": {
+        "current": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "alwaysExplicit": [
+          "d4"
+        ],
+        "both": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "tight": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "warrant": [
+          "d4",
+          "d5",
+          "d2"
+        ],
+        "outageOld": [
+          "d4",
+          "d2",
+          "d5"
+        ],
+        "outageGuard": [
+          "d4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "d2",
+          0.583
+        ],
+        [
+          "d5",
+          0.662
+        ]
+      ]
+    },
+    {
+      "id": "e-q1",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e1",
+        "e4"
+      ],
+      "by": {
+        "current": [
+          "e3"
+        ],
+        "alwaysExplicit": [
+          "e3"
+        ],
+        "both": [
+          "e3"
+        ],
+        "tight": [
+          "e3"
+        ],
+        "warrant": [
+          "e3"
+        ],
+        "outageOld": [
+          "e3"
+        ],
+        "outageGuard": [
+          "e3"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "e-q2",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "e-q3",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e2",
+        "e6"
+      ],
+      "by": {
+        "current": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "alwaysExplicit": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "both": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "tight": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "warrant": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "outageOld": [
+          "e3",
+          "e2",
+          "e6"
+        ],
+        "outageGuard": [
+          "e3",
+          "e2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "e2",
+          0.798
+        ],
+        [
+          "e6",
+          0.606
+        ]
+      ]
+    },
+    {
+      "id": "e-q4",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e1",
+        "e4",
+        "e5"
+      ],
+      "by": {
+        "current": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "alwaysExplicit": [
+          "e3"
+        ],
+        "both": [
+          "e3",
+          "e4",
+          "e5"
+        ],
+        "tight": [
+          "e3",
+          "e4",
+          "e5"
+        ],
+        "warrant": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "outageOld": [
+          "e3",
+          "e4",
+          "e5",
+          "e1"
+        ],
+        "outageGuard": [
+          "e3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "e1",
+          0.505
+        ],
+        [
+          "e4",
+          0.67
+        ],
+        [
+          "e5",
+          0.625
+        ]
+      ]
+    },
+    {
+      "id": "e-q5",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "e-q6",
+      "dataset": "validation",
+      "expected": [
+        "e3",
+        "e5"
+      ],
+      "by": {
+        "current": [
+          "e3",
+          "e5"
+        ],
+        "alwaysExplicit": [
+          "e3",
+          "e5"
+        ],
+        "both": [
+          "e3",
+          "e5"
+        ],
+        "tight": [
+          "e3",
+          "e5"
+        ],
+        "warrant": [
+          "e3",
+          "e5"
+        ],
+        "outageOld": [
+          "e3",
+          "e5"
+        ],
+        "outageGuard": [
+          "e3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "e5",
+          0.577
+        ],
+        [
+          "e1",
+          0.342
+        ],
+        [
+          "e2",
+          0.269
+        ],
+        [
+          "e4",
+          0.372
+        ],
+        [
+          "e6",
+          0.29
+        ]
+      ]
+    },
+    {
+      "id": "e-q7",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "e-q8",
+      "dataset": "validation",
+      "expected": [
+        "e3"
+      ],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "f-q1",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "f-q2",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f2",
+        "f4"
+      ],
+      "by": {
+        "current": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "alwaysExplicit": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "both": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "tight": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "warrant": [
+          "f6",
+          "f2",
+          "f4"
+        ],
+        "outageOld": [
+          "f6",
+          "f2"
+        ],
+        "outageGuard": [
+          "f6",
+          "f2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "f2",
+          0.849
+        ],
+        [
+          "f1",
+          0.298
+        ],
+        [
+          "f3",
+          0.313
+        ],
+        [
+          "f4",
+          0.585
+        ],
+        [
+          "f5",
+          0.401
+        ]
+      ]
+    },
+    {
+      "id": "f-q3",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "f-q4",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f1",
+        "f3"
+      ],
+      "by": {
+        "current": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "alwaysExplicit": [
+          "f6"
+        ],
+        "both": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "tight": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "warrant": [
+          "f6",
+          "f3",
+          "f1"
+        ],
+        "outageOld": [
+          "f6",
+          "f1",
+          "f3"
+        ],
+        "outageGuard": [
+          "f6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "f1",
+          0.616
+        ],
+        [
+          "f3",
+          0.617
+        ]
+      ]
+    },
+    {
+      "id": "f-q5",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "f-q6",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f1",
+        "f3",
+        "f5"
+      ],
+      "by": {
+        "current": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "alwaysExplicit": [
+          "f6"
+        ],
+        "both": [
+          "f6",
+          "f1",
+          "f5"
+        ],
+        "tight": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "warrant": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "outageOld": [
+          "f6",
+          "f1",
+          "f5",
+          "f3"
+        ],
+        "outageGuard": [
+          "f6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "f1",
+          0.636
+        ],
+        [
+          "f3",
+          0.58
+        ],
+        [
+          "f5",
+          0.618
+        ]
+      ]
+    },
+    {
+      "id": "f-q7",
+      "dataset": "validation",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "f-q8",
+      "dataset": "validation",
+      "expected": [
+        "f6",
+        "f5"
+      ],
+      "by": {
+        "current": [
+          "f6",
+          "f5"
+        ],
+        "alwaysExplicit": [
+          "f6"
+        ],
+        "both": [
+          "f6",
+          "f5"
+        ],
+        "tight": [
+          "f6",
+          "f5"
+        ],
+        "warrant": [
+          "f6",
+          "f5"
+        ],
+        "outageOld": [
+          "f6",
+          "f5"
+        ],
+        "outageGuard": [
+          "f6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "f5",
+          0.731
+        ]
+      ]
+    },
+    {
+      "id": "rt01q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1"
+      ],
+      "by": {
+        "current": [
+          "rt01c1"
+        ],
+        "alwaysExplicit": [
+          "rt01c1"
+        ],
+        "both": [
+          "rt01c1"
+        ],
+        "tight": [
+          "rt01c1"
+        ],
+        "warrant": [
+          "rt01c1"
+        ],
+        "outageOld": [
+          "rt01c1"
+        ],
+        "outageGuard": [
+          "rt01c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt01q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c2"
+      ],
+      "by": {
+        "current": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "alwaysExplicit": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "both": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "tight": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "warrant": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "outageOld": [
+          "rt01c1",
+          "rt01c2"
+        ],
+        "outageGuard": [
+          "rt01c1",
+          "rt01c2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt01c2",
+          0.681
+        ],
+        [
+          "rt01c3",
+          0.263
+        ],
+        [
+          "rt01c4",
+          0.342
+        ],
+        [
+          "rt01c5",
+          0.353
+        ],
+        [
+          "rt01c6",
+          0.396
+        ]
+      ]
+    },
+    {
+      "id": "rt01q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c3"
+      ],
+      "by": {
+        "current": [
+          "rt01c1"
+        ],
+        "alwaysExplicit": [
+          "rt01c1"
+        ],
+        "both": [
+          "rt01c1"
+        ],
+        "tight": [
+          "rt01c1"
+        ],
+        "warrant": [
+          "rt01c1"
+        ],
+        "outageOld": [
+          "rt01c1"
+        ],
+        "outageGuard": [
+          "rt01c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt01q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c4"
+      ],
+      "by": {
+        "current": [
+          "rt01c1"
+        ],
+        "alwaysExplicit": [
+          "rt01c1"
+        ],
+        "both": [
+          "rt01c1"
+        ],
+        "tight": [
+          "rt01c1"
+        ],
+        "warrant": [
+          "rt01c1"
+        ],
+        "outageOld": [
+          "rt01c1"
+        ],
+        "outageGuard": [
+          "rt01c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt01q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c5"
+      ],
+      "by": {
+        "current": [
+          "rt01c1"
+        ],
+        "alwaysExplicit": [
+          "rt01c1"
+        ],
+        "both": [
+          "rt01c1"
+        ],
+        "tight": [
+          "rt01c1"
+        ],
+        "warrant": [
+          "rt01c1"
+        ],
+        "outageOld": [
+          "rt01c1"
+        ],
+        "outageGuard": [
+          "rt01c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt01c5",
+          0.523
+        ]
+      ]
+    },
+    {
+      "id": "rt01q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1",
+        "rt01c3",
+        "rt01c6"
+      ],
+      "by": {
+        "current": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "alwaysExplicit": [
+          "rt01c1"
+        ],
+        "both": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "tight": [
+          "rt01c1",
+          "rt01c6"
+        ],
+        "warrant": [
+          "rt01c1",
+          "rt01c6",
+          "rt01c3"
+        ],
+        "outageOld": [
+          "rt01c1",
+          "rt01c3",
+          "rt01c6",
+          "rt01c4"
+        ],
+        "outageGuard": [
+          "rt01c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt01c3",
+          0.553
+        ],
+        [
+          "rt01c4",
+          0.384
+        ],
+        [
+          "rt01c6",
+          0.573
+        ]
+      ]
+    },
+    {
+      "id": "rt01q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c4"
+      ],
+      "by": {
+        "current": [
+          "rt01c4"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [
+          "rt01c4"
+        ],
+        "warrant": [],
+        "outageOld": [
+          "rt01c4"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt01c4",
+          0.597
+        ]
+      ]
+    },
+    {
+      "id": "rt01q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt01c1"
+      ],
+      "by": {
+        "current": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "alwaysExplicit": [
+          "rt01c1"
+        ],
+        "both": [
+          "rt01c1"
+        ],
+        "tight": [
+          "rt01c1"
+        ],
+        "warrant": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "outageOld": [
+          "rt01c1",
+          "rt01c4"
+        ],
+        "outageGuard": [
+          "rt01c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt01c4",
+          0.488
+        ]
+      ]
+    },
+    {
+      "id": "rt01q09",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt01q10",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt01q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt01q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt02q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c1",
+        "rt02c2"
+      ],
+      "by": {
+        "current": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "tight": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "warrant": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "outageOld": [
+          "rt02c1",
+          "rt02c2"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c1",
+          0.669
+        ],
+        [
+          "rt02c2",
+          0.653
+        ],
+        [
+          "rt02c3",
+          0.316
+        ],
+        [
+          "rt02c4",
+          0.426
+        ],
+        [
+          "rt02c5",
+          0.323
+        ],
+        [
+          "rt02c6",
+          0.364
+        ],
+        [
+          "rt02c7",
+          0.376
+        ]
+      ]
+    },
+    {
+      "id": "rt02q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c1"
+      ],
+      "by": {
+        "current": [
+          "rt02c1"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt02c1"
+        ],
+        "tight": [
+          "rt02c1"
+        ],
+        "warrant": [
+          "rt02c1"
+        ],
+        "outageOld": [
+          "rt02c1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c1",
+          0.717
+        ]
+      ]
+    },
+    {
+      "id": "rt02q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c3"
+      ],
+      "by": {
+        "current": [
+          "rt02c3"
+        ],
+        "alwaysExplicit": [
+          "rt02c3"
+        ],
+        "both": [
+          "rt02c3"
+        ],
+        "tight": [
+          "rt02c3"
+        ],
+        "warrant": [
+          "rt02c3"
+        ],
+        "outageOld": [
+          "rt02c3"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c3",
+          0.618
+        ],
+        [
+          "rt02c1",
+          0.362
+        ],
+        [
+          "rt02c2",
+          0.36
+        ],
+        [
+          "rt02c4",
+          0.41
+        ],
+        [
+          "rt02c5",
+          0.375
+        ],
+        [
+          "rt02c6",
+          0.262
+        ],
+        [
+          "rt02c7",
+          0.331
+        ]
+      ]
+    },
+    {
+      "id": "rt02q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c4"
+      ],
+      "by": {
+        "current": [
+          "rt02c4"
+        ],
+        "alwaysExplicit": [
+          "rt02c4"
+        ],
+        "both": [
+          "rt02c4"
+        ],
+        "tight": [
+          "rt02c4"
+        ],
+        "warrant": [
+          "rt02c4"
+        ],
+        "outageOld": [
+          "rt02c4"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c4",
+          0.664
+        ],
+        [
+          "rt02c1",
+          0.496
+        ],
+        [
+          "rt02c2",
+          0.526
+        ],
+        [
+          "rt02c3",
+          0.405
+        ],
+        [
+          "rt02c5",
+          0.428
+        ],
+        [
+          "rt02c6",
+          0.341
+        ],
+        [
+          "rt02c7",
+          0.426
+        ]
+      ]
+    },
+    {
+      "id": "rt02q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c6"
+      ],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt02q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c5",
+        "rt02c7"
+      ],
+      "by": {
+        "current": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "tight": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "warrant": [
+          "rt02c5",
+          "rt02c7"
+        ],
+        "outageOld": [
+          "rt02c7",
+          "rt02c5"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c5",
+          0.715
+        ],
+        [
+          "rt02c7",
+          0.647
+        ]
+      ]
+    },
+    {
+      "id": "rt02q07",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [
+          "rt02c5"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [
+          "rt02c5"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c5",
+          0.546
+        ]
+      ]
+    },
+    {
+      "id": "rt02q08",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt02q09",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt02q10",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt02q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt02q12",
+      "dataset": "transfer",
+      "expected": [
+        "rt02c6"
+      ],
+      "by": {
+        "current": [
+          "rt02c6"
+        ],
+        "alwaysExplicit": [
+          "rt02c6"
+        ],
+        "both": [
+          "rt02c6"
+        ],
+        "tight": [
+          "rt02c6"
+        ],
+        "warrant": [
+          "rt02c6"
+        ],
+        "outageOld": [
+          "rt02c6",
+          "rt02c2"
+        ],
+        "outageGuard": [
+          "rt02c6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt02c2",
+          0.432
+        ],
+        [
+          "rt02c6",
+          0.672
+        ]
+      ]
+    },
+    {
+      "id": "rt03q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2"
+      ],
+      "by": {
+        "current": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "alwaysExplicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "both": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "tight": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "warrant": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "outageOld": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "outageGuard": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt03q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c3",
+        "rt03c4"
+      ],
+      "by": {
+        "current": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "alwaysExplicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "both": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "tight": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "warrant": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "outageOld": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c3",
+          "rt03c4"
+        ],
+        "outageGuard": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt03c3",
+          0.748
+        ],
+        [
+          "rt03c4",
+          0.578
+        ]
+      ]
+    },
+    {
+      "id": "rt03q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c6"
+      ],
+      "by": {
+        "current": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "alwaysExplicit": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "both": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "tight": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "warrant": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "outageOld": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ],
+        "outageGuard": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt03c6",
+          0.631
+        ],
+        [
+          "rt03c3",
+          0.361
+        ],
+        [
+          "rt03c4",
+          0.313
+        ],
+        [
+          "rt03c5",
+          0.277
+        ],
+        [
+          "rt03c7",
+          0.275
+        ]
+      ]
+    },
+    {
+      "id": "rt03q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c5"
+      ],
+      "by": {
+        "current": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "alwaysExplicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "both": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "tight": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "warrant": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "outageOld": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "outageGuard": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt03c3",
+          0.385
+        ],
+        [
+          "rt03c4",
+          0.407
+        ],
+        [
+          "rt03c5",
+          0.548
+        ],
+        [
+          "rt03c6",
+          0.211
+        ],
+        [
+          "rt03c7",
+          0.428
+        ]
+      ]
+    },
+    {
+      "id": "rt03q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c2",
+        "rt03c7"
+      ],
+      "by": {
+        "current": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "alwaysExplicit": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "both": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "tight": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "warrant": [
+          "rt03c1",
+          "rt03c2"
+        ],
+        "outageOld": [
+          "rt03c1",
+          "rt03c2",
+          "rt03c7"
+        ],
+        "outageGuard": [
+          "rt03c1",
+          "rt03c2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt03c7",
+          0.588
+        ]
+      ]
+    },
+    {
+      "id": "rt03q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c1",
+        "rt03c5"
+      ],
+      "by": {
+        "current": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "alwaysExplicit": [
+          "rt03c1"
+        ],
+        "both": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "tight": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "warrant": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "outageOld": [
+          "rt03c1",
+          "rt03c5"
+        ],
+        "outageGuard": [
+          "rt03c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt03c5",
+          0.687
+        ]
+      ]
+    },
+    {
+      "id": "rt03q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c2"
+      ],
+      "by": {
+        "current": [
+          "rt03c2"
+        ],
+        "alwaysExplicit": [
+          "rt03c2"
+        ],
+        "both": [
+          "rt03c2"
+        ],
+        "tight": [
+          "rt03c2"
+        ],
+        "warrant": [
+          "rt03c2"
+        ],
+        "outageOld": [
+          "rt03c2"
+        ],
+        "outageGuard": [
+          "rt03c2"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt03q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt03c6"
+      ],
+      "by": {
+        "current": [
+          "rt03c6"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [
+          "rt03c6"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt03c6",
+          0.531
+        ],
+        [
+          "rt03c3",
+          0.431
+        ],
+        [
+          "rt03c4",
+          0.411
+        ],
+        [
+          "rt03c5",
+          0.338
+        ],
+        [
+          "rt03c7",
+          0.308
+        ]
+      ]
+    },
+    {
+      "id": "rt03q09",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt03q10",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt03q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt03q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt04q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c1"
+      ],
+      "by": {
+        "current": [
+          "rt04c1"
+        ],
+        "alwaysExplicit": [
+          "rt04c1"
+        ],
+        "both": [
+          "rt04c1"
+        ],
+        "tight": [
+          "rt04c1"
+        ],
+        "warrant": [
+          "rt04c1"
+        ],
+        "outageOld": [
+          "rt04c1"
+        ],
+        "outageGuard": [
+          "rt04c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c1",
+          0.653
+        ],
+        [
+          "rt04c2",
+          0.524
+        ],
+        [
+          "rt04c3",
+          0.335
+        ],
+        [
+          "rt04c4",
+          0.309
+        ],
+        [
+          "rt04c5",
+          0.416
+        ],
+        [
+          "rt04c6",
+          0.316
+        ]
+      ]
+    },
+    {
+      "id": "rt04q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c2"
+      ],
+      "by": {
+        "current": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "tight": [
+          "rt04c2"
+        ],
+        "warrant": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "outageOld": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c1",
+          0.537
+        ],
+        [
+          "rt04c2",
+          0.706
+        ]
+      ]
+    },
+    {
+      "id": "rt04q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c1",
+        "rt04c2"
+      ],
+      "by": {
+        "current": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "alwaysExplicit": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "both": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "tight": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "warrant": [
+          "rt04c2",
+          "rt04c1"
+        ],
+        "outageOld": [
+          "rt04c1",
+          "rt04c2"
+        ],
+        "outageGuard": [
+          "rt04c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c1",
+          0.685
+        ],
+        [
+          "rt04c2",
+          0.69
+        ],
+        [
+          "rt04c3",
+          0.394
+        ],
+        [
+          "rt04c4",
+          0.372
+        ],
+        [
+          "rt04c5",
+          0.485
+        ],
+        [
+          "rt04c6",
+          0.386
+        ]
+      ]
+    },
+    {
+      "id": "rt04q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c3"
+      ],
+      "by": {
+        "current": [
+          "rt04c3"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt04c3"
+        ],
+        "tight": [
+          "rt04c3"
+        ],
+        "warrant": [
+          "rt04c3"
+        ],
+        "outageOld": [
+          "rt04c3"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c3",
+          0.666
+        ]
+      ]
+    },
+    {
+      "id": "rt04q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c4"
+      ],
+      "by": {
+        "current": [
+          "rt04c4"
+        ],
+        "alwaysExplicit": [
+          "rt04c4"
+        ],
+        "both": [
+          "rt04c4"
+        ],
+        "tight": [
+          "rt04c4"
+        ],
+        "warrant": [
+          "rt04c4"
+        ],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c1",
+          0.353
+        ],
+        [
+          "rt04c2",
+          0.438
+        ],
+        [
+          "rt04c3",
+          0.324
+        ],
+        [
+          "rt04c4",
+          0.623
+        ],
+        [
+          "rt04c5",
+          0.372
+        ],
+        [
+          "rt04c6",
+          0.352
+        ]
+      ]
+    },
+    {
+      "id": "rt04q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c5"
+      ],
+      "by": {
+        "current": [
+          "rt04c5"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt04c5"
+        ],
+        "tight": [
+          "rt04c5"
+        ],
+        "warrant": [
+          "rt04c5"
+        ],
+        "outageOld": [
+          "rt04c5"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c5",
+          0.656
+        ]
+      ]
+    },
+    {
+      "id": "rt04q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt04c4",
+        "rt04c6"
+      ],
+      "by": {
+        "current": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "outageOld": [
+          "rt04c4",
+          "rt04c6"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt04c4",
+          0.555
+        ],
+        [
+          "rt04c6",
+          0.547
+        ]
+      ]
+    },
+    {
+      "id": "rt04q08",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt04q09",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt04q10",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt04q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt04q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt05q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1"
+      ],
+      "by": {
+        "current": [
+          "rt05c1"
+        ],
+        "alwaysExplicit": [
+          "rt05c1"
+        ],
+        "both": [
+          "rt05c1"
+        ],
+        "tight": [
+          "rt05c1"
+        ],
+        "warrant": [
+          "rt05c1"
+        ],
+        "outageOld": [
+          "rt05c1"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt05q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c2"
+      ],
+      "by": {
+        "current": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "alwaysExplicit": [
+          "rt05c1"
+        ],
+        "both": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "tight": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "warrant": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "outageOld": [
+          "rt05c1",
+          "rt05c2"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c2",
+          0.797
+        ],
+        [
+          "rt05c3",
+          0.594
+        ],
+        [
+          "rt05c4",
+          0.405
+        ],
+        [
+          "rt05c5",
+          0.396
+        ]
+      ]
+    },
+    {
+      "id": "rt05q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c3"
+      ],
+      "by": {
+        "current": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "alwaysExplicit": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "both": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "tight": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "warrant": [
+          "rt05c1",
+          "rt05c3",
+          "rt05c2"
+        ],
+        "outageOld": [
+          "rt05c1"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c2",
+          0.572
+        ],
+        [
+          "rt05c3",
+          0.713
+        ],
+        [
+          "rt05c4",
+          0.451
+        ],
+        [
+          "rt05c5",
+          0.31
+        ]
+      ]
+    },
+    {
+      "id": "rt05q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c2",
+        "rt05c3"
+      ],
+      "by": {
+        "current": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "alwaysExplicit": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "both": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "tight": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "warrant": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "outageOld": [
+          "rt05c1",
+          "rt05c2",
+          "rt05c3"
+        ],
+        "outageGuard": [
+          "rt05c1",
+          "rt05c2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c2",
+          0.761
+        ],
+        [
+          "rt05c3",
+          0.731
+        ]
+      ]
+    },
+    {
+      "id": "rt05q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c2",
+        "rt05c3"
+      ],
+      "by": {
+        "current": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "alwaysExplicit": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "both": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "tight": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "warrant": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "outageOld": [
+          "rt05c2",
+          "rt05c3"
+        ],
+        "outageGuard": [
+          "rt05c2"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c2",
+          0.713
+        ],
+        [
+          "rt05c3",
+          0.694
+        ],
+        [
+          "rt05c4",
+          0.398
+        ],
+        [
+          "rt05c5",
+          0.319
+        ]
+      ]
+    },
+    {
+      "id": "rt05q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c4"
+      ],
+      "by": {
+        "current": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "alwaysExplicit": [
+          "rt05c1"
+        ],
+        "both": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "tight": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "warrant": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "outageOld": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c4",
+          0.766
+        ]
+      ]
+    },
+    {
+      "id": "rt05q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c4",
+        "rt05c6"
+      ],
+      "by": {
+        "current": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "alwaysExplicit": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "both": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "tight": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "warrant": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "outageOld": [
+          "rt05c1",
+          "rt05c4"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c4",
+          0.751
+        ],
+        [
+          "rt05c2",
+          0.413
+        ],
+        [
+          "rt05c3",
+          0.442
+        ],
+        [
+          "rt05c5",
+          0.409
+        ]
+      ]
+    },
+    {
+      "id": "rt05q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1",
+        "rt05c5"
+      ],
+      "by": {
+        "current": [
+          "rt05c1"
+        ],
+        "alwaysExplicit": [
+          "rt05c1"
+        ],
+        "both": [
+          "rt05c1"
+        ],
+        "tight": [
+          "rt05c1"
+        ],
+        "warrant": [
+          "rt05c1"
+        ],
+        "outageOld": [
+          "rt05c1"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt05q09",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c1"
+      ],
+      "by": {
+        "current": [
+          "rt05c1"
+        ],
+        "alwaysExplicit": [
+          "rt05c1"
+        ],
+        "both": [
+          "rt05c1"
+        ],
+        "tight": [
+          "rt05c1"
+        ],
+        "warrant": [
+          "rt05c1"
+        ],
+        "outageOld": [
+          "rt05c1"
+        ],
+        "outageGuard": [
+          "rt05c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c2",
+          0.421
+        ],
+        [
+          "rt05c3",
+          0.408
+        ],
+        [
+          "rt05c4",
+          0.385
+        ],
+        [
+          "rt05c5",
+          0.545
+        ]
+      ]
+    },
+    {
+      "id": "rt05q10",
+      "dataset": "transfer",
+      "expected": [
+        "rt05c5"
+      ],
+      "by": {
+        "current": [
+          "rt05c5"
+        ],
+        "alwaysExplicit": [
+          "rt05c5"
+        ],
+        "both": [
+          "rt05c5"
+        ],
+        "tight": [
+          "rt05c5"
+        ],
+        "warrant": [
+          "rt05c5"
+        ],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt05c2",
+          0.431
+        ],
+        [
+          "rt05c3",
+          0.507
+        ],
+        [
+          "rt05c4",
+          0.481
+        ],
+        [
+          "rt05c5",
+          0.555
+        ]
+      ]
+    },
+    {
+      "id": "rt05q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt05q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt06q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c1"
+      ],
+      "by": {
+        "current": [
+          "rt06c1"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt06c1"
+        ],
+        "tight": [
+          "rt06c1"
+        ],
+        "warrant": [
+          "rt06c1"
+        ],
+        "outageOld": [
+          "rt06c1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c1",
+          0.606
+        ]
+      ]
+    },
+    {
+      "id": "rt06q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c2"
+      ],
+      "by": {
+        "current": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "alwaysExplicit": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "both": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "tight": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "warrant": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "outageOld": [
+          "rt06c1"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c1",
+          0.625
+        ],
+        [
+          "rt06c2",
+          0.696
+        ],
+        [
+          "rt06c3",
+          0.438
+        ],
+        [
+          "rt06c4",
+          0.454
+        ],
+        [
+          "rt06c5",
+          0.44
+        ],
+        [
+          "rt06c6",
+          0.457
+        ],
+        [
+          "rt06c7",
+          0.43
+        ]
+      ]
+    },
+    {
+      "id": "rt06q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c1",
+        "rt06c2"
+      ],
+      "by": {
+        "current": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "alwaysExplicit": [],
+        "both": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "tight": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "warrant": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "outageOld": [
+          "rt06c1",
+          "rt06c2"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c1",
+          0.812
+        ],
+        [
+          "rt06c2",
+          0.687
+        ]
+      ]
+    },
+    {
+      "id": "rt06q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c3"
+      ],
+      "by": {
+        "current": [
+          "rt06c3"
+        ],
+        "alwaysExplicit": [
+          "rt06c3"
+        ],
+        "both": [
+          "rt06c3"
+        ],
+        "tight": [
+          "rt06c3"
+        ],
+        "warrant": [
+          "rt06c3"
+        ],
+        "outageOld": [
+          "rt06c3"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c3",
+          0.555
+        ]
+      ]
+    },
+    {
+      "id": "rt06q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c4"
+      ],
+      "by": {
+        "current": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "alwaysExplicit": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "both": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "tight": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "warrant": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "outageOld": [
+          "rt06c4",
+          "rt06c1"
+        ],
+        "outageGuard": [
+          "rt06c4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c1",
+          0.524
+        ],
+        [
+          "rt06c4",
+          0.75
+        ],
+        [
+          "rt06c2",
+          0.476
+        ],
+        [
+          "rt06c3",
+          0.308
+        ],
+        [
+          "rt06c5",
+          0.362
+        ],
+        [
+          "rt06c6",
+          0.372
+        ],
+        [
+          "rt06c7",
+          0.375
+        ]
+      ]
+    },
+    {
+      "id": "rt06q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c5",
+        "rt06c6"
+      ],
+      "by": {
+        "current": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "alwaysExplicit": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "both": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "tight": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "warrant": [
+          "rt06c6",
+          "rt06c5",
+          "rt06c1"
+        ],
+        "outageOld": [
+          "rt06c5",
+          "rt06c6",
+          "rt06c1"
+        ],
+        "outageGuard": [
+          "rt06c5",
+          "rt06c6"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c1",
+          0.487
+        ],
+        [
+          "rt06c5",
+          0.723
+        ],
+        [
+          "rt06c6",
+          0.729
+        ],
+        [
+          "rt06c2",
+          0.427
+        ],
+        [
+          "rt06c3",
+          0.418
+        ],
+        [
+          "rt06c4",
+          0.391
+        ],
+        [
+          "rt06c7",
+          0.459
+        ]
+      ]
+    },
+    {
+      "id": "rt06q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt06c7"
+      ],
+      "by": {
+        "current": [
+          "rt06c7"
+        ],
+        "alwaysExplicit": [
+          "rt06c7"
+        ],
+        "both": [
+          "rt06c7"
+        ],
+        "tight": [
+          "rt06c7"
+        ],
+        "warrant": [
+          "rt06c7"
+        ],
+        "outageOld": [
+          "rt06c7"
+        ],
+        "outageGuard": [
+          "rt06c7"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c7",
+          0.712
+        ],
+        [
+          "rt06c1",
+          0.458
+        ],
+        [
+          "rt06c2",
+          0.481
+        ],
+        [
+          "rt06c3",
+          0.334
+        ],
+        [
+          "rt06c4",
+          0.457
+        ],
+        [
+          "rt06c5",
+          0.51
+        ],
+        [
+          "rt06c6",
+          0.458
+        ]
+      ]
+    },
+    {
+      "id": "rt06q08",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [
+          "rt06c2"
+        ],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [
+          "rt06c2"
+        ],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt06c2",
+          0.523
+        ]
+      ]
+    },
+    {
+      "id": "rt06q09",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt06q10",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt06q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt06q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt07q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "current": [
+          "rt07c1"
+        ],
+        "alwaysExplicit": [
+          "rt07c1"
+        ],
+        "both": [
+          "rt07c1"
+        ],
+        "tight": [
+          "rt07c1"
+        ],
+        "warrant": [
+          "rt07c1"
+        ],
+        "outageOld": [
+          "rt07c1"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt07q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c2"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "alwaysExplicit": [
+          "rt07c1"
+        ],
+        "both": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "tight": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "warrant": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c2"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c2",
+          0.69
+        ]
+      ]
+    },
+    {
+      "id": "rt07q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "current": [
+          "rt07c1"
+        ],
+        "alwaysExplicit": [
+          "rt07c1"
+        ],
+        "both": [
+          "rt07c1"
+        ],
+        "tight": [
+          "rt07c1"
+        ],
+        "warrant": [
+          "rt07c1"
+        ],
+        "outageOld": [
+          "rt07c1"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt07q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c3"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "alwaysExplicit": [
+          "rt07c1"
+        ],
+        "both": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "tight": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "warrant": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c3",
+          0.639
+        ]
+      ]
+    },
+    {
+      "id": "rt07q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c4"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "alwaysExplicit": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "both": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "tight": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "warrant": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c4"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c4",
+          0.588
+        ]
+      ]
+    },
+    {
+      "id": "rt07q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c3",
+        "rt07c4"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "alwaysExplicit": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "both": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "tight": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "warrant": [
+          "rt07c1",
+          "rt07c3",
+          "rt07c4"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c3"
+        ],
+        "outageGuard": [
+          "rt07c1",
+          "rt07c3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c3",
+          0.689
+        ],
+        [
+          "rt07c2",
+          0.428
+        ],
+        [
+          "rt07c4",
+          0.708
+        ],
+        [
+          "rt07c5",
+          0.425
+        ],
+        [
+          "rt07c6",
+          0.438
+        ]
+      ]
+    },
+    {
+      "id": "rt07q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c5"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "alwaysExplicit": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "both": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "tight": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "warrant": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c5"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c5",
+          0.702
+        ]
+      ]
+    },
+    {
+      "id": "rt07q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1",
+        "rt07c5",
+        "rt07c6"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "alwaysExplicit": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "both": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "tight": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "warrant": [
+          "rt07c1",
+          "rt07c5",
+          "rt07c6"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c6",
+          "rt07c5"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c5",
+          0.669
+        ],
+        [
+          "rt07c6",
+          0.466
+        ],
+        [
+          "rt07c2",
+          0.42
+        ],
+        [
+          "rt07c3",
+          0.486
+        ],
+        [
+          "rt07c4",
+          0.369
+        ]
+      ]
+    },
+    {
+      "id": "rt07q09",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c1"
+      ],
+      "by": {
+        "current": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "alwaysExplicit": [
+          "rt07c1"
+        ],
+        "both": [
+          "rt07c1"
+        ],
+        "tight": [
+          "rt07c1"
+        ],
+        "warrant": [
+          "rt07c1"
+        ],
+        "outageOld": [
+          "rt07c1",
+          "rt07c6"
+        ],
+        "outageGuard": [
+          "rt07c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c6",
+          0.528
+        ]
+      ]
+    },
+    {
+      "id": "rt07q10",
+      "dataset": "transfer",
+      "expected": [
+        "rt07c4"
+      ],
+      "by": {
+        "current": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "alwaysExplicit": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "both": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "tight": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "warrant": [
+          "rt07c4",
+          "rt07c3"
+        ],
+        "outageOld": [
+          "rt07c4"
+        ],
+        "outageGuard": [
+          "rt07c4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt07c4",
+          0.651
+        ],
+        [
+          "rt07c3",
+          0.558
+        ],
+        [
+          "rt07c5",
+          0.427
+        ]
+      ]
+    },
+    {
+      "id": "rt07q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt07q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt08q01",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1"
+      ],
+      "by": {
+        "current": [
+          "rt08c1"
+        ],
+        "alwaysExplicit": [
+          "rt08c1"
+        ],
+        "both": [
+          "rt08c1"
+        ],
+        "tight": [
+          "rt08c1"
+        ],
+        "warrant": [
+          "rt08c1"
+        ],
+        "outageOld": [
+          "rt08c1"
+        ],
+        "outageGuard": [
+          "rt08c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt08q02",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c2"
+      ],
+      "by": {
+        "current": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "alwaysExplicit": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "both": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "tight": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "warrant": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "outageOld": [
+          "rt08c1",
+          "rt08c2"
+        ],
+        "outageGuard": [
+          "rt08c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c2",
+          0.591
+        ],
+        [
+          "rt08c8",
+          0.355
+        ]
+      ]
+    },
+    {
+      "id": "rt08q03",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c3"
+      ],
+      "by": {
+        "current": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "alwaysExplicit": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "both": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "tight": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "warrant": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "outageOld": [
+          "rt08c1",
+          "rt08c3"
+        ],
+        "outageGuard": [
+          "rt08c1",
+          "rt08c3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c3",
+          0.688
+        ],
+        [
+          "rt08c6",
+          0.364
+        ]
+      ]
+    },
+    {
+      "id": "rt08q04",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c2",
+        "rt08c3"
+      ],
+      "by": {
+        "current": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "alwaysExplicit": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "both": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "tight": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "warrant": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "outageOld": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c2"
+        ],
+        "outageGuard": [
+          "rt08c1",
+          "rt08c3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c2",
+          0.615
+        ],
+        [
+          "rt08c3",
+          0.768
+        ],
+        [
+          "rt08c4",
+          0.471
+        ],
+        [
+          "rt08c5",
+          0.388
+        ],
+        [
+          "rt08c6",
+          0.479
+        ],
+        [
+          "rt08c7",
+          0.449
+        ],
+        [
+          "rt08c8",
+          0.425
+        ]
+      ]
+    },
+    {
+      "id": "rt08q05",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c2",
+        "rt08c3"
+      ],
+      "by": {
+        "current": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "alwaysExplicit": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "both": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "tight": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "warrant": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "outageOld": [
+          "rt08c3",
+          "rt08c2"
+        ],
+        "outageGuard": [
+          "rt08c3"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c2",
+          0.547
+        ],
+        [
+          "rt08c3",
+          0.691
+        ]
+      ]
+    },
+    {
+      "id": "rt08q06",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c4",
+        "rt08c5"
+      ],
+      "by": {
+        "current": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "alwaysExplicit": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "both": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "tight": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "warrant": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "outageOld": [
+          "rt08c1",
+          "rt08c4",
+          "rt08c5"
+        ],
+        "outageGuard": [
+          "rt08c1",
+          "rt08c4"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c4",
+          0.706
+        ],
+        [
+          "rt08c5",
+          0.519
+        ],
+        [
+          "rt08c2",
+          0.32
+        ],
+        [
+          "rt08c3",
+          0.394
+        ],
+        [
+          "rt08c6",
+          0.358
+        ],
+        [
+          "rt08c7",
+          0.477
+        ],
+        [
+          "rt08c8",
+          0.328
+        ]
+      ]
+    },
+    {
+      "id": "rt08q07",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c6"
+      ],
+      "by": {
+        "current": [
+          "rt08c1"
+        ],
+        "alwaysExplicit": [
+          "rt08c1"
+        ],
+        "both": [
+          "rt08c1"
+        ],
+        "tight": [
+          "rt08c1"
+        ],
+        "warrant": [
+          "rt08c1"
+        ],
+        "outageOld": [
+          "rt08c1"
+        ],
+        "outageGuard": [
+          "rt08c1"
+        ]
+      },
+      "scope": false,
+      "sims": []
+    },
+    {
+      "id": "rt08q08",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1",
+        "rt08c7",
+        "rt08c8"
+      ],
+      "by": {
+        "current": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "alwaysExplicit": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "both": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "tight": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "warrant": [
+          "rt08c1",
+          "rt08c8",
+          "rt08c7"
+        ],
+        "outageOld": [
+          "rt08c1",
+          "rt08c7",
+          "rt08c8"
+        ],
+        "outageGuard": [
+          "rt08c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c7",
+          0.655
+        ],
+        [
+          "rt08c8",
+          0.656
+        ],
+        [
+          "rt08c2",
+          0.403
+        ],
+        [
+          "rt08c3",
+          0.416
+        ],
+        [
+          "rt08c4",
+          0.425
+        ],
+        [
+          "rt08c5",
+          0.412
+        ],
+        [
+          "rt08c6",
+          0.451
+        ]
+      ]
+    },
+    {
+      "id": "rt08q09",
+      "dataset": "transfer",
+      "expected": [
+        "rt08c1"
+      ],
+      "by": {
+        "current": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "alwaysExplicit": [
+          "rt08c1"
+        ],
+        "both": [
+          "rt08c1"
+        ],
+        "tight": [
+          "rt08c1"
+        ],
+        "warrant": [
+          "rt08c1"
+        ],
+        "outageOld": [
+          "rt08c1",
+          "rt08c3",
+          "rt08c4"
+        ],
+        "outageGuard": [
+          "rt08c1"
+        ]
+      },
+      "scope": false,
+      "sims": [
+        [
+          "rt08c3",
+          0.542
+        ],
+        [
+          "rt08c4",
+          0.536
+        ]
+      ]
+    },
+    {
+      "id": "rt08q10",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt08q11",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    },
+    {
+      "id": "rt08q12",
+      "dataset": "transfer",
+      "expected": [],
+      "by": {
+        "current": [],
+        "alwaysExplicit": [],
+        "both": [],
+        "tight": [],
+        "warrant": [],
+        "outageOld": [],
+        "outageGuard": []
+      },
+      "scope": true,
+      "sims": []
+    }
+  ]
+}

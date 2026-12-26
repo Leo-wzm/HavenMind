@@ -1,0 +1,6 @@
+PASS both tabs discard a deleted card even when the deleting tab loses its refresh
+PASS withdrawn preview and editor stay cleared through an interrupted refresh
+PASS late old response cannot reopen a previous conversation or receive a new draft
+PASS clear retires text and drafts immediately and reloads only a surviving thread
+PASS failed logout hides content, retry signs out both tabs, new space is clean
+PASS cleanup verified for 2 isolated test accounts

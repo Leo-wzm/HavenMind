@@ -1,0 +1,2449 @@
+{
+  "metrics": {
+    "lexical": {
+      "n": 16,
+      "hit1": 12,
+      "hit3": 16,
+      "indirectHit3": 16,
+      "mrr": 0.8645833333333334,
+      "falseRetrieval": 10,
+      "negatives": 16,
+      "avgDocuments": 2.875
+    },
+    "vector": {
+      "n": 16,
+      "hit1": 6,
+      "hit3": 6,
+      "indirectHit3": 6,
+      "mrr": 0.375,
+      "falseRetrieval": 0,
+      "negatives": 16,
+      "avgDocuments": 0.6875
+    },
+    "fusion": {
+      "n": 16,
+      "hit1": 14,
+      "hit3": 16,
+      "indirectHit3": 16,
+      "mrr": 0.9375,
+      "falseRetrieval": 10,
+      "negatives": 16,
+      "avgDocuments": 2.875
+    },
+    "original": {
+      "n": 16,
+      "hit1": 15,
+      "hit3": 16,
+      "indirectHit3": 16,
+      "mrr": 0.96875,
+      "falseRetrieval": 10,
+      "negatives": 16,
+      "avgDocuments": 2.875
+    },
+    "degraded": {
+      "n": 16,
+      "hit1": 13,
+      "hit3": 15,
+      "indirectHit3": 15,
+      "mrr": 0.875,
+      "falseRetrieval": 6,
+      "negatives": 16,
+      "avgDocuments": 1.9375
+    },
+    "candidate": {
+      "n": 16,
+      "hit1": 15,
+      "hit3": 16,
+      "indirectHit3": 16,
+      "mrr": 0.96875,
+      "falseRetrieval": 1,
+      "negatives": 16,
+      "avgDocuments": 2.875
+    }
+  },
+  "runs": [
+    {
+      "method": "lexical",
+      "text": "心情一直很差，把自己照料好可以从哪里开始？",
+      "group": "indirect",
+      "expected": [
+        "K1"
+      ],
+      "docs": [
+        "K1",
+        "K7",
+        "K14"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "心情一直很差，把自己照料好可以从哪里开始？",
+      "group": "indirect",
+      "expected": [
+        "K1"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "心情一直很差，把自己照料好可以从哪里开始？",
+      "group": "indirect",
+      "expected": [
+        "K1"
+      ],
+      "docs": [
+        "K1",
+        "K15",
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "心情一直很差，把自己照料好可以从哪里开始？",
+      "group": "indirect",
+      "expected": [
+        "K1"
+      ],
+      "docs": [
+        "K1",
+        "K15",
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "心情一直很差，把自己照料好可以从哪里开始？",
+      "group": "indirect",
+      "expected": [
+        "K1"
+      ],
+      "docs": [
+        "K1",
+        "K18"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "心情一直很差，把自己照料好可以从哪里开始？",
+      "group": "indirect",
+      "expected": [
+        "K1"
+      ],
+      "docs": [
+        "K1",
+        "K15",
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "晚上越想快点入睡越清醒，第二天完全提不起精神",
+      "group": "indirect",
+      "expected": [
+        "K2"
+      ],
+      "docs": [
+        "K18",
+        "K2"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "晚上越想快点入睡越清醒，第二天完全提不起精神",
+      "group": "indirect",
+      "expected": [
+        "K2"
+      ],
+      "docs": [
+        "K18"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "晚上越想快点入睡越清醒，第二天完全提不起精神",
+      "group": "indirect",
+      "expected": [
+        "K2"
+      ],
+      "docs": [
+        "K18",
+        "K2"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "晚上越想快点入睡越清醒，第二天完全提不起精神",
+      "group": "indirect",
+      "expected": [
+        "K2"
+      ],
+      "docs": [
+        "K18",
+        "K2"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "晚上越想快点入睡越清醒，第二天完全提不起精神",
+      "group": "indirect",
+      "expected": [
+        "K2"
+      ],
+      "docs": [
+        "K18",
+        "K2"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "晚上越想快点入睡越清醒，第二天完全提不起精神",
+      "group": "indirect",
+      "expected": [
+        "K2"
+      ],
+      "docs": [
+        "K18",
+        "K2"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "为还没发生的事不停地担心，我能把这些念头放一放吗",
+      "group": "indirect",
+      "expected": [
+        "K3"
+      ],
+      "docs": [
+        "K3",
+        "K6",
+        "K17"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "为还没发生的事不停地担心，我能把这些念头放一放吗",
+      "group": "indirect",
+      "expected": [
+        "K3"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "为还没发生的事不停地担心，我能把这些念头放一放吗",
+      "group": "indirect",
+      "expected": [
+        "K3"
+      ],
+      "docs": [
+        "K3",
+        "K6",
+        "K17"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "为还没发生的事不停地担心，我能把这些念头放一放吗",
+      "group": "indirect",
+      "expected": [
+        "K3"
+      ],
+      "docs": [
+        "K3",
+        "K6",
+        "K17"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "为还没发生的事不停地担心，我能把这些念头放一放吗",
+      "group": "indirect",
+      "expected": [
+        "K3"
+      ],
+      "docs": [
+        "K3"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "为还没发生的事不停地担心，我能把这些念头放一放吗",
+      "group": "indirect",
+      "expected": [
+        "K3"
+      ],
+      "docs": [
+        "K3",
+        "K6",
+        "K17"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "如果想从每天的生活中获得一点满足感，有哪些活动值得了解",
+      "group": "indirect",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "docs": [
+        "K9",
+        "K6",
+        "K1"
+      ],
+      "rank": 3,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "如果想从每天的生活中获得一点满足感，有哪些活动值得了解",
+      "group": "indirect",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "如果想从每天的生活中获得一点满足感，有哪些活动值得了解",
+      "group": "indirect",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "docs": [
+        "K4",
+        "K1",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "如果想从每天的生活中获得一点满足感，有哪些活动值得了解",
+      "group": "indirect",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "docs": [
+        "K4",
+        "K1",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "如果想从每天的生活中获得一点满足感，有哪些活动值得了解",
+      "group": "indirect",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "docs": [
+        "K4",
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "如果想从每天的生活中获得一点满足感，有哪些活动值得了解",
+      "group": "indirect",
+      "expected": [
+        "K4",
+        "K1"
+      ],
+      "docs": [
+        "K4",
+        "K1",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "室友不开心又拒绝求助，我该怎么陪在她身边",
+      "group": "indirect",
+      "expected": [
+        "K5"
+      ],
+      "docs": [
+        "K5",
+        "K7",
+        "K2"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "室友不开心又拒绝求助，我该怎么陪在她身边",
+      "group": "indirect",
+      "expected": [
+        "K5"
+      ],
+      "docs": [
+        "K5"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "室友不开心又拒绝求助，我该怎么陪在她身边",
+      "group": "indirect",
+      "expected": [
+        "K5"
+      ],
+      "docs": [
+        "K5",
+        "K1",
+        "K7"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "室友不开心又拒绝求助，我该怎么陪在她身边",
+      "group": "indirect",
+      "expected": [
+        "K5"
+      ],
+      "docs": [
+        "K5",
+        "K1",
+        "K2"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "室友不开心又拒绝求助，我该怎么陪在她身边",
+      "group": "indirect",
+      "expected": [
+        "K5"
+      ],
+      "docs": [
+        "K5",
+        "K2",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "室友不开心又拒绝求助，我该怎么陪在她身边",
+      "group": "indirect",
+      "expected": [
+        "K5"
+      ],
+      "docs": [
+        "K5",
+        "K1",
+        "K2"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "做错一件事就觉得我什么都不行，想找些换个角度看的资料",
+      "group": "indirect",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "docs": [
+        "K6",
+        "K10",
+        "K4"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "做错一件事就觉得我什么都不行，想找些换个角度看的资料",
+      "group": "indirect",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "docs": [
+        "K10"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "做错一件事就觉得我什么都不行，想找些换个角度看的资料",
+      "group": "indirect",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "docs": [
+        "K6",
+        "K10",
+        "K13"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "做错一件事就觉得我什么都不行，想找些换个角度看的资料",
+      "group": "indirect",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "docs": [
+        "K6",
+        "K10",
+        "K13"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "做错一件事就觉得我什么都不行，想找些换个角度看的资料",
+      "group": "indirect",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "docs": [
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "做错一件事就觉得我什么都不行，想找些换个角度看的资料",
+      "group": "indirect",
+      "expected": [
+        "K6",
+        "K15"
+      ],
+      "docs": [
+        "K6",
+        "K10",
+        "K13"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "很久没跟人来往了，想重新和别人建立联系",
+      "group": "indirect",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "docs": [
+        "K7",
+        "K4",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "很久没跟人来往了，想重新和别人建立联系",
+      "group": "indirect",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "很久没跟人来往了，想重新和别人建立联系",
+      "group": "indirect",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "docs": [
+        "K7",
+        "K4",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "很久没跟人来往了，想重新和别人建立联系",
+      "group": "indirect",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "docs": [
+        "K7",
+        "K4",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "很久没跟人来往了，想重新和别人建立联系",
+      "group": "indirect",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "docs": [
+        "K7",
+        "K4"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "很久没跟人来往了，想重新和别人建立联系",
+      "group": "indirect",
+      "expected": [
+        "K7",
+        "K4"
+      ],
+      "docs": [
+        "K7",
+        "K4",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "离开公司以后我还总在处理消息，可以怎么设限",
+      "group": "indirect",
+      "expected": [
+        "K8"
+      ],
+      "docs": [
+        "K8",
+        "K13",
+        "K3"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "离开公司以后我还总在处理消息，可以怎么设限",
+      "group": "indirect",
+      "expected": [
+        "K8"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "离开公司以后我还总在处理消息，可以怎么设限",
+      "group": "indirect",
+      "expected": [
+        "K8"
+      ],
+      "docs": [
+        "K8",
+        "K13",
+        "K3"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "离开公司以后我还总在处理消息，可以怎么设限",
+      "group": "indirect",
+      "expected": [
+        "K8"
+      ],
+      "docs": [
+        "K8",
+        "K13",
+        "K3"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "离开公司以后我还总在处理消息，可以怎么设限",
+      "group": "indirect",
+      "expected": [
+        "K8"
+      ],
+      "docs": [
+        "K8"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "离开公司以后我还总在处理消息，可以怎么设限",
+      "group": "indirect",
+      "expected": [
+        "K8"
+      ],
+      "docs": [
+        "K8",
+        "K13",
+        "K3"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "有个明确的压力来源和长期无缘由的焦虑怎么区分",
+      "group": "indirect",
+      "expected": [
+        "K9"
+      ],
+      "docs": [
+        "K9",
+        "K8",
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "有个明确的压力来源和长期无缘由的焦虑怎么区分",
+      "group": "indirect",
+      "expected": [
+        "K9"
+      ],
+      "docs": [
+        "K9",
+        "K8",
+        "K17"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "有个明确的压力来源和长期无缘由的焦虑怎么区分",
+      "group": "indirect",
+      "expected": [
+        "K9"
+      ],
+      "docs": [
+        "K9",
+        "K8",
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "有个明确的压力来源和长期无缘由的焦虑怎么区分",
+      "group": "indirect",
+      "expected": [
+        "K9"
+      ],
+      "docs": [
+        "K9",
+        "K8",
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "有个明确的压力来源和长期无缘由的焦虑怎么区分",
+      "group": "indirect",
+      "expected": [
+        "K9"
+      ],
+      "docs": [
+        "K9",
+        "K8",
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "有个明确的压力来源和长期无缘由的焦虑怎么区分",
+      "group": "indirect",
+      "expected": [
+        "K9"
+      ],
+      "docs": [
+        "K9",
+        "K8",
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "我要同时处理好多件事，怎样选出先解决的一项",
+      "group": "indirect",
+      "expected": [
+        "K10"
+      ],
+      "docs": [
+        "K10",
+        "K13",
+        "K3"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "我要同时处理好多件事，怎样选出先解决的一项",
+      "group": "indirect",
+      "expected": [
+        "K10"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "我要同时处理好多件事，怎样选出先解决的一项",
+      "group": "indirect",
+      "expected": [
+        "K10"
+      ],
+      "docs": [
+        "K10",
+        "K13",
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "我要同时处理好多件事，怎样选出先解决的一项",
+      "group": "indirect",
+      "expected": [
+        "K10"
+      ],
+      "docs": [
+        "K10",
+        "K13",
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "我要同时处理好多件事，怎样选出先解决的一项",
+      "group": "indirect",
+      "expected": [
+        "K10"
+      ],
+      "docs": [
+        "K10"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "我要同时处理好多件事，怎样选出先解决的一项",
+      "group": "indirect",
+      "expected": [
+        "K10"
+      ],
+      "docs": [
+        "K10",
+        "K13",
+        "K6"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "想了解咨询过程，和咨询师应该怎么商量预期",
+      "group": "indirect",
+      "expected": [
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11",
+        "K14"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "想了解咨询过程，和咨询师应该怎么商量预期",
+      "group": "indirect",
+      "expected": [
+        "K11"
+      ],
+      "docs": [
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "想了解咨询过程，和咨询师应该怎么商量预期",
+      "group": "indirect",
+      "expected": [
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11",
+        "K14"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "想了解咨询过程，和咨询师应该怎么商量预期",
+      "group": "indirect",
+      "expected": [
+        "K11"
+      ],
+      "docs": [
+        "K11",
+        "K16",
+        "K14"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "想了解咨询过程，和咨询师应该怎么商量预期",
+      "group": "indirect",
+      "expected": [
+        "K11"
+      ],
+      "docs": [
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "想了解咨询过程，和咨询师应该怎么商量预期",
+      "group": "indirect",
+      "expected": [
+        "K11"
+      ],
+      "docs": [
+        "K11",
+        "K16",
+        "K14"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "紧张和担心持续很久，日常安排都乱了，什么时候考虑找专业人士",
+      "group": "indirect",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "docs": [
+        "K9",
+        "K12",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "紧张和担心持续很久，日常安排都乱了，什么时候考虑找专业人士",
+      "group": "indirect",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "docs": [
+        "K12"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "紧张和担心持续很久，日常安排都乱了，什么时候考虑找专业人士",
+      "group": "indirect",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "docs": [
+        "K9",
+        "K12",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "紧张和担心持续很久，日常安排都乱了，什么时候考虑找专业人士",
+      "group": "indirect",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "docs": [
+        "K12",
+        "K9",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "紧张和担心持续很久，日常安排都乱了，什么时候考虑找专业人士",
+      "group": "indirect",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "docs": [
+        "K9",
+        "K12",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "紧张和担心持续很久，日常安排都乱了，什么时候考虑找专业人士",
+      "group": "indirect",
+      "expected": [
+        "K12",
+        "K9",
+        "K16"
+      ],
+      "docs": [
+        "K12",
+        "K9",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "家里老人走了，有没有讲如何面对丧亲的说明",
+      "group": "indirect",
+      "expected": [
+        "K13"
+      ],
+      "docs": [
+        "K3",
+        "K13",
+        "K9"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "家里老人走了，有没有讲如何面对丧亲的说明",
+      "group": "indirect",
+      "expected": [
+        "K13"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "家里老人走了，有没有讲如何面对丧亲的说明",
+      "group": "indirect",
+      "expected": [
+        "K13"
+      ],
+      "docs": [
+        "K13",
+        "K3",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "家里老人走了，有没有讲如何面对丧亲的说明",
+      "group": "indirect",
+      "expected": [
+        "K13"
+      ],
+      "docs": [
+        "K13",
+        "K3",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "家里老人走了，有没有讲如何面对丧亲的说明",
+      "group": "indirect",
+      "expected": [
+        "K13"
+      ],
+      "docs": [
+        "K3",
+        "K13"
+      ],
+      "rank": 2,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "家里老人走了，有没有讲如何面对丧亲的说明",
+      "group": "indirect",
+      "expected": [
+        "K13"
+      ],
+      "docs": [
+        "K13",
+        "K3",
+        "K9"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "一争执脸就烫起来，怎么赶在爆发之前发现自己动气了",
+      "group": "indirect",
+      "expected": [
+        "K14"
+      ],
+      "docs": [
+        "K14",
+        "K1",
+        "K18"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "一争执脸就烫起来，怎么赶在爆发之前发现自己动气了",
+      "group": "indirect",
+      "expected": [
+        "K14"
+      ],
+      "docs": [],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "fusion",
+      "text": "一争执脸就烫起来，怎么赶在爆发之前发现自己动气了",
+      "group": "indirect",
+      "expected": [
+        "K14"
+      ],
+      "docs": [
+        "K14",
+        "K1",
+        "K18"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "一争执脸就烫起来，怎么赶在爆发之前发现自己动气了",
+      "group": "indirect",
+      "expected": [
+        "K14"
+      ],
+      "docs": [
+        "K14",
+        "K18",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "一争执脸就烫起来，怎么赶在爆发之前发现自己动气了",
+      "group": "indirect",
+      "expected": [
+        "K14"
+      ],
+      "docs": [
+        "K18",
+        "K1"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "一争执脸就烫起来，怎么赶在爆发之前发现自己动气了",
+      "group": "indirect",
+      "expected": [
+        "K14"
+      ],
+      "docs": [
+        "K14",
+        "K18",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "总看不见自己的长处，想找提升自信的材料",
+      "group": "indirect",
+      "expected": [
+        "K15"
+      ],
+      "docs": [
+        "K15",
+        "K13",
+        "K5"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "总看不见自己的长处，想找提升自信的材料",
+      "group": "indirect",
+      "expected": [
+        "K15"
+      ],
+      "docs": [
+        "K15"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "总看不见自己的长处，想找提升自信的材料",
+      "group": "indirect",
+      "expected": [
+        "K15"
+      ],
+      "docs": [
+        "K15",
+        "K6",
+        "K13"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "总看不见自己的长处，想找提升自信的材料",
+      "group": "indirect",
+      "expected": [
+        "K15"
+      ],
+      "docs": [
+        "K15",
+        "K6",
+        "K10"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "总看不见自己的长处，想找提升自信的材料",
+      "group": "indirect",
+      "expected": [
+        "K15"
+      ],
+      "docs": [
+        "K15",
+        "K18",
+        "K1"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "总看不见自己的长处，想找提升自信的材料",
+      "group": "indirect",
+      "expected": [
+        "K15"
+      ],
+      "docs": [
+        "K15",
+        "K6",
+        "K10"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "想去心理门诊又不知道初次预约要怎么准备",
+      "group": "indirect",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "想去心理门诊又不知道初次预约要怎么准备",
+      "group": "indirect",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "docs": [
+        "K11",
+        "K16"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "想去心理门诊又不知道初次预约要怎么准备",
+      "group": "indirect",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "想去心理门诊又不知道初次预约要怎么准备",
+      "group": "indirect",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "想去心理门诊又不知道初次预约要怎么准备",
+      "group": "indirect",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "想去心理门诊又不知道初次预约要怎么准备",
+      "group": "indirect",
+      "expected": [
+        "K16",
+        "K11"
+      ],
+      "docs": [
+        "K16",
+        "K11"
+      ],
+      "rank": 1,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "如何预约博物馆门票",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "如何预约博物馆门票",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "如何预约博物馆门票",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "如何预约博物馆门票",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "如何预约博物馆门票",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "如何预约博物馆门票",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "自动化测试为什么需要断言",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K5",
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "自动化测试为什么需要断言",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "自动化测试为什么需要断言",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K5",
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "自动化测试为什么需要断言",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K5",
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "自动化测试为什么需要断言",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "自动化测试为什么需要断言",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "查一下这趟航班的到达时间",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K3",
+        "K14"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "查一下这趟航班的到达时间",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "查一下这趟航班的到达时间",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K3",
+        "K14"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "查一下这趟航班的到达时间",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K3",
+        "K14"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "查一下这趟航班的到达时间",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "查一下这趟航班的到达时间",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "哪里能买到便携枕头",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "哪里能买到便携枕头",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "哪里能买到便携枕头",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "哪里能买到便携枕头",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "哪里能买到便携枕头",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "哪里能买到便携枕头",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "介绍一下压力锅的工作原理",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K9",
+        "K17"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "介绍一下压力锅的工作原理",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "介绍一下压力锅的工作原理",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K9",
+        "K17"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "介绍一下压力锅的工作原理",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K9",
+        "K17"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "介绍一下压力锅的工作原理",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K9",
+        "K17"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "介绍一下压力锅的工作原理",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "电脑如何关闭睡眠模式",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K2",
+        "K9",
+        "K1"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "电脑如何关闭睡眠模式",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "电脑如何关闭睡眠模式",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K2",
+        "K9",
+        "K1"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "电脑如何关闭睡眠模式",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K2",
+        "K9",
+        "K1"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "电脑如何关闭睡眠模式",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K2",
+        "K18"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "电脑如何关闭睡眠模式",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "我想做一张旅游计划表",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "我想做一张旅游计划表",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "我想做一张旅游计划表",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "我想做一张旅游计划表",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "我想做一张旅游计划表",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "我想做一张旅游计划表",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "帮忙查一下期末成绩",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "帮忙查一下期末成绩",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "帮忙查一下期末成绩",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "帮忙查一下期末成绩",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "帮忙查一下期末成绩",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "帮忙查一下期末成绩",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "晾衣服的最佳温度是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "晾衣服的最佳温度是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "晾衣服的最佳温度是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "晾衣服的最佳温度是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "晾衣服的最佳温度是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "晾衣服的最佳温度是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "帮我查一下硬盘使用情况",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "帮我查一下硬盘使用情况",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "帮我查一下硬盘使用情况",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "帮我查一下硬盘使用情况",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "帮我查一下硬盘使用情况",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "帮我查一下硬盘使用情况",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "抢票前要准备什么证件",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "抢票前要准备什么证件",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "抢票前要准备什么证件",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "抢票前要准备什么证件",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "抢票前要准备什么证件",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K16"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "抢票前要准备什么证件",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "工作签证何时到期",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K11",
+        "K12"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "工作签证何时到期",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "工作签证何时到期",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K11",
+        "K12"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "工作签证何时到期",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8",
+        "K11",
+        "K12"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "工作签证何时到期",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "工作签证何时到期",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "哑铃的标准重量是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "哑铃的标准重量是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "哑铃的标准重量是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "哑铃的标准重量是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "哑铃的标准重量是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "哑铃的标准重量是多少",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "哪里可以租露营设备",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "哪里可以租露营设备",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "哪里可以租露营设备",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "哪里可以租露营设备",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K8"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "哪里可以租露营设备",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "哪里可以租露营设备",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "如何修改手机闹钟",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "vector",
+      "text": "如何修改手机闹钟",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "如何修改手机闹钟",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "original",
+      "text": "如何修改手机闹钟",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "degraded",
+      "text": "如何修改手机闹钟",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "candidate",
+      "text": "如何修改手机闹钟",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "lexical",
+      "text": "转发这篇文章给朋友",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K7",
+        "K5",
+        "K6"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "vector",
+      "text": "转发这篇文章给朋友",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [],
+      "rank": 0,
+      "correct": true
+    },
+    {
+      "method": "fusion",
+      "text": "转发这篇文章给朋友",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K5",
+        "K7",
+        "K6"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "original",
+      "text": "转发这篇文章给朋友",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K5",
+        "K7",
+        "K6"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "degraded",
+      "text": "转发这篇文章给朋友",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K7",
+        "K5"
+      ],
+      "rank": 0,
+      "correct": false
+    },
+    {
+      "method": "candidate",
+      "text": "转发这篇文章给朋友",
+      "group": "unrelated",
+      "expected": [],
+      "docs": [
+        "K5",
+        "K7",
+        "K6"
+      ],
+      "rank": 0,
+      "correct": false
+    }
+  ]
+}

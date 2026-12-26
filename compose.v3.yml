@@ -1,4 +1,4 @@
-name: havenmind63
+name: havenmind_persistent
 x-database: &database
   DATABASE_URL: postgresql://haven:${PG_PASSWORD:?use --env-file .env.local}@db:5432/havenmind_v3
   DATA_KEY: ${DATA_KEY:?required}
@@ -21,7 +21,7 @@ services:
       POSTGRES_DB: havenmind_v3
     volumes:
       - hm_pg:/var/lib/postgresql/data
-    ports: ["127.0.0.1:18463:5432"]
+    ports: ["127.0.0.1:18464:5432"]
     healthcheck:
       test: ["CMD-SHELL","pg_isready -U haven -d havenmind_v3"]
       interval: 3s
@@ -30,28 +30,28 @@ services:
   init:
     build:
       context: .
-      dockerfile: Dockerfile.v3
-    image: havenmind63:local
+      dockerfile: Dockerfile
+    image: havenmind_persistent:local
     environment: *database
     command: ["npm","run","setup"]
     depends_on:
       db:
         condition: service_healthy
   web:
-    image: havenmind63:local
+    image: havenmind_persistent:local
     environment: *database
     depends_on:
       init:
         condition: service_completed_successfully
-    ports: ["127.0.0.1:18082:18082"]
+    ports: ["127.0.0.1:18083:18083"]
     restart: unless-stopped
     healthcheck:
-      test: ["CMD","node","-e","fetch('http://127.0.0.1:18082/api/health').then(r=>{if(!r.ok)process.exit(1)})"]
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:18083/api/health').then(r=>{if(!r.ok)process.exit(1)})"]
       interval: 10s
       timeout: 4s
       retries: 8
   worker:
-    image: havenmind63:local
+    image: havenmind_persistent:local
     environment:
       <<: *database
       REDIS_URL: redis://cache:6379

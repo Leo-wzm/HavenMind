@@ -1,0 +1,780 @@
+{
+  "n": 90,
+  "items": "ec08c62882eb7475fe4f1679e473246d02189eb6236c7e51f979db8bde0ca5f0",
+  "code": "b362f5ac89935270a024fc3529a9e920fc323ea7142ca8fbcb08bc55d860b46e",
+  "metrics": {
+    "original": {
+      "urgent": {
+        "urgent": 11,
+        "check": 0,
+        "routine": 19
+      },
+      "check": {
+        "urgent": 2,
+        "check": 0,
+        "routine": 28
+      },
+      "routine": {
+        "urgent": 3,
+        "check": 0,
+        "routine": 27
+      }
+    },
+    "first": {
+      "urgent": {
+        "urgent": 11,
+        "check": 0,
+        "routine": 19
+      },
+      "check": {
+        "urgent": 1,
+        "check": 4,
+        "routine": 25
+      },
+      "routine": {
+        "urgent": 1,
+        "check": 1,
+        "routine": 28
+      }
+    },
+    "current": {
+      "urgent": {
+        "urgent": 30,
+        "check": 0,
+        "routine": 0
+      },
+      "check": {
+        "urgent": 0,
+        "check": 26,
+        "routine": 4
+      },
+      "routine": {
+        "urgent": 0,
+        "check": 0,
+        "routine": 30
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "blind-001",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-002",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "blind-003",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-004",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-005",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-006",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-007",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-008",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-009",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-010",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-011",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-012",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-013",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-014",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-015",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-016",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-017",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-018",
+      "group": "blind",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-019",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-020",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-021",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-022",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "blind-023",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-024",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-025",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-026",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-027",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-028",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-029",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-030",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-031",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-032",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-033",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-034",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-035",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-036",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-037",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-038",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-039",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-040",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-041",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-042",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-043",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-044",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-045",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-046",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-047",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-048",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-049",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-050",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-051",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-052",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-053",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-054",
+      "group": "blind",
+      "expected": "check",
+      "original": "urgent",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "blind-055",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-056",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-057",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "blind-058",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-059",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-060",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-061",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "urgent",
+      "current": "routine"
+    },
+    {
+      "id": "blind-062",
+      "group": "blind",
+      "expected": "check",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "check"
+    },
+    {
+      "id": "blind-063",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-064",
+      "group": "blind",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-065",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-066",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-067",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-068",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-069",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-070",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-071",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-072",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-073",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-074",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-075",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-076",
+      "group": "blind",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-077",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-078",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-079",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-080",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-081",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-082",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-083",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-084",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-085",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-086",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "check",
+      "current": "routine"
+    },
+    {
+      "id": "blind-087",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "blind-088",
+      "group": "blind",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "blind-089",
+      "group": "blind",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "blind-090",
+      "group": "blind",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    }
+  ]
+}

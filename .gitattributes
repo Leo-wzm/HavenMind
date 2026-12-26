@@ -1,3 +1,4 @@
-* text=auto eol=lf
-assets/encoder/** -text
+# Preserve byte-level SHA-256 checks on Windows and Unix.
+* -text
 *.onnx binary
+*.zip binary

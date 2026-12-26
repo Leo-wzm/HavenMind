@@ -1,0 +1,3 @@
+HTTP /api/state 401
+Separate browser sessions and assigned inbox PASS
+Browser desktop + mobile workflow OK

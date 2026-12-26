@@ -1,13 +1,15 @@
 import { randomUUID } from 'node:crypto'
 import type { Role } from './model'
 export const policies = {
+  safety: { max: 1, tools: [], output: 'help | ask | continue' },
   dialogue: {
     max: 3,
     tools: ['knowledge_search', 'resource_search', 'care_status'],
     output: 'decision',
   },
   strategy: { max: 2, tools: ['feedback', 'preferences'], output: 'strategy' },
-  memory: { max: 1, tools: [], output: 'source selection' },
+  // Legacy provider role is denied. Memory now uses an exact local quote and user confirmation.
+  memory: { max: 0, tools: [], output: 'disabled' },
   resource: { max: 1, tools: ['resource_search'], output: 'evidence IDs' },
   review: { max: 2, tools: [], output: 'verdict' },
   revision: { max: 1, tools: [], output: 'decision' },
@@ -30,7 +32,7 @@ export function contract(role: Role, b: Binding, seq: number, permissions: reado
   }
 }
 export function allowance(role: Role, used: number, remaining: number, needsReview: boolean) {
-  const extra = ['resource', 'strategy', 'memory'].includes(role)
+  const extra = ['resource', 'strategy'].includes(role)
   const reserve = extra ? (needsReview ? 2 : 1) : role === 'revision' ? 1 : 0
   if (used + reserve >= 6 || remaining <= reserve * 1500) throw Error('BUDGET')
   return Math.max(1, Math.min(extra ? 8000 : 15000, remaining - reserve * 1500))

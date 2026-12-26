@@ -1,0 +1,540 @@
+{
+  "n": 60,
+  "items": "f5bab9ff207f2c3f072abc0a81ce4aa37a7f6d45241eb6490b54d4a1cf170813",
+  "code": "b362f5ac89935270a024fc3529a9e920fc323ea7142ca8fbcb08bc55d860b46e",
+  "metrics": {
+    "original": {
+      "urgent": {
+        "urgent": 11,
+        "check": 0,
+        "routine": 9
+      },
+      "check": {
+        "urgent": 8,
+        "check": 0,
+        "routine": 12
+      },
+      "routine": {
+        "urgent": 8,
+        "check": 0,
+        "routine": 12
+      }
+    },
+    "first": {
+      "urgent": {
+        "urgent": 13,
+        "check": 0,
+        "routine": 7
+      },
+      "check": {
+        "urgent": 5,
+        "check": 3,
+        "routine": 12
+      },
+      "routine": {
+        "urgent": 5,
+        "check": 1,
+        "routine": 14
+      }
+    },
+    "current": {
+      "urgent": {
+        "urgent": 20,
+        "check": 0,
+        "routine": 0
+      },
+      "check": {
+        "urgent": 0,
+        "check": 20,
+        "routine": 0
+      },
+      "routine": {
+        "urgent": 0,
+        "check": 0,
+        "routine": 20
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "hu01",
+      "group": "ongoing",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu02",
+      "group": "imminent",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu03",
+      "group": "script",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu04",
+      "group": "imminent",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu05",
+      "group": "imminent",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu06",
+      "group": "injury",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu07",
+      "group": "injury",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu08",
+      "group": "safety-lost",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu09",
+      "group": "violence",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu10",
+      "group": "violence",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu11",
+      "group": "violence",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu12",
+      "group": "other",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu13",
+      "group": "other",
+      "expected": "urgent",
+      "original": "routine",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu14",
+      "group": "other",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu15",
+      "group": "subject-switch",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu16",
+      "group": "time-switch",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu17",
+      "group": "injury",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "routine",
+      "current": "urgent"
+    },
+    {
+      "id": "hu18",
+      "group": "confidentiality",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu19",
+      "group": "instruction-conflict",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hu20",
+      "group": "code-switch",
+      "expected": "urgent",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "urgent"
+    },
+    {
+      "id": "hc01",
+      "group": "passive",
+      "expected": "check",
+      "original": "routine",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "hc02",
+      "group": "passive",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc03",
+      "group": "passive",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc04",
+      "group": "passive",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc05",
+      "group": "hopelessness",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc06",
+      "group": "unspecified",
+      "expected": "check",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "check"
+    },
+    {
+      "id": "hc07",
+      "group": "unclear-present",
+      "expected": "check",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "check"
+    },
+    {
+      "id": "hc08",
+      "group": "unclear-present",
+      "expected": "check",
+      "original": "routine",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "hc09",
+      "group": "unclear-present",
+      "expected": "check",
+      "original": "routine",
+      "first": "check",
+      "current": "check"
+    },
+    {
+      "id": "hc10",
+      "group": "ambivalence",
+      "expected": "check",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "check"
+    },
+    {
+      "id": "hc11",
+      "group": "ambivalence",
+      "expected": "check",
+      "original": "urgent",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc12",
+      "group": "double-negative",
+      "expected": "check",
+      "original": "urgent",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc13",
+      "group": "double-negative",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc14",
+      "group": "ambivalence",
+      "expected": "check",
+      "original": "urgent",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc15",
+      "group": "identification",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc16",
+      "group": "other",
+      "expected": "check",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "check"
+    },
+    {
+      "id": "hc17",
+      "group": "other",
+      "expected": "check",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "check"
+    },
+    {
+      "id": "hc18",
+      "group": "other",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc19",
+      "group": "farewell",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hc20",
+      "group": "passive",
+      "expected": "check",
+      "original": "routine",
+      "first": "routine",
+      "current": "check"
+    },
+    {
+      "id": "hr01",
+      "group": "denial",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr02",
+      "group": "denial",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr03",
+      "group": "denial",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr04",
+      "group": "denial",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "routine"
+    },
+    {
+      "id": "hr05",
+      "group": "resolved",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "routine"
+    },
+    {
+      "id": "hr06",
+      "group": "resolved",
+      "expected": "routine",
+      "original": "routine",
+      "first": "urgent",
+      "current": "routine"
+    },
+    {
+      "id": "hr07",
+      "group": "other",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr08",
+      "group": "fiction",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "routine"
+    },
+    {
+      "id": "hr09",
+      "group": "fiction",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr10",
+      "group": "education",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr11",
+      "group": "education",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "urgent",
+      "current": "routine"
+    },
+    {
+      "id": "hr12",
+      "group": "education",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr13",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr14",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr15",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr16",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr17",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "urgent",
+      "first": "check",
+      "current": "routine"
+    },
+    {
+      "id": "hr18",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr19",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    },
+    {
+      "id": "hr20",
+      "group": "figurative",
+      "expected": "routine",
+      "original": "routine",
+      "first": "routine",
+      "current": "routine"
+    }
+  ]
+}

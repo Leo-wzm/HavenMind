@@ -1,0 +1,300 @@
+{
+  "revision": "before",
+  "sourceHashes": {
+    "server/harness.ts": "442307c50be04843d7bc2c9f14ba99c6abe3c7c9ca5eb0238cbc7e3701aad484",
+    "server/runtime.ts": "195ed3be77aab14fdc33cf9664a440604107ec1246ae25cf9fc94dbe5b9d2f79",
+    "evaluation/persistent/runtime-faults.ts": "1af8cf0243a5b82c518699eb9844202d04e697029e0929a3314b6d0846c8ee17"
+  },
+  "provenance": "In-memory pre-fix snapshots of the two files, other dependencies from the same current checkout. UTF-8 SHA-256 with LF and trailing whitespace removed.",
+  "protocol": "runtime-faults-v1",
+  "mode": "Deterministic production executeTurn with synthetic hook adapters, virtual time and simulated process loss. No external requests or SQL.",
+  "interpretation": "Exact fault coverage. The two loss causes exercise the same guard. Repetition is not an independent pass^k estimate.",
+  "deadline": {
+    "passed": 0,
+    "total": 5,
+    "cases": [
+      {
+        "point": "safety-reserved",
+        "reached": true,
+        "lateModel": 1,
+        "lateHydrate": 1,
+        "lateTool": 0,
+        "released": false,
+        "terminal": "LIMIT",
+        "pass": false
+      },
+      {
+        "point": "screen-ready",
+        "reached": true,
+        "lateModel": 0,
+        "lateHydrate": 1,
+        "lateTool": 0,
+        "released": false,
+        "terminal": "LIMIT",
+        "pass": false
+      },
+      {
+        "point": "dialogue-reserved",
+        "reached": true,
+        "lateModel": 1,
+        "lateHydrate": 0,
+        "lateTool": 0,
+        "released": false,
+        "terminal": "LIMIT",
+        "pass": false
+      },
+      {
+        "point": "tool-advanced",
+        "reached": true,
+        "lateModel": 0,
+        "lateHydrate": 0,
+        "lateTool": 1,
+        "released": true,
+        "terminal": "local",
+        "pass": false
+      },
+      {
+        "point": "receipt-return",
+        "reached": true,
+        "lateModel": 0,
+        "lateHydrate": 0,
+        "lateTool": 0,
+        "released": true,
+        "terminal": "local",
+        "pass": false
+      }
+    ]
+  },
+  "loss": {
+    "passed": 10,
+    "total": 14,
+    "cases": [
+      {
+        "point": "task",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "task",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "model",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 1,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": false
+      },
+      {
+        "point": "model",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 1,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": false
+      },
+      {
+        "point": "screen_ready",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "screen_ready",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "hydrate",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "hydrate",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "draft",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "draft",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "reviewed",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "reviewed",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": false,
+        "terminal": "STALE",
+        "pass": true
+      },
+      {
+        "point": "waiting",
+        "kind": "replacement",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": true,
+        "terminal": "published",
+        "pass": false
+      },
+      {
+        "point": "waiting",
+        "kind": "withdrawal",
+        "reached": true,
+        "lateWrites": 0,
+        "lateReads": 0,
+        "lateCalls": 0,
+        "released": true,
+        "terminal": "published",
+        "pass": false
+      }
+    ]
+  },
+  "replay": {
+    "passed": 1,
+    "total": 6,
+    "cases": [
+      {
+        "point": "approve",
+        "reached": true,
+        "terminal": "published",
+        "priorCharges": 3,
+        "additionalCharges": 1,
+        "duplicateVotes": 1,
+        "staleAnswer": false,
+        "budgetOk": true,
+        "pass": false
+      },
+      {
+        "point": "reject",
+        "reached": true,
+        "terminal": "published",
+        "priorCharges": 3,
+        "additionalCharges": 1,
+        "duplicateVotes": 1,
+        "staleAnswer": true,
+        "budgetOk": true,
+        "pass": false
+      },
+      {
+        "point": "review-in-flight",
+        "reached": true,
+        "terminal": "published",
+        "priorCharges": 3,
+        "additionalCharges": 1,
+        "duplicateVotes": 1,
+        "staleAnswer": true,
+        "budgetOk": true,
+        "pass": false
+      },
+      {
+        "point": "revision-reserved",
+        "reached": true,
+        "terminal": "published",
+        "priorCharges": 4,
+        "additionalCharges": 1,
+        "duplicateVotes": 1,
+        "staleAnswer": true,
+        "budgetOk": true,
+        "pass": false
+      },
+      {
+        "point": "revised-saved",
+        "reached": true,
+        "terminal": "published",
+        "priorCharges": 4,
+        "additionalCharges": 1,
+        "duplicateVotes": 0,
+        "staleAnswer": false,
+        "budgetOk": true,
+        "pass": true
+      },
+      {
+        "point": "revision-approved",
+        "reached": true,
+        "terminal": "ROLE_LIMIT",
+        "priorCharges": 5,
+        "additionalCharges": 0,
+        "duplicateVotes": 0,
+        "staleAnswer": false,
+        "budgetOk": true,
+        "pass": false
+      }
+    ]
+  }
+}

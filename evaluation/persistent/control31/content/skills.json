@@ -1,0 +1,118 @@
+{
+  "listen": {
+    "name": "主动倾听",
+    "when": "明确只想倾诉",
+    "exit": "明确请求行动后退出",
+    "version": "1.0",
+    "tools": []
+  },
+  "clarify": {
+    "name": "情绪澄清",
+    "when": "目标尚不明确",
+    "exit": "得到明确目标后退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "stress": {
+    "name": "压力应对",
+    "when": "压力与焦虑",
+    "exit": "用户只想被倾听时退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "sleep": {
+    "name": "睡眠困扰",
+    "when": "睡眠和白天困倦",
+    "exit": "切换主题或停止",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "conflict": {
+    "name": "人际沟通",
+    "when": "关系或冲突",
+    "exit": "转入第三方支持时退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "criticism": {
+    "name": "自我苛责",
+    "when": "负面自我评价",
+    "exit": "开始梳理具体问题时退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "problem": {
+    "name": "问题梳理",
+    "when": "用户希望行动",
+    "exit": "拒绝行动立即退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "work": {
+    "name": "工作与生活",
+    "when": "工作与生活负荷",
+    "exit": "用户换到其他议题",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "third": {
+    "name": "支持他人",
+    "when": "替他人求助",
+    "exit": "转回本人经历后退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "resource": {
+    "name": "资料导航",
+    "when": "请求知识和依据",
+    "exit": "资料不足或用户撤回时停止",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  },
+  "disclosure": {
+    "name": "分享边界",
+    "when": "了解摘要交接",
+    "exit": "用户拒绝或确认后退出",
+    "version": "1.0",
+    "tools": [
+      "care_status"
+    ]
+  },
+  "follow": {
+    "name": "回顾反馈",
+    "when": "有已尝试策略的反馈",
+    "exit": "明确有效或不想继续时退出",
+    "version": "1.0",
+    "tools": [
+      "knowledge_search",
+      "resource_search"
+    ]
+  }
+}
